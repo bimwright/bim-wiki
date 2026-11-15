@@ -1,6 +1,6 @@
 ---
 title: "bim-wiki"
-updated: 2026-04-20
+updated: 2026-11-15
 ---
 
 <p align="center">
@@ -21,9 +21,9 @@ Mình bắt đầu viết mấy cái note này cho chính mình. Mỗi lần vi�
 
 Cái repo này là cái mapping đó, được viết ra.
 
-**bim-wiki** là knowledge base BIM có curate. Tổng hợp tiếng Việt ISO 19650 Parts 1–6, đặt song song với khung pháp lý BIM Việt Nam (4 QĐ trên + Luật 60/2024, Nghị định 111/2024 và 175/2024, Thông tư 09/2024 và 24/2025). Kèm các trang khái niệm — CDE, LOIN, PIM/AIM, EIR cascade, BEP templates — cross-link giữa chuẩn quốc tế và thực hành trong nước.
+**bim-wiki** là kho tri thức BIM với summary tiếng Việt ISO 19650 Parts 1–6 và các nguồn BIM Việt Nam. Bản đồ pháp lý gồm Luật 135/2025, NĐ 217/212, TT 34/36/38/39, chế tài, hướng dẫn chuyên ngành và ba tỉnh. Trang lịch sử giữ liên kết sang văn bản kế nhiệm; các concept nối nguồn với thực hành.
 
-52 trang markdown, CC-BY-SA 4.0, paraphrase từ nguồn (không copy nguyên văn). Nếu anh/chị cần normative text của ISO, mua trực tiếp từ iso.org — wiki này không thay thế được.
+**81 trang wiki**, gồm index và **12 mẫu Markdown điền được**; không tính bốn README và NOTICE. Bộ mẫu: năm QĐ 348/2021, bốn Quảng Ngãi và ba ghi rõ **DỰ THẢO 2026-09**. Summary diễn đạt lại từ nguồn; CC-BY-SA 4.0 áp dụng cho đóng góp gốc. Cần nội dung ISO có tính quy phạm thì mua từ iso.org.
 
 ## Dành cho ai
 
@@ -35,6 +35,8 @@ Cái repo này là cái mapping đó, được viết ra.
 ## Có gì bên trong
 
 - **`summary_*.md`** — summary cấp chương của từng source document (mỗi ISO 19650 part, mỗi QĐ/Luật/NĐ/TT của VN).
+- **Templates** — [`index.md#templates`](index.md#templates): mẫu đầy đủ có placeholder, bảng vận hành và tự kiểm. Chọn đúng địa bàn, phiên bản nguồn và tình trạng dự thảo.
+- **Tracker pháp lý Việt Nam** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md): nguồn phụ thuộc, thay thế và việc còn phải xác minh, đối chiếu 15/11/2026. Ngày kiểm lifecycle ISO giữ riêng ở tracker ISO.
 - **Trang khái niệm** — `cde.md`, `eir.md`, `pim.md`, `loin.md`, `bep.md`, `lod-vn.md`, và ~13 trang nữa. Mỗi trang 1 topic, cross-link lẫn nhau.
 - **Delta VN** — `lod-vn.md`, `bim-applicability-matrix-vn.md`, `bep-template-qd348-variants.md`: chỗ thực hành VN lệch với ISO, và lệch vì lý do gì.
 - **`iso-19650.md`** — trang cha của series.
@@ -51,6 +53,7 @@ Mỗi trang đều có tag để anh/chị biết mệnh đề nào dựa trên 
 - `[ISO-CORE:verified]` — đối chiếu với bản ISO gốc (mình giữ bản tham chiếu local; chỉ *nội dung factual* được diễn đạt lại, không phải wording).
 - `[ISO-CORE:structure]` — theo cấu trúc clause của ISO nhưng chưa verbatim-verify.
 - `[VN-BXD:verified]` — đối chiếu với PDF nguồn VN.
+- `[VN-CP:verified]`, `[VN-QH:verified]`, `[VN-BQP:verified]`, `[VN-LOCAL:verified]` xác định cơ quan nguồn đã kiểm. `[VN-DRAFT:verified]` chỉ xác nhận đã đọc bản thảo, không xác nhận đã ban hành.
 - `[COMMENTARY]` — tổng hợp / so sánh của bimwright.
 - `[INFERRED]` — suy luận logic, không có source trực tiếp.
 

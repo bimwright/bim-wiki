@@ -1,6 +1,6 @@
 ---
 title: "bim-wiki"
-updated: 2026-04-20
+updated: 2026-11-15
 ---
 
 <p align="center">
@@ -17,13 +17,13 @@ updated: 2026-04-20
 
 > **注意：** 这是公开知识库 [bim-wiki](https://github.com/bimwright/bim-wiki)（CC-BY-SA 4.0）的**暂存（staging）**仓库。这里的内容在发布到公开仓库之前先在这里准备。
 
-我一开始写这些 note 是给自己看的。每次写 BEP，都要把 ISO 19650 跟 4 个越南总理决定（QĐ 347、QĐ 348、QĐ 1057、QĐ 2500）交叉对照，才能搞清楚某个术语到底对应项目里的哪一个概念 — 然后合上电脑的那一刻，mapping 就又忘光了。
+我一开始写这些 note 是给自己看的。每次写 BEP，都要把 ISO 19650 跟 4 个越南决定（QĐ 347、QĐ 348、QĐ 1057、QĐ 2500）交叉对照，才能搞清楚某个术语到底对应项目里的哪一个概念 — 然后合上电脑的那一刻，mapping 就又忘光了。
 
 这个 repo 就是把那个 mapping 写下来。
 
-**bim-wiki** 是一个 curated 的 BIM 知识库。越南语优先的 ISO 19650 Parts 1–6 摘要，并排对照越南 BIM 法规体系（上面 4 个 QĐ + 越南国会 60/2024 号法律 + 政府 111/2024 和 175/2024 号议定 + 建设部 09/2024 和 24/2025 号通知）。外加概念页 — CDE、LOIN、PIM/AIM、EIR cascade、BEP 模板 — 在国际标准和本地实践之间建 cross-link。
+**bim-wiki** 是以越南语为主的 BIM 知识库，汇总 ISO 19650 第 1–6 部分及越南 BIM 来源。法规导览涵盖 Luật 135/2025、NĐ 217/212、TT 34/36/38/39、处罚、专业领域指引和三个省的文件。历史页面保留并链接至后继文件；概念页连接来源与实践。
 
-52 个 markdown 页，CC-BY-SA 4.0，从原文 paraphrase（不是逐字复制）。如果你要 ISO 的规范原文，去 iso.org 买 — 这个 wiki 不是它的替代品。
+**81 个 wiki 页面**，含索引和 **12 份可填写的 Markdown 模板**；不计四份 README 和 NOTICE。模板包括 QĐ 348/2021 的五份、Quảng Ngãi 的四份，以及明确标注 **草案 DỰ THẢO 2026-09** 的三份。摘要以转述为主；CC-BY-SA 4.0 适用于原创贡献。ISO 规范原文请从 iso.org 购买。
 
 ## 这个仓给谁看
 
@@ -35,6 +35,8 @@ updated: 2026-04-20
 ## 里面都有什么
 
 - **`summary_*.md`** — 每份源文档的章节级摘要（ISO 19650 的每一个 Part、越南的每一份 QĐ / Luật / NĐ / TT）。
+- **Templates** — [`index.md#templates`](index.md#templates)：保留完整源表结构，提供占位符、运行表和自检项。使用前核对地区、来源版本及草案状态。
+- **越南法规跟踪** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md)：来源依赖、替代关系与待验证事项，核对日期 2026-11-15；ISO 生命周期沿用其专用跟踪页的日期。
 - **概念页** — `cde.md`、`eir.md`、`pim.md`、`loin.md`、`bep.md`、`lod-vn.md`，再加 ~13 个页。一页一个 topic，互相 cross-link。
 - **VN delta 页** — `lod-vn.md`、`bim-applicability-matrix-vn.md`、`bep-template-qd348-variants.md`：越南实践跟 ISO 不一样的地方，以及为什么不一样。
 - **`iso-19650.md`** — 系列的父页。
@@ -51,6 +53,7 @@ updated: 2026-04-20
 - `[ISO-CORE:verified]` — 跟 ISO 原文核对过（我们本地有一份参考副本；这里只是把 *事实* 重新表达，不是复制 wording）。
 - `[ISO-CORE:structure]` — 沿用 ISO 的 clause 结构，但没有逐字核对。
 - `[VN-BXD:verified]` — 跟越南源 PDF 核对过。
+- `[VN-CP:verified]`、`[VN-QH:verified]`、`[VN-BQP:verified]`、`[VN-LOCAL:verified]` 标识已核对的来源机关。`[VN-DRAFT:verified]` 仅表示已阅读草案，不表示已颁布。
 - `[COMMENTARY]` — bimwright 自己的综合 / 对比。
 - `[INFERRED]` — 逻辑推导，原文没有直接写。
 

@@ -1,6 +1,6 @@
 ---
 title: "LOIN — Level of Information Need"
-aliases: ["Level of Information Need", "LOIN", "Mức độ nhu cầu thông tin"]
+aliases: ["Level of Information Need", "LOIN", "Level of Detail", "LOD", "Level of Development", "Mức độ nhu cầu thông tin"]
 tags: ["#bim", "#iso-19650", "#concept", "#loin"]
 type: concept
 source: "[[summary_iso-19650-overview]]"
@@ -12,6 +12,8 @@ updated: 2026-11-15
 # LOIN — Level of Information Need
 
 > **TL;DR:** LOIN xác định thông tin cần thiết cho một mục đích, đối tượng và mốc giao nộp; không thể thay bằng một số LOD duy nhất.
+
+`[COMMENTARY]` Các từ khóa LOD trong aliases được giữ để tra cứu từ trang cũ; chúng không có nghĩa LOD và LOIN là thuật ngữ đồng nghĩa.
 
 ## Khái niệm cốt lõi
 
