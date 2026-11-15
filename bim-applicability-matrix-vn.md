@@ -59,8 +59,8 @@ updated: 2026-11-15
 
 - **Chuyên ngành quốc phòng:** [[summary_tt-101-2026-bqp]] Điều 4, PDF tr.3, có yêu cầu BIM/LOD theo giai đoạn; đọc phạm vi và chuyển tiếp Điều 17–18, tr.12–13. `[VN-BQP:verified]`
 - **Cơ chế đặc thù đường sắt:** [[summary_nd-352-2026]] sửa các điều của NĐ 123/2025 và NĐ 67/2026; không suy ra mọi đường sắt đều được tự chọn BIM. Xem Điều 3,5,8,25,28 và 49–50, PDF tr.2–7,22–23,30–31. `[VN-CP:verified]`
-- **Địa phương:** Quảng Ninh, Quảng Ngãi, Đắk Lắk có nguồn triển khai trong bộ tài liệu; kiểm tra địa bàn, cơ quan và loại dự án trước khi dùng mẫu. Không biến hướng dẫn tỉnh thành ngưỡng bắt buộc toàn quốc. `[COMMENTARY]`
-- **Dự thảo:** hướng dẫn chung BIM 2026 và TCVN LOIN phải nhận diện riêng phiên bản, đợt lấy ý kiến. Hết hạn lấy ý kiến không chứng minh đã ban hành; nguồn theo dõi tại [[vn-bim-legal-watch]]. `[COMMENTARY]`
+- **Địa phương:** [[summary_bim-quang-ninh-2026]], [[summary_bim-quang-ngai-2026]], [[summary_bim-dak-lak-2026]] có phạm vi riêng; kiểm tra địa bàn, cơ quan và loại dự án trước khi dùng mẫu. Không biến hướng dẫn tỉnh thành ngưỡng bắt buộc toàn quốc. `[COMMENTARY]`
+- **Dự thảo:** [[summary_du-thao-huong-dan-bim-2026]] và [[summary_du-thao-tcvn-loin-2026]] phải nhận diện riêng phiên bản, đợt lấy ý kiến. Hết hạn lấy ý kiến không chứng minh đã ban hành; nguồn theo dõi tại [[vn-bim-legal-watch]]. `[COMMENTARY]`
 
 `[COMMENTARY]` Sau khi xác định đúng căn cứ, ghi quyết định/phạm vi vào [[eir]], cách đáp ứng trong [[bep]], mốc và sản phẩm trong [[midp-tidp]]. Mẫu thực hành không tự xác định nghĩa vụ pháp lý của dự án.
 

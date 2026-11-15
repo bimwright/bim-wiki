@@ -46,10 +46,12 @@ updated: 2026-11-15
 
 | Dòng nguồn | Quan sát ngày 15/11/2026 | Cách sử dụng |
 |---|---|---|
-| Hướng dẫn chung BIM 2026 | [Trang Bộ Xây dựng 1058](https://www.moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1058) ghi lấy ý kiến 04–17/09/2026 và dự kiến thay hướng dẫn công bố theo QĐ 348. `[VN-BXD:web-verified]` | Hết hạn lấy ý kiến không chứng minh đã ký; giữ nhãn dự thảo/phiên bản |
-| TCVN LOIN, dòng tiếp thu | [Trang Bộ Xây dựng 1136](https://moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1136) ghi lấy ý kiến 29/10–29/11/2026. `[VN-BXD:web-verified]` | Còn trong đợt góp ý tại ngày kiểm; không trình bày thành TCVN đã công bố |
+| [[summary_du-thao-huong-dan-bim-2026]] | [Trang Bộ Xây dựng 1058](https://www.moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1058) ghi lấy ý kiến 04–17/09/2026 và dự kiến thay hướng dẫn công bố theo QĐ 348. `[VN-BXD:web-verified]` | Hết hạn lấy ý kiến không chứng minh đã ký; ba mẫu EIR/Pre-BEP/BEP giữ nhãn DỰ THẢO 2026-09 |
+| [[summary_du-thao-tcvn-loin-2026]], dòng tiếp thu | [Trang Bộ Xây dựng 1136](https://moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1136) ghi lấy ý kiến 29/10–29/11/2026. `[VN-BXD:web-verified]` | Còn trong đợt góp ý tại ngày kiểm; không trình bày thành TCVN đã công bố |
 | TCVN LOIN, đợt trước | [Trang Bộ Xây dựng 1045](https://moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1045) có khác biệt ngày của trang và hạn trong nội dung. `[VN-BXD:web-verified]` | Giữ khác biệt phiên bản, không chuẩn hóa thành ngày hiệu lực |
-| Quảng Ninh, Quảng Ngãi, Đắk Lắk | Bộ nguồn có văn bản triển khai/hướng dẫn theo địa bàn | Mỗi summary/mẫu giữ phạm vi, cơ quan, phiên bản; không nâng thành quy định toàn quốc. `[COMMENTARY]` |
+| [[summary_bim-quang-ninh-2026]] | CV 1945/4408 tháng 5/2026 dẫn NĐ 175 tại thời điểm ban hành, PDF tr.1–2 mỗi tệp. `[VN-LOCAL:verified]` | Tra ngưỡng mới và chuyển tiếp tại NĐ 217; không mặc định nhóm B là điều kiện cho hồ sơ mới |
+| [[summary_bim-quang-ngai-2026]] | Hướng dẫn 6256 ngày 12/08/2026, thay 1984 theo mục 5.4 tr.7; bốn mẫu tr.8–12. `[VN-LOCAL:verified]` | Giới hạn 500 MB/tệp ở mục 2.1 tr.3 thuộc hướng dẫn địa phương, không phải trần quốc gia |
+| [[summary_bim-dak-lak-2026]] | CV 10572 ngày 09/11/2026, mục 3 tr.4 không đặt thêm thủ tục BIM riêng. `[VN-LOCAL:verified]` | Không dùng phiếu/mẫu của tỉnh khác làm thủ tục bắt buộc tại Đắk Lắk |
 
 ## Phạm vi tìm kiếm và việc còn mở
 

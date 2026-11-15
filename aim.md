@@ -35,6 +35,8 @@ updated: 2026-11-15
 
 ## Quan hệ
 
+- **Nguồn thực hành Việt Nam:** [[summary_bim-quang-ngai-2026]], [[summary_bim-dak-lak-2026]] theo địa bàn; đề xuất vận hành trong [[summary_du-thao-huong-dan-bim-2026]] giữ nhãn dự thảo.
+
 - **Parent:** [[bim]]
 - **Alternative:** [[pim]] — PIM và AIM là hai trạng thái của cùng một tài sản theo vòng đời
 - **Managed in:** [[cde]]

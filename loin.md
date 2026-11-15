@@ -34,6 +34,8 @@ updated: 2026-11-15
 
 ## Quan hệ
 
+- **Dòng dự thảo Việt Nam:** [[summary_du-thao-tcvn-loin-2026]] phân biệt bản tháng 8, bản trắng tháng 10 và giải trình; [[summary_du-thao-huong-dan-bim-2026]] dùng LOD-G/LOD-I/DOC trong một bản hướng dẫn đề xuất khác. Cả hai giữ nhãn **DỰ THẢO**, không phải phép cộng số để tính LOIN.
+
 - **Parent:** [[bim]]
 - **Defined in:** [[eir]] — Exchange Information Requirements chứa LOIN cho từng exchange
 - **Related:** [[information-requirements-hierarchy]] — LOIN là output của EIR, được khai báo trong PIR/AIR

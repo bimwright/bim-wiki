@@ -51,8 +51,8 @@ updated: 2026-11-15
 - **Khung toàn quốc:** các nguồn trong bảng trên. NĐ 217 Điều 8 khoản 7, PDF tr.9, giao Bộ Xây dựng hướng dẫn chung; bộ chuyên ngành có thể hướng dẫn chi tiết phù hợp hướng dẫn chung. `[VN-CP:verified]`
 - **Quốc phòng:** [[summary_tt-101-2026-bqp]] Điều 4, PDF tr.3, có yêu cầu theo giai đoạn; phạm vi/chuyển tiếp đọc tại Điều 1–2,17–18, tr.1–2,12–13. Không chuyển LOD chuyên ngành thành mức bắt buộc chung toàn quốc. `[VN-BQP:verified]`
 - **Đường sắt:** [[summary_nd-352-2026]] giữ đúng phạm vi sửa đổi NĐ 123/2025 và NĐ 67/2026, các yêu cầu BIM và chuyển tiếp. Không suy ra mọi đường sắt thuộc một cơ chế. `[COMMENTARY]`
-- **Địa phương:** nguồn Quảng Ninh, Quảng Ngãi, Đắk Lắk trong bộ tích hợp được tra theo địa bàn, loại dự án và cơ quan ban hành. Mẫu/hướng dẫn của một tỉnh không tự đặt nghĩa vụ toàn quốc. `[COMMENTARY]`
-- **Dự thảo:** hướng dẫn chung BIM 2026 và TCVN LOIN là hai dòng riêng. Bản lấy ý kiến và mẫu kèm theo phải giữ nhãn, phiên bản; chưa dùng làm căn cứ bắt buộc đã ban hành. `[COMMENTARY]`
+- **Địa phương:** [[summary_bim-quang-ninh-2026]], [[summary_bim-quang-ngai-2026]], [[summary_bim-dak-lak-2026]] được tra theo địa bàn, loại dự án và cơ quan ban hành. Mẫu/hướng dẫn của một tỉnh không tự đặt nghĩa vụ toàn quốc. `[COMMENTARY]`
+- **Dự thảo:** [[summary_du-thao-huong-dan-bim-2026]] và [[summary_du-thao-tcvn-loin-2026]] là hai dòng riêng. Bản lấy ý kiến và mẫu kèm theo phải giữ nhãn, phiên bản; chưa dùng làm căn cứ bắt buộc đã ban hành. `[COMMENTARY]`
 
 `[VN-BXD:web-verified]` Trang Bộ Xây dựng về [dự thảo hướng dẫn chung BIM](https://www.moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1058) ghi lấy ý kiến 04–17/09/2026; [dòng tiếp thu TCVN LOIN](https://moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1136) ghi 29/10–29/11/2026. Kết quả nguồn chính thức được xem ngày 15/11/2026 chưa cho thấy bản ký riêng thay QĐ 348; đây là phát hiện tìm kiếm có giới hạn. Hết hạn lấy ý kiến không có nghĩa đã ban hành. Xem [[vn-bim-legal-watch]].
 

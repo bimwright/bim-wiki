@@ -33,6 +33,7 @@ updated: 2026-11-15
 ## Quan hệ
 
 - **Mẫu điền theo nguồn 2021:** [[template-eir-qd348-2021]] — đủ 9 mục và 5 biểu mẫu vận hành; [[template-pre-bep-qd348-2021]] là phản hồi sơ bộ.
+- **Theo địa bàn/phiên bản:** [[template-eir-quang-ngai-2026]] thuộc Hướng dẫn Quảng Ngãi; [[template-eir-du-thao-huong-dan-2026]] là **DỰ THẢO tháng 9/2026**, không phải mẫu Bộ đã ban hành.
 
 - **Parent:** [[information-requirements-hierarchy]]
 - **Issued by:** [[bim-delivery-roles]] — Appointing Party phát hành EIR

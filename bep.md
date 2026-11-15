@@ -36,6 +36,7 @@ updated: 2026-11-15
 ## Quan hệ
 
 - **Mẫu điền:** [[template-pre-bep-qd348-2021]], [[template-bep-qd348-2021]]; đầu vào [[template-eir-qd348-2021]]; minh chứng [[template-nang-luc-bim-qd348-2021]].
+- **Nguồn khác:** [[template-bep-quang-ngai-2026]] là đề cương địa phương; [[template-pre-bep-du-thao-huong-dan-2026]], [[template-bep-du-thao-huong-dan-2026]] là **DỰ THẢO 2026-09**, cần giữ riêng phiên bản.
 
 - **Parent:** [[bim]]
 - **Responds to:** [[eir]] — BEP là response của delivery team đối với EIR

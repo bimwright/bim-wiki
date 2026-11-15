@@ -40,6 +40,8 @@ Tại QĐ 347, thay vì định nghĩa chung chung, LOD được băm nhỏ thà
 
 ## Quan hệ
 
+- **Theo dõi đề xuất mới:** [[summary_du-thao-huong-dan-bim-2026]] và [[summary_du-thao-tcvn-loin-2026]] là hai dòng **DỰ THẢO** riêng; không dùng chúng để tuyên bố các bảng hướng dẫn 2021 đã bị thay thế.
+
 - **Đối chiếu:** [[loin]] — nhu cầu thông tin theo mục đích; không có phép đổi tự động từ LOD sang LOIN.
 - **Parent:** Hướng dẫn chính thức tại [[summary_qd-347]].
 - **Detail:** [[lod-levels-vn]] — Định nghĩa LOD 100-500 BIMForum, ánh xạ Phase 2-5 (QĐ 347 Phụ lục 02) ↔ LOD, Bảng tại mục 7.4 %MEP, pattern phụ kiện trễ 1 phase, worked example "MEP LOD 400".

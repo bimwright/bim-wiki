@@ -37,6 +37,7 @@ updated: 2026-11-15
 ## Quan hệ
 
 - **Bảng áp dụng:** Biểu mẫu 04 của [[template-eir-qd348-2021]] và Biểu mẫu 05 của [[template-bep-qd348-2021]] giữ ma trận quyền nguồn; các bên phải thống nhất quyền thực tế của dự án.
+- **Địa phương:** [[summary_bim-quang-ngai-2026]] và [[template-dang-ky-cde-quang-ngai-2026]] thuộc hệ thống Sở Quảng Ngãi; không dùng phiếu đó làm thủ tục bắt buộc tại [[summary_bim-dak-lak-2026]] hoặc địa bàn khác.
 
 - **Parent:** [[iso-19650]]
 - **Used by:** [[pim]], [[aim]] — cả hai đều được quản lý trong CDE

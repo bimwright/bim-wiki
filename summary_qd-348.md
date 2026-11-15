@@ -50,6 +50,7 @@ supersedes: [summary_qd-1057]
 - **Thay hướng dẫn tạm thời:** [[summary_qd-1057]], theo mở đầu tài liệu, PDF tr.7.
 - **Khái niệm:** [[eir]], [[bep]], [[cde]], [[midp-tidp]], [[lod-vn]], [[bim-delivery-roles]].
 - **Mô tả mẫu:** [[summary_pre-bep-template-qd348]], [[summary_bep-template-qd348]].
+- **Đối chiếu đề xuất kế nhiệm:** [[summary_du-thao-huong-dan-bim-2026]] — **DỰ THẢO 2026-09**, không đặt quan hệ thay thế đã có hiệu lực.
 
 ## Nguồn
 

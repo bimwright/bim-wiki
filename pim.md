@@ -33,6 +33,8 @@ updated: 2026-11-15
 
 ## Quan hệ
 
+- **Kiểm tra bàn giao theo nguồn địa phương:** [[template-nghiem-thu-bim-quang-ngai-2026]]; phạm vi tại [[summary_bim-quang-ngai-2026]]. Không chuyển biên bản này thành mẫu bắt buộc toàn quốc.
+
 - **Parent:** [[bim]]
 - **Alternative:** [[aim]] — AIM là "PIM phiên bản vận hành"; PIM handover thành AIM
 - **Managed in:** [[cde]]
