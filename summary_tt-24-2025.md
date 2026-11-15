@@ -3,17 +3,22 @@ title: "Thông tư 24/2025/TT-BXD — Hướng dẫn CSDL quốc gia hoạt đ�
 aliases: ["TT 24/2025", "TT 24 2025 BXD", "CSDL XD TT 24"]
 tags: ["#bim", "#tt24", "#vietnam", "#standard", "#summary", "#csdl"]
 type: summary
-source: "[[raw/national-standards/VN/TT_24_2025_BXD]]"
+source: "https://vanban.chinhphu.vn/?classid=1&docid=215131&pageid=27160"
 status: draft
 created: 2026-04-19
-updated: 2026-04-19
+updated: 2026-11-15
+superseded_by: summary_tt-39-2026
 ---
 
 # Thông tư 24/2025/TT-BXD — Hướng dẫn CSDL quốc gia về hoạt động xây dựng
 
-> **TL;DR:** TT 24/2025 (Bộ XD, hiệu lực 15/10/2025) hướng dẫn chi tiết NĐ 111/2024 về hệ thống thông tin và CSDL quốc gia về hoạt động xây dựng. BIM xuất hiện gián tiếp tại Phụ lục III như "tệp tin mô hình BIM (nếu có)" — không bắt buộc riêng tại TT này.
+> **TL;DR:** TT 24/2025 hướng dẫn khung CSDL cũ, được TT 39/2026 thay từ 01/07/2026. Giữ trang để tra hồ sơ lịch sử; yêu cầu tệp BIM hiện hành xem TT 39.
 
-## Nội dung tóm tắt
+## Tình trạng pháp lý
+
+`[VN-BXD:verified]` **TT 39/2026/TT-BXD**, Điều 16 khoản 1–2 (PDF tr.11), có hiệu lực **01/07/2026** và thay TT 24/2025. Xem [[summary_tt-39-2026]]; văn bản cha kế nhiệm là [[summary_nd-212-2026]]. `status: draft` là trạng thái trang wiki, không có nghĩa thông tư là dự thảo.
+
+## Nội dung tóm tắt (khi còn áp dụng)
 
 ### 1. Phạm vi
 
@@ -36,14 +41,16 @@ updated: 2026-04-19
 
 ### 4. Ý nghĩa
 
-`[COMMENTARY]` Đây là **lần đầu tiên vị trí pháp lý của tệp BIM trong thủ tục hành chính điện tử** được định hình — đặt BIM vào workflow "nộp hồ sơ trực tuyến mức độ 4" (mục tiêu từ [[summary_qd-1004]]).
+`[COMMENTARY]` Trang lịch sử này minh họa vị trí của tệp BIM trong hồ sơ dữ liệu xây dựng theo khung cũ. Danh mục hồ sơ, điều kiện bắt buộc và thời điểm cập nhật kế nhiệm được trình bày tại [[summary_tt-39-2026]].
 
 ## Quan hệ
 
 - **Implements:** NĐ 111/2024/NĐ-CP ([[summary_nd-111-2024]]).
-- **Downstream of:** [[summary_nd-175-2024]] — BIM bắt buộc làm tệp nộp CSDL khi thỏa điều kiện Điều 8.
+- **Replaced by:** [[summary_tt-39-2026]] — khung mới dùng tiêu chí công trình bắt buộc BIM, không tiếp tục dùng câu “nếu có” của mẫu cũ làm kết luận chung.
+- **Downstream of (lịch sử):** [[summary_nd-175-2024]]; ngưỡng mới xem [[summary_nd-217-2026]].
 - **Related:** [[summary_luat-60-2024]] — khung pháp lý dữ liệu cấp Luật.
 
 ## Nguồn
 
-- [[raw/national-standards/VN/TT_24_2025_BXD]] — Chương I-III + Phụ lục III (nguồn: bim.gxd.vn).
+- [TT 24/2025 trên Cổng Chính phủ](https://vanban.chinhphu.vn/?classid=1&docid=215131&pageid=27160) — nguồn lịch sử.
+- [TT 39/2026 bản ký](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/39-bxd.signed.pdf) — Điều 16 khoản 1–2, PDF tr.11, căn cứ thay thế.
