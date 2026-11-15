@@ -3,10 +3,10 @@ title: "AIM — Asset Information Model"
 aliases: ["Asset Information Model", "AIM"]
 tags: ["#bim", "#iso-19650", "#concept", "#information-model"]
 type: concept
-source: "[[raw/core/ISO_19650_Overview]]"
+source: "[[summary_iso-19650-overview]]"
 status: draft
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-11-15
 ---
 
 # AIM — Asset Information Model
@@ -29,6 +29,10 @@ updated: 2026-04-18
   - **Asset acquisition:** Mua/chuyển nhượng tài sản — verify thông tin rồi proceed to acceptance
 - **Phân biệt với PIM:** AIM là thông tin *thực tế* của tài sản đang tồn tại (as-maintained); PIM là thông tin *dự án* đang xây dựng
 
+## Áp dụng trong hồ sơ Việt Nam
+
+`[COMMENTARY]` Bàn giao sang AIM cần kiểm tra khả năng dùng dữ liệu cho vận hành, bảo trì theo yêu cầu dự án; không chỉ đổi tên tệp mô hình hoàn công. Đối chiếu [[summary_nd-217-2026]] Điều 8 khoản 5 điểm đ và [[summary_tt-39-2026]] để phân biệt tập dữ liệu vận hành với hồ sơ quản lý nhà nước. Thuật ngữ AIM trong [[summary_nd-352-2026]] được nguồn diễn đạt là hệ thống quản lý tài sản; phải xác định rõ phạm vi khi tích hợp.
+
 ## Quan hệ
 
 - **Parent:** [[bim]]
@@ -38,6 +42,6 @@ updated: 2026-04-18
 
 ## Nguồn
 
-- [[raw/core/ISO_19650_Overview]] — [[summary_iso-19650-overview]]
-- [[raw/core/ISO_19650-1]] — Clauses 5.6 + 3.3.9 `[ISO-CORE:verified]` — AIM là living model cập nhật qua operational life; receives info từ PIM khi close-out; comprises graphical models, non-graphical data, documentation — [[summary_iso-19650-1]]
-- [[raw/core/ISO_19650-3]] — Toàn bộ quy trình cập nhật AIM qua trigger events, và aggregation sau mỗi chu kỳ (clause 5.8) `[ISO-CORE:structure]` — [[summary_iso-19650-3]]
+- [[summary_iso-19650-overview]]
+- [[summary_iso-19650-1]] — Clauses 5.6 + 3.3.9 `[ISO-CORE:verified]` — AIM là living model cập nhật qua operational life; receives info từ PIM khi close-out; comprises graphical models, non-graphical data, documentation
+- [[summary_iso-19650-3]] — Toàn bộ quy trình cập nhật AIM qua trigger events, và aggregation sau mỗi chu kỳ (clause 5.8) `[ISO-CORE:structure]`

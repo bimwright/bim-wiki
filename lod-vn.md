@@ -1,17 +1,17 @@
 ---
-title: "Mức độ phát triển thông tin (LOD) theo tiêu chuẩn Việt Nam"
+title: "Mức độ phát triển thông tin (LOD) theo hướng dẫn Việt Nam"
 aliases: ["LOD VN", "LOD", "Level of Development VN"]
 tags: ["#bim", "#qd347", "#vietnam", "#concept", "#lod"]
 type: concept
-source: "[[raw/national-standards/VN/QD_347_BXD]]"
+source: "[[summary_qd-347]]"
 status: draft
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-11-15
 ---
 
-# Mức độ phát triển thông tin LOD (Tiêu chuẩn Việt Nam)
+# Mức độ phát triển thông tin LOD (Hướng dẫn Việt Nam)
 
-> **TL;DR:** QĐ 347 dùng hệ LOD 100-500 của BIMForum (Mỹ) thay vì LOIN của ISO 19650. Bản sắc VN: tách LOD hình học (Phụ lục 01/03) và LOD phi hình học (Phụ lục 02/04), ánh xạ vào 4 giai đoạn thiết kế bản địa.
+> **TL;DR:** QĐ 347 hướng dẫn LOD theo cấu kiện và giai đoạn: Phụ lục 01 về hình học, Phụ lục 02 về thuộc tính, Phụ lục 03 về LOD/LOI hạ tầng và Phụ lục 04 về thông tin phi hình học cầu. Không quy đổi tự động một số LOD thành toàn bộ nhu cầu thông tin.
 
 ## Khái niệm cốt lõi
 
@@ -24,29 +24,33 @@ updated: 2026-04-18
 `[VN-BXD:verified]`
 Tại QĐ 347, thay vì định nghĩa chung chung, LOD được băm nhỏ thành các Phụ lục quy chuẩn bảng biểu:
 
-1. **LOD Hình Học (Phụ lục 01 & 03):** 
+1. **Hình học và hạ tầng (Phụ lục 01; Phụ lục 03 có cả LOD và LOI):**
    - Liệt kê cụ thể từng bộ phận.
    - Thường thì: Cơ sở (LOD 100-200), Kỹ thuật (LOD 200-300), BVTC (LOD 350-400). Duy nhất *Đường bộ/Đường sắt* phải đạt LOD 300 từ Thiết kế cơ sở.
 
-2. **LOD Phi Hình Học (Phụ lục 02 & 04):** 
+2. **Thông tin phi hình học (Phụ lục 02; Phụ lục 04 riêng cho cầu):**
    - Chứa Master Attribute Palette (Tham số nhận dạng, Tham số định vị, Hình học, Quy cách Kỹ thuật, Vật liệu).
-   - Đánh số Phase 2/3/4/5 lên từng thông số trên lưới Bảng phân loại chuẩn OmniClass. Chẳng hạn: Số Sê ri sản xuất hay Model Name chỉ bị bắt buộc dán vào lúc thi công as-built (Phase 5 - tức LOD 500).
+   - Đánh số Phase 2/3/4/5 lên từng thông số trên lưới Bảng phân loại OmniClass. Các trường như số sê-ri được đối chiếu theo giai đoạn trong bảng thuộc tính; không quy đổi Phase 5 thành yêu cầu LOD 500 cho mọi cấu kiện.
 
 3. **Mô hình đặc biệt (Cầu):** Phụ lục 4 cho hạng mục Cầu không dùng đánh số LOD 100-400 mà dùng 3 phase chuyên biệt là Design, Manufacture (Đúc sẵn dầm Super T / dự ứng lực ở xưởng), và Construction nhằm phản ánh thực tiễn thiết kế thi công công trình nhịp lớn tại Việt Nam.
 
+## Áp dụng trong hồ sơ Việt Nam
+
+`[COMMENTARY]` Chọn mức phát triển cho **từng cấu kiện, giai đoạn và mục đích** trong [[eir]]/[[bep]], đồng thời nêu thuộc tính và tài liệu cần giao. LOD trong hướng dẫn 2021 và [[loin]] là hai cách mô tả có liên hệ, không phải các thuật ngữ đồng nghĩa hoặc hai quy định tự động mâu thuẫn. Ngưỡng hình học của quốc phòng được tra riêng tại [[summary_tt-101-2026-bqp]]; không mở rộng sang mọi công trình.
+
 ## Quan hệ
 
-- **Contradicts:** [[loin]] — QĐ 347 dùng bản chất LOD 100-500 thay thế cho LOIN (Level of Information Need) hiện đại của ISO.
+- **Đối chiếu:** [[loin]] — nhu cầu thông tin theo mục đích; không có phép đổi tự động từ LOD sang LOIN.
 - **Parent:** Hướng dẫn chính thức tại [[summary_qd-347]].
 - **Detail:** [[lod-levels-vn]] — Định nghĩa LOD 100-500 BIMForum, ánh xạ Phase 2-5 (QĐ 347 Phụ lục 02) ↔ LOD, Bảng 7.4 %MEP, pattern phụ kiện trễ 1 phase, worked example "MEP LOD 400".
 
 ## Nguồn
 
-- [[raw/national-standards/VN/QD_347_BXD]] — Các phụ lục 01, 02, 03, 04 mô tả hệ quy chiếu chuẩn chỉnh cho Việt Nam.
-- [[raw/national-standards/VN/templates/BEP_Template_QD348]] `[VN-BXD:verified]` — Mục 6 và Biểu mẫu 03 trong mẫu BEP thể hiện bảng LOD theo cấu kiện, bám theo khung chuẩn vận hành dự án — [[summary_bep-template-qd348]]
-- [[raw/national-standards/VN/templates/Pre_BEP_Template_QD348]] `[VN-BXD:verified]` — Mẫu Pre-BEP có mục LOD theo hạng mục / giai đoạn, dùng làm khung xác nhận mức độ chi tiết mô hình trước khi chốt BEP — [[summary_pre-bep-template-qd348]]
-- [[raw/national-standards/VN/TaiLieu_HDC_2021]] `[VN-BXD:verified]` (Section 3.4.7) — Thuật ngữ chính thức là **"Mức độ phát triển thông tin (LOD)"** (ánh xạ Level of Development, BIMForum); LOD áp dụng cho **từng thành phần mô hình cụ thể, không cho toàn bộ mô hình**; 4 mục đích: định nghĩa thông tin đầu vào, giải thích cho bên liên quan, xác định khả năng sử dụng, tham chiếu trong Hợp đồng và BEP. LOD **bổ sung** cho BEP, không thay thế — [[summary_taileu-hdc-2021]]
-- [[raw/national-standards/VN/QD_1057_BXD]] `[VN-BXD:web-verified]` — QĐ 1057 Phần V (2017) dùng thuật ngữ cũ **"Mức độ phát triển (LOD) 100-400"** (không có "thông tin" trong tên); chính thức được đổi thành "Mức độ phát triển thông tin" khi công bố bộ hướng dẫn 2021 — [[summary_qd-1057]]
+- [[summary_qd-347]] — Các phụ lục 01, 02, 03, 04 mô tả hệ quy chiếu chuẩn chỉnh cho Việt Nam.
+- [[summary_bep-template-qd348]] `[VN-BXD:verified]` — Mục 6 và Biểu mẫu 03 trong mẫu BEP thể hiện bảng LOD theo cấu kiện, bám theo khung chuẩn vận hành dự án
+- [[summary_pre-bep-template-qd348]] `[VN-BXD:verified]` — Mẫu Pre-BEP mục 4 yêu cầu chấp thuận hoặc đề xuất sửa mức độ chi tiết trong EIR (PDF tr.89); chi tiết theo từng cấu kiện/giai đoạn được lập trong EIR/BEP
+- [[summary_taileu-hdc-2021]] `[VN-BXD:verified]` (Section 3.4.7) — Thuật ngữ chính thức là **"Mức độ phát triển thông tin (LOD)"** (ánh xạ Level of Development, BIMForum); LOD áp dụng cho **từng thành phần mô hình cụ thể, không cho toàn bộ mô hình**; 4 mục đích: định nghĩa thông tin đầu vào, giải thích cho bên liên quan, xác định khả năng sử dụng, tham chiếu trong Hợp đồng và BEP. LOD **bổ sung** cho BEP, không thay thế
+- [[summary_qd-1057]] `[VN-BXD:web-verified]` — QĐ 1057 Phần V (2017) dùng thuật ngữ cũ **"Mức độ phát triển (LOD) 100-400"** (không có "thông tin" trong tên); chính thức được đổi thành "Mức độ phát triển thông tin" khi công bố bộ hướng dẫn 2021
 
 ## LOID / biến thể thuật ngữ gần
 

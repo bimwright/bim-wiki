@@ -3,15 +3,15 @@ title: "Các mức LOD — Định nghĩa và Ánh xạ Việt Nam"
 aliases: ["LOD levels", "LOD 100-500", "Mức LOD VN", "LOD definitions"]
 tags: ["#bim", "#qd347", "#vietnam", "#concept", "#lod", "#reference"]
 type: concept
-source: "[[raw/national-standards/VN/QD_347_BXD]]"
+source: "[[summary_qd-347]]"
 status: draft
 created: 2026-04-19
-updated: 2026-04-19
+updated: 2026-11-15
 ---
 
 # Các mức LOD — Định nghĩa và Ánh xạ Việt Nam
 
-> **TL;DR:** QĐ 347 viện dẫn BIMForum 2019 LOD Spec (100-500) và triển khai qua Phụ lục 02 (Phase 2-5 ↔ LOD 200-500). Riêng MEP dùng song song **Bảng 7.4** với **% mức mô hình hoá** (10/30/60/90/100%) khác biệt — phụ kiện ống luôn trễ hơn ống chính 1 phase.
+> **TL;DR:** QĐ 347 tham khảo BIMForum 2019 và trình bày yêu cầu theo cấu kiện, thuộc tính và giai đoạn. Bảng MEP 7.4 dùng % mức mô hình hóa; Phase ở Phụ lục 02 và mức LOD cần được đối chiếu riêng, không quy đổi tự động.
 
 ## Khái niệm cốt lõi
 
@@ -30,7 +30,7 @@ updated: 2026-04-19
 
 ### 2. Ánh xạ Phase (QĐ 347 Phụ lục 02) ↔ LOD
 
-`[VN-BXD:verified]` (QĐ 347 PDF page 55-56, Phụ lục 02 Master Attribute Palette)
+`[COMMENTARY]` Bảng diễn giải tham khảo từ các giai đoạn trong QĐ 347 Phụ lục 02 (chú giải Phase tại PDF tr.57); các mức LOD xấp xỉ không phải phép quy đổi do nguồn quy định.
 
 | Phase | Giai đoạn VN | LOD tương đương | Nội dung điển hình |
 |---|---|---|---|
@@ -39,13 +39,13 @@ updated: 2026-04-19
 | **4** | Thiết kế bản vẽ thi công (TKBVTC) | ~**LOD 400** | ID sản phẩm nhà sản xuất (**hiếm, chủ yếu cho cladding**) |
 | **5** | Thi công | ~**LOD 500** | Tên nhà sản xuất, số serial, số định danh sản xuất (as-built) |
 
-**Lưu ý quan trọng:** LOD 400 tại QĐ 347 **HIẾM khi bắt buộc có manufacturer ID** — chỉ "chủ yếu cho cladding" (ốp mặt dựng). Manufacturer data thật sự được yêu cầu ở **Phase 5 = LOD 500 (thi công/as-built)**.
+**Lưu ý quan trọng:** LOD 400 tại QĐ 347 **HIẾM khi bắt buộc có manufacturer ID** — chỉ "chủ yếu cho cladding" (ốp mặt dựng). Manufacturer data thật sự được yêu cầu ở **giai đoạn thi công/hoàn công theo yêu cầu từng thuộc tính**, không suy ra mọi phần tử đều LOD 500.
 
 ### 3. MEP: Hai hệ thống song song
 
 `[VN-BXD:verified]` QĐ 347 áp dụng **hai thang đo riêng biệt** cho MEP, không thay thế nhau:
 
-**(a) Bảng 7.4 — Mức mô hình hoá MEP theo %** (PDF page 39, cho Phần 1 dân dụng):
+**(a) Bảng 7.4 — Mức mô hình hoá MEP theo %** (PDF tr.40, cho Phần 1 dân dụng):
 
 | Giai đoạn | Mức MEP (%) | Clash tolerance |
 |---|---|---|
@@ -56,6 +56,9 @@ updated: 2026-04-19
 | Giai đoạn thi công | **100%** | **Triệt để** |
 
 **(b) Phase 2-5 của Phụ lục 02** (áp dụng cho tất cả bộ môn gồm MEP, về thuộc tính phi hình học):
+
+`[COMMENTARY]` Các liên hệ LOD xấp xỉ dưới đây là diễn giải của wiki, không phải quy tắc chuyển đổi trong nguồn.
+
 - Phase 2 (TKCS) ≈ LOD 200
 - Phase 3 (TKKT) ≈ LOD 300
 - Phase 4 (TKBVTC) ≈ LOD 400
@@ -107,7 +110,7 @@ updated: 2026-04-19
 **Về phi hình học (Phụ lục 02 — Phase 4):**
 - Các thuộc tính của Phase 2 + 3 đã có (công suất, lưu lượng, điện áp, áp suất tĩnh, vật liệu, kết nối, sleeve)
 - Bổ sung **ID sản phẩm nhà sản xuất** — **nhưng QĐ 347 nói rõ "hiếm, chủ yếu cho cladding"**
-- Nhà sản xuất cụ thể, số serial — **chưa bắt buộc** (đó là LOD 500/Phase 5)
+- Nhà sản xuất cụ thể, số serial — đối chiếu yêu cầu từng thuộc tính và giai đoạn trong hợp đồng; không đồng nhất LOD 500 với Phase 5.
 
 **Ambiguity cần làm rõ trong BEP:**
 
@@ -119,20 +122,24 @@ QĐ 347 có **2 thang đo song song** cho MEP (% Bảng 7.4 vs Phase/LOD Phụ l
 
 **Khuyến nghị thực tiễn:** Thay vì dùng "LOD 400" một mình cho MEP, specify rõ trong EIR: *"MEP đạt mức mô hình hoá 90% theo Bảng 7.4 QĐ 347 tại giai đoạn đấu thầu, clash tolerance ±50mm, thuộc tính phi hình học đạt Phase 4 Phụ lục 02 ngoại trừ manufacturer ID (hoãn đến Phase 5)."*
 
+## Áp dụng trong hồ sơ Việt Nam
+
+`[COMMENTARY]` Bảng Phase và LOD ở trang này dùng để giải thích mối liên hệ trong hướng dẫn 2021, không là phép đổi tự động. Khi chốt EIR/BEP phải tra đúng bảng cấu kiện/thuộc tính, giai đoạn và phạm vi nguồn; không suy Phase 5 đồng nghĩa mọi cấu kiện phải LOD 500. Yêu cầu thông tin cần thiết xem [[loin]]; ngưỡng hình học chuyên ngành quốc phòng xem [[summary_tt-101-2026-bqp]].
+
 ## Quan hệ
 
 - **Parent:** [[lod-vn]] (triết lý tách hình học/phi hình học; trang này cung cấp chi tiết levels).
 - **Defined in:** [[summary_qd-347]] Phụ lục 01-04 + Section 7.4.
-- **Contradicts:** [[loin]] (ISO 19650 dùng LOIN per-purpose thay vì LOD tiering).
+- **Đối chiếu:** [[loin]] — nhu cầu thông tin theo mục đích và mốc giao; không quy đổi tự động từ LOD BIMForum.
 - **Applied in:** [[summary_bep-template-qd348]], [[summary_pre-bep-template-qd348]] (template có mục LOD theo cấu kiện/giai đoạn).
 - **Context:** [[summary_taileu-hdc-2021]] Section 3.4.7 (LOD là khung chung; per-component; 4 mục đích).
 
 ## Nguồn
 
-- [[raw/national-standards/VN/QD_347_BXD]] `[VN-BXD:verified]`:
-  - Section 2 "Mức độ phát triển thông tin (LOD)" (PDF page 8) — reference BIMForum 2019
-  - Section 7 "Yêu cầu thông tin Bộ môn Cơ điện (MEP)" (PDF page 31-39) — Bảng 7.4
-  - Phụ lục 02 Master Attribute Palette (PDF page 55-114 partial) — ánh xạ Phase 2-5 ↔ LOD 200-500
+- [[summary_qd-347]] `[VN-BXD:verified]`:
+  - Phần 1 mục 2 "Mức độ phát triển thông tin (LOD)" (PDF tr.10) — tham khảo BIMForum 2019
+  - Phần 1 mục 7 "Yêu cầu thông tin Bộ môn Cơ điện (MEP)" (PDF tr.32–40) — Bảng 7.4 tại tr.40
+  - Phụ lục 02 Master Attribute Palette (chú giải tại PDF tr.57) — yêu cầu thuộc tính theo Phase; bảng LOD xấp xỉ ở trên là diễn giải của wiki
   - Phụ lục 03 LOD hạ tầng — per-discipline LOD ceilings
 - BIMForum 2019 LOD Specification — ngoài phạm vi repo, chỉ được QĐ 347 viện dẫn. Không có raw file.
-- [[raw/national-standards/VN/TaiLieu_HDC_2021]] `[VN-BXD:verified]` Section 3.4.7 — confirm "LOD áp dụng cho từng thành phần mô hình cụ thể, không cho toàn mô hình".
+- [[summary_taileu-hdc-2021]] `[VN-BXD:verified]` Section 3.4.7 — confirm "LOD áp dụng cho từng thành phần mô hình cụ thể, không cho toàn mô hình".

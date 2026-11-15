@@ -3,10 +3,10 @@ title: "MIDP & TIDP — Information Delivery Plans"
 aliases: ["MIDP", "TIDP", "Master Information Delivery Plan", "Task Information Delivery Plan", "Kế hoạch giao nộp thông tin"]
 tags: ["#bim", "#iso-19650", "#concept", "#midp", "#tidp", "#delivery-planning"]
 type: concept
-source: "[[raw/core/ISO_19650-1]]"
+source: "[[summary_iso-19650-1]]"
 status: draft
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-11-15
 ---
 
 # MIDP & TIDP — Information Delivery Plans
@@ -82,6 +82,10 @@ Hai cấp (per Clause 10.3):
 
 RACI-type: Responsible · Accountable · Consulted · Informed.
 
+## Áp dụng trong hồ sơ Việt Nam
+
+`[COMMENTARY]` Với hồ sơ Việt Nam, mỗi dòng giao nộp nên nối yêu cầu EIR → sản phẩm BEP → tệp/định dạng → người lập/kiểm/duyệt → mốc thủ tục → phiên bản/bằng chứng giao nhận. Tra các thời điểm riêng ở [[summary_tt-39-2026]], không áp một hạn chung cho mọi loại hồ sơ. Tách mốc phát hành qua [[cde]], cập nhật CSDL và bàn giao vận hành theo [[summary_nd-217-2026]].
+
 ## Quan hệ
 
 - **Parent:** [[bim-delivery-roles]] — Lead Appointed Party lập MIDP; Appointed Party lập TIDP
@@ -92,6 +96,6 @@ RACI-type: Responsible · Accountable · Consulted · Informed.
 
 ## Nguồn
 
-- [[raw/core/ISO_19650-1]] — Clauses 10.2–10.4 `[ISO-CORE:structure]` — [[summary_iso-19650-1]]
-- [[raw/core/ISO_19650-2]] — Clauses 5.4.4 (TIDP), 5.4.5 (MIDP) `[ISO-CORE:verified]` — cụ thể hóa quy trình lập kế hoạch giao nộp — [[summary_iso-19650-2]]
-- [[raw/national-standards/VN/templates/BEP_Template_QD348]] `[VN-BXD:verified]` — Mẫu BEP yêu cầu tham chiếu trực tiếp Biểu mẫu 04 (MIDP) và nơi lưu MIDP trên CDE — [[summary_bep-template-qd348]]
+- [[summary_iso-19650-1]] — Clauses 10.2–10.4 `[ISO-CORE:structure]`
+- [[summary_iso-19650-2]] — Clauses 5.4.4 (TIDP), 5.4.5 (MIDP) `[ISO-CORE:verified]` — cụ thể hóa quy trình lập kế hoạch giao nộp
+- [[summary_bep-template-qd348]] `[VN-BXD:verified]` — Mẫu BEP yêu cầu tham chiếu trực tiếp Biểu mẫu 04 (MIDP) và nơi lưu MIDP trên CDE

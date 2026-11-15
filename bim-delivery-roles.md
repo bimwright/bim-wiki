@@ -3,10 +3,10 @@ title: "BIM Delivery Roles (Appointing Party / Lead Appointed Party / Appointed 
 aliases: ["BIM roles", "Appointing Party", "Lead Appointed Party", "Appointed Party", "Vai trò BIM", "Bên chỉ định", "Bên được chỉ định"]
 tags: ["#bim", "#iso-19650", "#concept", "#roles"]
 type: concept
-source: "[[raw/core/ISO_19650_Overview]]"
+source: "[[summary_iso-19650-overview]]"
 status: draft
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-11-15
 ---
 
 # BIM Delivery Roles
@@ -38,6 +38,10 @@ Appointing Party
 - **TIDP (Task Information Delivery Plan):** Appointed Party lập — chi tiết hóa thông tin họ sẽ tạo, format, timeline
 - **Responsibility matrix:** Lead Appointed Party lập sau appointment (Stage 4) — map deliverables với người/tổ chức chịu trách nhiệm
 
+## Áp dụng trong hồ sơ Việt Nam
+
+`[COMMENTARY]` Trong hồ sơ Việt Nam, ánh xạ vai trò quản lý thông tin với trách nhiệm hợp đồng và chủ thể thủ tục; không mặc định ba vai trò ISO trùng hoàn toàn với chủ đầu tư, tư vấn và nhà thầu. Tra [[summary_nd-217-2026]], [[summary_tt-39-2026]] cho trách nhiệm pháp lý và [[summary_qd-348]] cho bảng phân công tham khảo. Việc điền RACI không thay thẩm quyền phê duyệt hoặc xác nhận dữ liệu của từng chủ thể.
+
 ## Quan hệ
 
 - **Parent:** [[bim]]
@@ -46,13 +50,13 @@ Appointing Party
 
 ## Nguồn
 
-- [[raw/core/ISO_19650_Overview]] — [[summary_iso-19650-overview]]
-- [[raw/core/ISO_19650-1]] — Clauses 3.2.3–3.2.7 `[ISO-CORE:verified]` + Clause 8 `[ISO-CORE:structure]` — xác nhận definitions; task team (3.2.7); delivery team có thể assembled by appointing party; capability vs capacity distinction (3.3.18/19); 8 assessment criteria — [[summary_iso-19650-1]]
-- [[raw/core/ISO_19650-2]] — Annex A `[ISO-CORE:verified]` — Information management assignment matrix map toàn bộ các Activity 5.1-5.8 cho 4 roles — [[summary_iso-19650-2]]
-- [[raw/core/ISO_19650-3]] — Introduction `[ISO-CORE:structure]` — Vị trí Appointing party trong Part 3 lúc này là Asset owner, nhà vận hành hoặc outsourced FM — [[summary_iso-19650-3]]
-- [[raw/core/ISO_19650-5]] — Clause 5.1 và Clause 9 `[ISO-CORE:structure]` — Khẳng định cần một "security governance lead" riêng có trách nhiệm đè trên lên framework thông thường. Quy định rõ nghĩa vụ áp tải Security requirement xuống cho các Appointed Parties. — [[summary_iso-19650-5]]
-- [[raw/core/ISO_19650-6]] — Introduction `[ISO-CORE:verified]` — Định nghĩa khía cạnh H&S (chống thương vong, nguy hiểm) là một "collective responsibility" (trách nhiệm tập thể) do toàn bộ supply chain thực thi chung chứ không giao khoán cho duy nhất một role Appointed party nào — [[summary_iso-19650-6]]
-- [[raw/national-standards/VN/QD_347_BXD]] — Khoản 4.1 `[VN-BXD:verified]` — Rẽ nhánh Appointed Party ra 2 chức danh thực thi: Kỹ thuật viên BIM (Modeller cho việc vẽ model cập nhật sau va chạm) và Điều phối BIM (Coordinator cho việc đầm chéo báo cáo giao cắt và chủ trì họp dung sai) — [[summary_qd-347]]
-- [[raw/guidance/Revit-File-Handover-Guide]] — Quy định phân quyền rõ rệt lúc giao thoa CDE: Chỉ Kỹ thuật viên BIM (Modeler) có quyền thao tác kỹ thuật rọn rác trước cửa Gate; Cấp Quản lý (Leader hoặc BIM Coordinator) là người nắm quyền cầm "Checklist" soát thẻ Approve mở cho qua cửa Gate (WIP → Shared, Shared → Published). — [[summary_revit-handover]]
-- [[raw/national-standards/VN/templates/BEP_Template_QD348]] `[VN-BXD:verified]` — Mẫu BEP cung cấp ma trận RACI và danh mục liên hệ/vai trò BIM để vận hành trách nhiệm theo từng bên tham gia dự án — [[summary_bep-template-qd348]]
-- [[raw/national-standards/VN/templates/Pre_BEP_Template_QD348]] `[VN-BXD:verified]` — Mẫu Pre-BEP cũng có phần tổ chức BIM / trách nhiệm, dùng để chốt vai trò trước khi lập BEP đầy đủ — [[summary_pre-bep-template-qd348]]
+- [[summary_iso-19650-overview]]
+- [[summary_iso-19650-1]] — Clauses 3.2.3–3.2.7 `[ISO-CORE:verified]` + Clause 8 `[ISO-CORE:structure]` — xác nhận definitions; task team (3.2.7); delivery team có thể assembled by appointing party; capability vs capacity distinction (3.3.18/19); 8 assessment criteria
+- [[summary_iso-19650-2]] — Annex A `[ISO-CORE:verified]` — Information management assignment matrix map toàn bộ các Activity 5.1-5.8 cho 4 roles
+- [[summary_iso-19650-3]] — Introduction `[ISO-CORE:structure]` — Vị trí Appointing party trong Part 3 lúc này là Asset owner, nhà vận hành hoặc outsourced FM
+- [[summary_iso-19650-5]] — Clause 5.1 và Clause 9 `[ISO-CORE:structure]` — Khẳng định cần một "security governance lead" riêng có trách nhiệm đè trên lên framework thông thường. Quy định rõ nghĩa vụ áp tải Security requirement xuống cho các Appointed Parties.
+- [[summary_iso-19650-6]] — Introduction `[ISO-CORE:verified]` — Định nghĩa khía cạnh H&S (chống thương vong, nguy hiểm) là một "collective responsibility" (trách nhiệm tập thể) do toàn bộ supply chain thực thi chung chứ không giao khoán cho duy nhất một role Appointed party nào
+- [[summary_qd-347]] — Khoản 4.1 `[VN-BXD:verified]` — Rẽ nhánh Appointed Party ra 2 chức danh thực thi: Kỹ thuật viên BIM (Modeller cho việc vẽ model cập nhật sau va chạm) và Điều phối BIM (Coordinator cho việc đầm chéo báo cáo giao cắt và chủ trì họp dung sai)
+- [[summary_revit-handover]] — Quy định phân quyền rõ rệt lúc giao thoa CDE: Chỉ Kỹ thuật viên BIM (Modeler) có quyền thao tác kỹ thuật rọn rác trước cửa Gate; Cấp Quản lý (Leader hoặc BIM Coordinator) là người nắm quyền cầm "Checklist" soát thẻ Approve mở cho qua cửa Gate (WIP → Shared, Shared → Published).
+- [[summary_bep-template-qd348]] `[VN-BXD:verified]` — Mẫu BEP cung cấp ma trận RACI và danh mục liên hệ/vai trò BIM để vận hành trách nhiệm theo từng bên tham gia dự án
+- [[summary_pre-bep-template-qd348]] `[VN-BXD:verified]` — Mẫu Pre-BEP cũng có phần tổ chức BIM / trách nhiệm, dùng để chốt vai trò trước khi lập BEP đầy đủ
