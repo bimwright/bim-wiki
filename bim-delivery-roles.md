@@ -44,6 +44,8 @@ Appointing Party
 
 ## Quan hệ
 
+- **Bảng phân công tham khảo:** [[template-vai-tro-trach-nhiem-qd348-2021]] — đủ 38 nhiệm vụ nguồn và ma trận điền riêng cho dự án; [[template-nang-luc-bim-qd348-2021]] dùng thu thập minh chứng nhân sự/năng lực.
+
 - **Parent:** [[bim]]
 - **Issues:** [[eir]] (Appointing Party), [[bep]] (Lead Appointed Party)
 - **Works within:** [[cde]] — mọi thông tin đều chảy qua CDE

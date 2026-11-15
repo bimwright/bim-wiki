@@ -88,6 +88,8 @@ RACI-type: Responsible · Accountable · Consulted · Informed.
 
 ## Quan hệ
 
+- **Bảng điền theo nguồn 2021:** Biểu mẫu 04 trong [[template-bep-qd348-2021]] giữ nhật ký phiên bản, danh mục tệp, từng mốc giao và bảng mã; dùng cùng [[template-eir-qd348-2021]].
+
 - **Parent:** [[bim-delivery-roles]] — Lead Appointed Party lập MIDP; Appointed Party lập TIDP
 - **Contains:** [[information-container]] — TIDP list các containers cần produce
 - **References:** [[loin]] — LOIN được specify per container trong TIDP

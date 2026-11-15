@@ -26,7 +26,7 @@ Tại QĐ 347, thay vì định nghĩa chung chung, LOD được băm nhỏ thà
 
 1. **Hình học và hạ tầng (Phụ lục 01; Phụ lục 03 có cả LOD và LOI):**
    - Liệt kê cụ thể từng bộ phận.
-   - Thường thì: Cơ sở (LOD 100-200), Kỹ thuật (LOD 200-300), BVTC (LOD 350-400). Duy nhất *Đường bộ/Đường sắt* phải đạt LOD 300 từ Thiết kế cơ sở.
+   - Chọn mức theo đúng bảng cấu kiện và giai đoạn, không gán một khoảng chung cho mọi mô hình. Phụ lục 03 có ví dụ đường bộ/đường sắt LOD 300/350/400 (PDF tr.122), không phải ngưỡng bắt buộc toàn ngành.
 
 2. **Thông tin phi hình học (Phụ lục 02; Phụ lục 04 riêng cho cầu):**
    - Chứa Master Attribute Palette (Tham số nhận dạng, Tham số định vị, Hình học, Quy cách Kỹ thuật, Vật liệu).
@@ -42,7 +42,7 @@ Tại QĐ 347, thay vì định nghĩa chung chung, LOD được băm nhỏ thà
 
 - **Đối chiếu:** [[loin]] — nhu cầu thông tin theo mục đích; không có phép đổi tự động từ LOD sang LOIN.
 - **Parent:** Hướng dẫn chính thức tại [[summary_qd-347]].
-- **Detail:** [[lod-levels-vn]] — Định nghĩa LOD 100-500 BIMForum, ánh xạ Phase 2-5 (QĐ 347 Phụ lục 02) ↔ LOD, Bảng 7.4 %MEP, pattern phụ kiện trễ 1 phase, worked example "MEP LOD 400".
+- **Detail:** [[lod-levels-vn]] — Định nghĩa LOD 100-500 BIMForum, ánh xạ Phase 2-5 (QĐ 347 Phụ lục 02) ↔ LOD, Bảng tại mục 7.4 %MEP, pattern phụ kiện trễ 1 phase, worked example "MEP LOD 400".
 
 ## Nguồn
 

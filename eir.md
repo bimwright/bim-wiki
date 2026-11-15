@@ -32,6 +32,8 @@ updated: 2026-11-15
 
 ## Quan hệ
 
+- **Mẫu điền theo nguồn 2021:** [[template-eir-qd348-2021]] — đủ 9 mục và 5 biểu mẫu vận hành; [[template-pre-bep-qd348-2021]] là phản hồi sơ bộ.
+
 - **Parent:** [[information-requirements-hierarchy]]
 - **Issued by:** [[bim-delivery-roles]] — Appointing Party phát hành EIR
 - **Responded to by:** [[bep]] — Lead Appointed Party lập BEP đáp ứng EIR

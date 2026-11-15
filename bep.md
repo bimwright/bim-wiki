@@ -35,6 +35,8 @@ updated: 2026-11-15
 
 ## Quan hệ
 
+- **Mẫu điền:** [[template-pre-bep-qd348-2021]], [[template-bep-qd348-2021]]; đầu vào [[template-eir-qd348-2021]]; minh chứng [[template-nang-luc-bim-qd348-2021]].
+
 - **Parent:** [[bim]]
 - **Responds to:** [[eir]] — BEP là response của delivery team đối với EIR
 - **Contains:** MIDP (Master Information Delivery Plan), TIDPs (Task Information Delivery Plans)

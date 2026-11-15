@@ -3,10 +3,10 @@ title: "Quyết định 347/QĐ-BXD (Hướng dẫn chi tiết BIM)"
 aliases: ["QD 347", "QĐ 347/QĐ-BXD", "Vietnam BIM Guide 347"]
 tags: ["#bim", "#qd347", "#vietnam", "#standard", "#summary"]
 type: summary
-source: "[[raw/national-standards/VN/QD_347_BXD]]"
+source: "https://www.quangninh.gov.vn/So/soxaydung/Trang/ChiTietTinTuc.aspx?nid=5361"
 status: draft
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-11-15
 ---
 
 # Quyết định 347/QĐ-BXD — Hướng dẫn chi tiết áp dụng BIM
@@ -15,28 +15,30 @@ updated: 2026-04-18
 
 ## Nội dung tóm tắt
 
+`[VN-BXD:verified]` Đây là **hướng dẫn tham khảo cho công trình dân dụng và hạ tầng kỹ thuật đô thị**, không phải một “tiêu chuẩn cơ sở” hay quy chuẩn BIM toàn quốc (bản PDF 158 trang, bìa tr.2, phạm vi tr.8). `status: draft` là trạng thái biên tập trang. Tra nghĩa vụ pháp lý theo [[summary_nd-217-2026]] và [[summary_tt-34-2026]]; chọn yêu cầu kỹ thuật theo đúng công trình, giai đoạn và hợp đồng.
+
 ### 1. Dân dụng: Kiến trúc - Kết cấu - Cơ điện
 `[VN-BXD:verified]` Cung cấp bộ quy định cứng tay cho nhóm làm nghề:
 - **Định dạng mở:** IFC/DXF (Kiến trúc, kết cấu), BCF (phối hợp va chạm), gbXML (năng lượng).
 - **Mã màu MEP:** Gắn mã màu RGB cụ thể (vd: nước lạnh 0,63,255; nước nóng 255,60,60; báo cháy 255,0,0) tham khảo từ chuẩn GSA Mỹ.
-- **Xử lý xung đột (Clash detection):** Lập quy trình 7 bước, quy định dung sai va chạm hợp pháp (±100mm ở TK Kỹ Thuật, ±50mm lúc Đấu thầu). Quy định loại trừ ống <50mm khỏi clash check MEP.
+- **Xử lý xung đột (Clash detection):** Hướng dẫn quy trình phối hợp và dung sai tham khảo (100 mm ở TK Kỹ Thuật, 50 mm lúc Đấu thầu; Bảng tại mục 7.4, PDF tr.40). Phạm vi kiểm tra từng hệ thống phải được xác định trong EIR/BEP, không coi một dung sai minh họa là giới hạn pháp lý chung.
 
 ### 2. Hạ tầng kỹ thuật (Giao thông, Cấp thoát nước)
 Quy định cực kỳ tỉ mỉ về mô hình bề mặt (Surface topology): 
-- Điểm Breaklines tại các nút cong phải dưới cự ly tối đa (vd R<39 thì điểm cách 0.5m), không cho tam giác lưới cắt qua Breakline.
-- **Giao thông** là bộ môn khắt khe nhất, yêu cầu LOD 300 từ Thiết kế cơ sở và LOD 400 từ Bản vẽ thi công.
-- Có thư viện quy chuẩn phụ lục riêng phục vụ hệ thống Cầu tĩnh (Phụ lục 04).
+- Với đoạn cong bán kính 1–39 m, Bảng 5 hướng dẫn khoảng cách R/40, tối thiểu 0,5 m (PDF tr.44); không diễn giải mọi R dưới 39 m đều dùng khoảng cách 0,5 m.
+- **Ví dụ hạ tầng:** Phụ lục 03 có bảng ví dụ đường bộ/đường sắt với LOD 300/350/400 theo giai đoạn (PDF tr.122). Đây không phải một mức bắt buộc chung cho mọi công trình giao thông.
+- Phụ lục 04 trình bày mức độ phát triển thông tin **phi hình học cho công trình cầu** (PDF tr.150–157), không phải một thư viện quy chuẩn riêng.
 
 ### 3. Vấn đề LOD 
-Trong khi thế giới theo ISO 19650 đang chuyển sang LOIN, QĐ 347 dựa vững chắc vào **BIMForum (2019) Level of Development Specification**. Sự sáng tạo là nó chẻ phân định riêng bảng LOD Không Gian Hình Học (Phụ lục 1 & 3) và LOD Thông tin Phi Hình học (Phụ lục 2 & 4). 
+`[VN-BXD:verified]` QĐ 347 tham khảo **BIMForum (2019) Level of Development Specification** (mục 2, PDF tr.10). Phụ lục 01 về hình học dân dụng, Phụ lục 02 về thuộc tính dân dụng; Phụ lục 03 có cả LOD/LOI cho một số cấu kiện hạ tầng và Phụ lục 04 về thông tin phi hình học cầu (PDF tr.51–157). Không xem bốn phụ lục là hai cặp hình học/phi hình học hoàn toàn đối xứng.
 - *(Xem chi tiết tại [[lod-vn]])*
 
 ## Quan hệ
 
-- **Companion:** QĐ 348/QĐ-BXD (Văn bản vĩ mô về khung quản lý - ISO 19650).
+- **Companion:** [[summary_qd-348]] và bộ mẫu [[template-eir-qd348-2021]], [[template-bep-qd348-2021]].
 - **Relates to:** [[bim-delivery-roles]] (Vai trò thành viên), [[loin]].
 - **New concepts:** [[lod-vn]]
 
 ## Nguồn
 
-- [[raw/national-standards/VN/QD_347_BXD]] — Nguồn nội dung pháp lý chính để lập hướng dẫn này.
+- [Sở Xây dựng Quảng Ninh đăng Hướng dẫn chi tiết](https://www.quangninh.gov.vn/So/soxaydung/Trang/ChiTietTinTuc.aspx?nid=5361) — PDF “Hướng dẫn chi tiết”, 158 trang; phạm vi tr.8, LOD tr.10, MEP tr.32–40, Phụ lục 01 tr.51–55, Phụ lục 02 tr.56–121, Phụ lục 03 tr.122–149, Phụ lục 04 tr.150–157. `[VN-BXD:verified]` Các ví dụ kỹ thuật cũ ngoài phần đối chiếu này không được coi là đã tái kiểm toán toàn bộ.

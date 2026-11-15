@@ -45,14 +45,14 @@ updated: 2026-11-15
 
 `[VN-BXD:verified]` QĐ 347 áp dụng **hai thang đo riêng biệt** cho MEP, không thay thế nhau:
 
-**(a) Bảng 7.4 — Mức mô hình hoá MEP theo %** (PDF tr.40, cho Phần 1 dân dụng):
+**(a) Bảng tại mục 7.4 — Mức mô hình hoá MEP theo %** (PDF tr.40, cho Phần 1 dân dụng):
 
 | Giai đoạn | Mức MEP (%) | Clash tolerance |
 |---|---|---|
 | Thiết kế sơ bộ | **10%** | (không clash) |
 | Thiết kế cơ sở | **30%** | (không clash) |
-| Thiết kế kỹ thuật | **60%** | **±100mm** |
-| **Giai đoạn đấu thầu** | **90%** | **±50mm** |
+| Thiết kế kỹ thuật | **60%** | **100 mm** |
+| **Giai đoạn đấu thầu** | **90%** | **50 mm** |
 | Giai đoạn thi công | **100%** | **Triệt để** |
 
 **(b) Phase 2-5 của Phụ lục 02** (áp dụng cho tất cả bộ môn gồm MEP, về thuộc tính phi hình học):
@@ -84,17 +84,17 @@ updated: 2026-11-15
 
 **Bỏ cột:** Cao độ chân/đỉnh · Diện tích · Khối tích · Chống cháy/Cách nhiệt/Cách âm
 
-### 6. Per-discipline LOD ceiling
+### 6. Ví dụ mức phát triển theo bộ môn
 
-`[VN-BXD:verified]` (từ [[summary_qd-347]] + raw bảng Phụ lục 03)
+`[COMMENTARY]` Bảng diễn giải tham khảo từ ví dụ Phụ lục 03 và phần MEP của [[summary_qd-347]], không phải các mức trần hoặc nghĩa vụ chung. Chi tiết từng thuộc tính trong các dòng tổng hợp cũ cần đối chiếu lại với bảng nguồn khi áp dụng.
 
-| Bộ môn | Ceiling LOD | Ghi chú |
+| Bộ môn | Mức tham khảo | Ghi chú |
 |---|---|---|
-| Đường bộ / đường sắt | **LOD 300 từ TKCS; LOD 400 từ BVTC** | Khắt khe nhất trong hạ tầng (cao hơn mặc định 1 bậc) |
+| Đường bộ / đường sắt | **LOD 300 từ TKCS; LOD 400 từ BVTC** | Ví dụ Phụ lục 03, PDF tr.122; không suy thành yêu cầu cho mọi công trình giao thông |
 | Móng BT đúc sẵn | LOD 400 | + cốt thép (LOD 300), cường độ BT (LOD 350), dung sai cao độ + nhà sản xuất (LOD 400) |
 | Đường ống hạ tầng | LOD 400 | LOD 350: vật liệu + công suất + hệ thống; LOD 400: + chiều dày vật liệu + vị trí van |
 | Hệ thống thoát nước | LOD 400 | Trễ hơn ống hiện trạng 1 bậc |
-| MEP dân dụng | (dùng Bảng 7.4 %) | **KHÔNG dùng LOD 100-500 trực tiếp** — dùng thang % mức mô hình hoá |
+| MEP dân dụng | Bảng tại mục 7.4 dùng % mức mô hình hóa | Đọc cùng bảng thuộc tính và yêu cầu cấu kiện; không suy rằng MEP chỉ có thang % và không có yêu cầu LOD |
 
 ### 7. Worked example — "MEP LOD 400" nghĩa là gì?
 
@@ -104,8 +104,8 @@ updated: 2026-11-15
 - Cấu kiện MEP đạt chi tiết shop drawing — sẵn sàng chế tạo/lắp đặt
 - Bao gồm: thiết bị chính + tuyến chính + **phụ kiện ống đầy đủ** (không còn trễ 1 phase)
 - Kết nối liên bộ môn đã xử lý (interfaces)
-- Theo Bảng 7.4: tương đương mức **90% (đấu thầu)** hoặc **100% (thi công)**
-- Clash detection **±50mm** (đấu thầu) hoặc **triệt để** (thi công)
+- Theo Bảng tại mục 7.4: tương đương mức **90% (đấu thầu)** hoặc **100% (thi công)**
+- Clash detection **50 mm** (đấu thầu) hoặc **triệt để** (thi công)
 
 **Về phi hình học (Phụ lục 02 — Phase 4):**
 - Các thuộc tính của Phase 2 + 3 đã có (công suất, lưu lượng, điện áp, áp suất tĩnh, vật liệu, kết nối, sleeve)
@@ -114,13 +114,13 @@ updated: 2026-11-15
 
 **Ambiguity cần làm rõ trong BEP:**
 
-QĐ 347 có **2 thang đo song song** cho MEP (% Bảng 7.4 vs Phase/LOD Phụ lục 02). Nếu hợp đồng nói "MEP LOD 400", phải xác định trong BEP/EIR:
+QĐ 347 có **2 thang đo song song** cho MEP (% Bảng tại mục 7.4 vs Phase/LOD Phụ lục 02). Nếu hợp đồng nói "MEP LOD 400", phải xác định trong BEP/EIR:
 1. Thang nào là chuẩn chính? (LOD 400 hay 90% hay 100%?)
 2. Manufacturer data có bắt buộc không? (QĐ 347: không — trừ khi CĐT yêu cầu riêng)
 3. Connections/kết nối xử lý triệt để chưa? (LOD 350 vs LOD 400)
 4. Clash tolerance áp dụng ngưỡng nào?
 
-**Khuyến nghị thực tiễn:** Thay vì dùng "LOD 400" một mình cho MEP, specify rõ trong EIR: *"MEP đạt mức mô hình hoá 90% theo Bảng 7.4 QĐ 347 tại giai đoạn đấu thầu, clash tolerance ±50mm, thuộc tính phi hình học đạt Phase 4 Phụ lục 02 ngoại trừ manufacturer ID (hoãn đến Phase 5)."*
+**Khuyến nghị thực tiễn:** Thay vì dùng "LOD 400" một mình cho MEP, specify rõ trong EIR: *"MEP đạt mức mô hình hoá 90% theo Bảng tại mục 7.4 QĐ 347 tại giai đoạn đấu thầu, clash tolerance 50 mm, thuộc tính phi hình học đạt Phase 4 Phụ lục 02 ngoại trừ manufacturer ID (hoãn đến Phase 5)."*
 
 ## Áp dụng trong hồ sơ Việt Nam
 
@@ -138,7 +138,7 @@ QĐ 347 có **2 thang đo song song** cho MEP (% Bảng 7.4 vs Phase/LOD Phụ l
 
 - [[summary_qd-347]] `[VN-BXD:verified]`:
   - Phần 1 mục 2 "Mức độ phát triển thông tin (LOD)" (PDF tr.10) — tham khảo BIMForum 2019
-  - Phần 1 mục 7 "Yêu cầu thông tin Bộ môn Cơ điện (MEP)" (PDF tr.32–40) — Bảng 7.4 tại tr.40
+  - Phần 1 mục 7 "Yêu cầu thông tin Bộ môn Cơ điện (MEP)" (PDF tr.32–40) — Bảng tại mục 7.4 tại tr.40
   - Phụ lục 02 Master Attribute Palette (chú giải tại PDF tr.57) — yêu cầu thuộc tính theo Phase; bảng LOD xấp xỉ ở trên là diễn giải của wiki
   - Phụ lục 03 LOD hạ tầng — per-discipline LOD ceilings
 - BIMForum 2019 LOD Specification — ngoài phạm vi repo, chỉ được QĐ 347 viện dẫn. Không có raw file.

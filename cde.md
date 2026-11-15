@@ -36,6 +36,8 @@ updated: 2026-11-15
 
 ## Quan hệ
 
+- **Bảng áp dụng:** Biểu mẫu 04 của [[template-eir-qd348-2021]] và Biểu mẫu 05 của [[template-bep-qd348-2021]] giữ ma trận quyền nguồn; các bên phải thống nhất quyền thực tế của dự án.
+
 - **Parent:** [[iso-19650]]
 - **Used by:** [[pim]], [[aim]] — cả hai đều được quản lý trong CDE
 - **Related:** [[bim-delivery-roles]] — Appointing Party nhận thông tin từ Published state; [[eir]] — Exchange Information Requirements định nghĩa cái gì được publish lên CDE
