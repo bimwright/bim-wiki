@@ -15,7 +15,7 @@ updated: 2026-11-15
 
 # bim-wiki
 
-> **Lưu ý:** Đây là repo **staging** cho kho tri thức [bim-wiki](https://github.com/bimwright/bim-wiki) công khai (CC-BY-SA 4.0). Nội dung ở đây được chuẩn bị trước khi được đăng lên repo công khai.
+> **bim-wiki** là kho tri thức BIM công khai (CC-BY-SA 4.0). Bắt đầu từ [index](index.md) để tìm summary nguồn và mẫu điền. Mỗi mẫu ghi rõ phiên bản nguồn, phạm vi và tình trạng dự thảo.
 
 Mình bắt đầu viết mấy cái note này cho chính mình. Mỗi lần viết BEP là một lần phải tra chéo ISO 19650 với 4 quyết định (QĐ 347, QĐ 348, QĐ 1057, QĐ 2500) để hiểu thuật ngữ nào đang thực sự áp dụng cho dự án — và lần nào đóng máy xong là lần đó quên sạch mapping.
 

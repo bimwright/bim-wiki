@@ -15,7 +15,7 @@ updated: 2026-11-15
 
 # bim-wiki
 
-> **Note:** This is the **staging** repository for the public [bim-wiki](https://github.com/bimwright/bim-wiki) knowledge base (CC-BY-SA 4.0). Content here is prepared before being published to the public repo.
+> **bim-wiki** is a public BIM knowledge base (CC-BY-SA 4.0). Start with the [index](index.md) for source summaries and fillable templates. Each template identifies its source version, scope and draft status.
 
 I started writing these notes for myself. Every BEP meant cross-referencing ISO 19650 against four Vietnamese decisions (QĐ 347, QĐ 348, QĐ 1057, QĐ 2500) to figure out which term actually applied to the project in front of me — and every time I closed the laptop, I forgot the mapping.
 
