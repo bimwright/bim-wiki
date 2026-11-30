@@ -13,6 +13,7 @@ The **original contributions of bimwright** in this repository:
 - Arrangement: how pages are structured, cross-linked, and sequenced
 - Editorial commentary, comparison tables, and synthesized explanations
 - Per-page TL;DRs and glossary paraphrases
+- Template presentation, placeholders, self-checks and clearly marked bimwright additions
 
 ## What is NOT licensed by this repository
 
@@ -38,6 +39,15 @@ normative original.
 
 We do not claim our paraphrase is ISO-authoritative. For contractual or normative
 use, refer to the official ISO publication.
+
+## Template versions and additions
+
+The [template catalog](index.md#templates) distinguishes the current QĐ 1986/2026,
+local Quảng Ngãi, and legacy QĐ 348/2021 (superseded 2026-11-18) source families.
+Each template identifies its source, version, scope and supersession status, and
+distinguishes source content from bimwright additions. An editorial `status: draft`
+is separate from the status of the source document. Placeholder values and
+illustrative assignments still need to be completed for the project.
 
 ## If you contribute
 

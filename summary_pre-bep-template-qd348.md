@@ -1,45 +1,51 @@
 ---
 title: "Summary — Pre-BEP Template theo QĐ 348"
 aliases: ["Pre-BEP Template QĐ 348", "Mẫu Pre-BEP QĐ 348"]
-tags: ["#bim", "#vietnam", "#qd348", "#summary", "#pre-bep-template"]
+tags: ["#bim", "#vietnam", "#qd348", "#summary", "#pre-bep-template", "#legacy"]
 type: summary
-source: "[[raw/national-standards/VN/templates/Pre_BEP_Template_QD348]]"
+source: "https://www.quangninh.gov.vn/So/soxaydung/Lists/TinTuc/Attachments/5361/1.%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20chung.pdf"
 status: draft
 created: 2026-04-18
-updated: 2026-04-18
+updated: 2026-11-30
+superseded_by: template-pre-bep-qd1986-2026
 ---
 
 # Summary — Pre-BEP Template theo QĐ 348
 
-> **TL;DR:** Mẫu Pre-BEP theo QĐ 348 là khung sơ bộ cho giai đoạn tender / pre-appointment: có bảng kiểm soát tài liệu, 7 nhóm nội dung chính, và khối xác nhận để điền trực tiếp rồi xuất sang `.docx`.
+> **ĐÃ BỊ THAY THẾ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[template-pre-bep-qd1986-2026]] (tổng quan tại [[summary_qd-1986]]).
+
+> **TL;DR:** Mẫu 6a là bảy mục tối thiểu nhà thầu phản hồi EIR trước khi thống nhất BEP. Bản điền có trong repo tại [[template-pre-bep-qd348-2021]]; mẫu nguồn không có bảng kiểm soát hoặc khối ký riêng.
+
+## Tình trạng nguồn và bản mẫu
+
+`[VN-BXD:verified]` Mẫu 6a nằm ở **Phụ lục 02**, PDF tr.89–90 của hướng dẫn 2021, không phải Phụ lục 03 BEP. `status: draft` là trạng thái trang wiki. Placeholder và cách trình bày là phần bimwright được nhận diện trong trang mẫu; không phải văn bản pháp lý mới.
 
 ## Nội dung tóm tắt
 
-- Tài liệu chuẩn hóa một Pre-BEP rút gọn theo QĐ 348/QĐ-BXD, bám theo `Mẫu số 6a - Kế hoạch thực hiện BIM sơ bộ`.
-- Cấu trúc gồm bảng thông tin tài liệu, 7 mục nội dung tối thiểu, và khối xác nhận cuối trang:
-  - Mục tiêu, mục đích BIM
-  - Các nội dung áp dụng BIM
-  - Chiến lược tạo lập mô hình
-  - Mức độ chi tiết mô hình
-  - Ma trận trách nhiệm
-  - Quy trình quản lý thông tin
-  - Vai trò và trách nhiệm BIM
-- Mẫu dùng nhiều placeholder `{{...}}` để đội dự án điền trực tiếp, nên phù hợp làm đầu vào tender response hoặc bản làm việc nội bộ trước khi chốt BEP đầy đủ.
-- Provenance tags trong raw có chủ đích:
-  - `[VN-BXD:verified]` cho nội dung bám sát mẫu quốc gia.
-  - `[COMMENTARY]` cho các phần Markdown hóa và khối xác nhận phục vụ xuất `.docx`.
+`[VN-BXD:verified]` Nguồn mở đầu yêu cầu nhà thầu tham khảo EIR, cân đối nguồn lực, tiến độ và khả năng đáp ứng; bảy mục gồm:
+
+1. Mục tiêu/mục đích: chấp thuận hoặc đề xuất sửa mục tiêu của chủ đầu tư.
+2. Nội dung áp dụng: xác nhận nội dung bắt buộc và tùy chọn đề xuất.
+3. Chiến lược tạo lập: phân chia mô hình, phối hợp, phát hiện/tránh xung đột.
+4. Mức độ chi tiết: chấp thuận hoặc đề xuất sửa yêu cầu EIR.
+5. Ma trận trách nhiệm: nhóm thực hiện, sản phẩm, thời điểm giao theo mốc dự án, dẫn Mẫu 9a.
+6. Quản lý thông tin: cộng tác, CDE/nền tảng/workflow, QA và xét duyệt trước trình chủ đầu tư.
+7. Vai trò/trách nhiệm: sơ đồ tổ chức và hồ sơ cá nhân thực hiện BIM.
+
+Căn cứ: Mẫu 6a, PDF tr.89–90. Không có “Căn cứ EIR” là trường in riêng, control table hay signature block trong mẫu gốc.
+
+## Triển khai
+
+`[COMMENTARY]` Chỉ áp dụng khi đối chiếu hồ sơ lịch sử lập theo QĐ 348/2021 trước mốc 18/11/2026 (dự án mới dùng [[template-pre-bep-qd1986-2026]]; lưu ý `Mẫu 4a` đã bị bãi bỏ hoàn toàn trong [[summary_qd-1986]]). Điền phản hồi với đúng phiên bản EIR, giữ danh mục khác biệt cần thống nhất. Trong bộ QĐ 348 lịch sử, [[template-nang-luc-bim-qd348-2021]] và [[template-vai-tro-trach-nhiem-qd348-2021]] là minh chứng/bảng tham chiếu trước khi triển khai [[template-bep-qd348-2021]]. Nếu thêm thông tin kiểm soát hoặc xác nhận, ghi đó là bổ sung dự án, không gán cho nguồn.
 
 ## Quan hệ
 
-- **Parent:** [[summary_qd-348]]
-- **Sibling template:** [[summary_bep-template-qd348]] — bản BEP đầy đủ hơn; Pre-BEP là khung sơ bộ trước khi chuyển sang template vận hành chi tiết.
-- **Related concepts:** [[bep]], [[eir]], [[cde]], [[lod-vn]], [[bim-delivery-roles]]
+- **Bản thay thế (QĐ 1986/QĐ-BXD):** [[template-pre-bep-qd1986-2026]], [[summary_qd-1986]].
+- **Bản điền lịch sử:** [[template-pre-bep-qd348-2021]]; **đầu vào:** [[template-eir-qd348-2021]].
+- **Nguồn:** [[summary_qd-348]]; **BEP đầy đủ:** [[summary_bep-template-qd348]].
+- **Tình trạng biến thể:** [[pre-bep-template-qd348-variants]].
+- **Khái niệm:** [[bep]], [[eir]], [[cde]], [[lod-vn]], [[bim-delivery-roles]].
 
 ## Nguồn
 
-- [[raw/national-standards/VN/templates/Pre_BEP_Template_QD348]] — Mẫu Pre-BEP rút gọn theo QĐ 348, có bảng thông tin tài liệu, 7 mục chính và khối xác nhận.
-- [[raw/national-standards/VN/QD_348_BXD]] — Phụ lục 03 và ngữ cảnh chuẩn hóa Pre-BEP/BEP của bộ template quốc gia — [[summary_qd-348]]
-
-### Biến thể
-
-- **V1_StandardFit:** So sánh chi tiết tại [[pre-bep-template-qd348-variants]] — bám sát Mẫu số 6a gốc (placeholder `___ [Ghi <hint>]` thay vì `{{...}}`, không có `## Thông tin tài liệu`, không có `### 7.2 Hồ sơ năng lực nhân sự`, không có signature block, 0 `[COMMENTARY]`) (source: [[raw/national-standards/VN/templates/Pre_BEP_Template_QD348_V1_StandardFit]]).
+- [PDF Hướng dẫn chung QĐ 348](https://www.quangninh.gov.vn/So/soxaydung/Lists/TinTuc/Attachments/5361/1.%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20chung.pdf), Phụ lục 02 Mẫu 6a, PDF tr.89–90. `[VN-BXD:verified]`

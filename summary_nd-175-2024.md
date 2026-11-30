@@ -3,19 +3,20 @@ title: "Nghị định 175/2024/NĐ-CP — Điều 8 áp dụng BIM"
 aliases: ["NĐ 175/2024", "ND 175 2024 CP", "Nghi dinh 175"]
 tags: ["#bim", "#nd175", "#vietnam", "#standard", "#summary"]
 type: summary
-source: "[[raw/national-standards/VN/ND_175_2024_CP]]"
+source: "https://vanban.chinhphu.vn/?classid=1&docid=212166&pageid=27160&typegroupid=4"
 status: draft
 created: 2026-04-19
-updated: 2026-08-27
+updated: 2026-11-15
+superseded_by: summary_nd-217-2026
 ---
 
 # Nghị định 175/2024/NĐ-CP — Điều 8 áp dụng BIM
 
 > **TL;DR:** NĐ 175/2024 Điều 8 (IFC 4.0, ≤500 MB, nhóm B × cấp II) **hết hiệu lực 01/07/2026**, bị NĐ 217/2026 thay. Giữ trang này cho hồ sơ lập trước mốc đó.
 
-## Hết hiệu lực
+## Tình trạng pháp lý và chuyển tiếp
 
-`[VN-CP:web-verified]` Từ **01/07/2026**, NĐ 175/2024 hết hiệu lực theo Điều 75 NĐ 217/2026/NĐ-CP (Cổng TTĐT Chính phủ [docid=218509](https://vanban.chinhphu.vn/?pageid=27160&docid=218509)). Hồ sơ BIM lập khi NĐ 175 còn hiệu lực vẫn đúng với thời điểm lập — đối chiếu sang Điều 8 NĐ 217 khi kế thừa, không làm lại từ đầu `[COMMENTARY]`.
+`[VN-CP:verified]` Từ **01/07/2026**, NĐ 175/2024 hết hiệu lực theo Điều 75 khoản 1–2 NĐ 217/2026 (bản ký PDF tr.76). Điều 76 khoản 1–5 (PDF tr.77–78) phân biệt hồ sơ đã có kết quả thẩm định, hồ sơ đã trình và đủ điều kiện, hồ sơ chưa đủ điều kiện, thiết kế đã/chưa phê duyệt. Chỉ một số tình huống tiếp tục theo NĐ 175; không có kết luận chung rằng mọi hồ sơ cũ được miễn BIM hoặc không cần điều chỉnh. Đọc [[summary_nd-217-2026]] để đối chiếu đúng mốc thủ tục. `status: draft` là trạng thái trang.
 
 **Không tìm thấy** thông tư Bộ Xây dựng thi hành Điều 8 khoản 6 NĐ 175 trong cửa sổ 2026-04-01 → 2026-08-27 (query: “Thông tư hướng dẫn Nghị định 175 Điều 8 BIM”, “hướng dẫn áp dụng BIM TT-BXD 2026”). Mâu thuẫn QĐ 258 vs NĐ 175 **không** được giải bằng một TT riêng; NĐ 175 bị thay nguyên văn bản. Xem [[summary_nd-217-2026]].
 
@@ -52,8 +53,9 @@ Khác với [[summary_qd-258-ttg]]: NĐ 175 không phân biệt theo **nguồn v
 - **Replaced by:** [[summary_nd-217-2026]] (hiệu lực 01/07/2026).
 - **Companion (lịch sử):** [[summary_qd-258-ttg]] — hai bộ tiêu chí khi NĐ 175 còn hiệu lực; ma trận hiện hành: [[bim-applicability-matrix-vn]].
 - **Hierarchy (cũ):** Luật Xây dựng 50/2014 + 62/2020 → NĐ 175/2024. Từ 01/07/2026: [[summary_luat-135-2025]] → NĐ 217.
-- **Overlays on:** [[summary_tt-09-2024]] — chi phí BIM (còn hiệu lực riêng, không tự hết theo NĐ 175).
+- **Cost (lịch sử):** [[summary_tt-09-2024]] — được TT 38/2026 thay cùng ngày 01/07/2026 theo căn cứ riêng; xem [[summary_tt-38-2026]].
 
 ## Nguồn
 
-- [[raw/national-standards/VN/ND_175_2024_CP]] — Điều 8 (nguồn: thuvienphapluat.vn + qlda.gxd.vn).
+- [NĐ 175/2024 trên Cổng Chính phủ](https://vanban.chinhphu.vn/?classid=1&docid=212166&pageid=27160&typegroupid=4) — nguồn lịch sử Điều 8.
+- [NĐ 217/2026 bản ký](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/217-ndcp.signed.pdf) — Điều 75–76, PDF tr.76–78, căn cứ hết hiệu lực và chuyển tiếp.

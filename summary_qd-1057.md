@@ -3,15 +3,20 @@ title: "Quyết định 1057/QĐ-BXD — Hướng dẫn tạm thời áp dụng 
 aliases: ["QĐ 1057/QĐ-BXD", "QD 1057 BXD", "Hướng dẫn tạm thời BIM 2017"]
 tags: ["#bim", "#qd1057", "#vietnam", "#standard", "#summary", "#legacy"]
 type: summary
-source: "[[raw/national-standards/VN/QD_1057_BXD]]"
+source: "[[summary_qd-348]]"
 status: draft
 created: 2026-04-19
-updated: 2026-04-19
+updated: 2026-11-30
+superseded_by: summary_qd-348
 ---
 
 # Quyết định 1057/QĐ-BXD — Hướng dẫn tạm thời áp dụng BIM
 
-> **TL;DR:** QĐ 1057/QĐ-BXD (Bộ XD, 11/10/2017) công bố hướng dẫn tạm thời 8 phần áp dụng BIM giai đoạn thí điểm theo Đề án 2500. Đã bị [[summary_qd-348]] (2021) thay thế hoàn toàn cho mục đích framework; còn giá trị tham khảo lịch sử cho Phần II (hợp đồng) và Phần III (dự toán tư vấn BIM).
+> **TL;DR:** QĐ 1057 công bố hướng dẫn tạm thời giai đoạn thí điểm 2017; Hướng dẫn chung QĐ 348/2021 ghi rõ thay hướng dẫn tạm thời đó. Trang được giữ để tra lịch sử, không làm căn cứ chi phí hoặc thủ tục hiện hành.
+
+## Tình trạng và phạm vi quan hệ thay thế
+
+`[VN-BXD:verified]` Mở đầu Hướng dẫn chung QĐ 348 (PDF tr.7) ghi thay **Hướng dẫn tạm thời áp dụng BIM trong giai đoạn thí điểm** kèm QĐ 1057 ngày 11/10/2017. Quan hệ kế nhiệm trên trang này là đối với tài liệu hướng dẫn; không suy ra bãi mọi đề án hay quyết định đào tạo được dẫn cùng thời kỳ. `status: draft` chỉ trạng thái trang. Phần mô tả 2017 bên dưới kế thừa bản tóm tắt cũ, chưa tái đối chiếu toàn bộ bản 2017 trong đợt này.
 
 ## Nội dung tóm tắt
 
@@ -34,16 +39,17 @@ updated: 2026-04-19
 
 `[COMMENTARY]`
 
-- **Phần I, IV, VI, VII, VIII** → kế nhiệm bởi [[summary_qd-348]] / [[summary_taileu-hdc-2021]] (framework chính thức 2021)
+- **Phần I, IV, VI, VII, VIII** → kế nhiệm bởi [[summary_qd-348]] / [[summary_taileu-hdc-2021]] (2021), sau đó được [[summary_qd-1986]] thay thế từ ngày 18/11/2026
 - **Phần V (LOD 100-400)** → kế nhiệm bởi [[summary_qd-347]] với bảng LOD chi tiết per element cho dân dụng + hạ tầng KT đô thị
-- **Phần II (hợp đồng)** và **Phần III (dự toán tư vấn BIM)** → **không được kế nhiệm rõ ràng** trong bộ 347/348; Phần III được [[summary_tt-09-2024]] (2024) kế nhiệm với cơ chế định mức mới
+- **Phần II (hợp đồng)** và **Phần III (dự toán tư vấn BIM)** giữ để tham khảo lịch sử; hồ sơ hiện nay phải tra luật/hợp đồng và [[summary_tt-36-2026]], [[summary_tt-38-2026]]. Không coi một mục kỹ thuật tương tự là bằng chứng thay thế pháp lý riêng cho từng phần.
 
 ## Quan hệ
 
-- **Replaced by:** [[summary_qd-348]] + [[summary_taileu-hdc-2021]] (framework), [[summary_qd-347]] (LOD chi tiết), [[summary_tt-09-2024]] (chi phí).
+- **Hướng dẫn kế nhiệm trực tiếp (2021):** [[summary_qd-348]] + [[summary_taileu-hdc-2021]], theo mở đầu PDF tr.7 *(nay đã được [[summary_qd-1986]] thay thế từ 18/11/2026)*; hướng dẫn chi tiết liên quan [[summary_qd-347]].
+- **Chi phí hiện nay:** [[summary_tt-36-2026]], [[summary_tt-38-2026]]; lịch sử [[summary_tt-09-2024]].
 - **Companion (2017):** [[summary_qd-1056]] (chương trình khung đào tạo).
 - **Under:** [[summary_qd-2500-ttg]] (Đề án gốc).
 
 ## Nguồn
 
-- [[raw/national-standards/VN/QD_1057_BXD]] — Điều 1-2 + 8 phần hướng dẫn (nguồn: bim.gxd.vn + PDF local `ReferencesPDF/Quyết định QĐ 1057-BXD- Hướng dẫn BIM.pdf`).
+- [Sở Xây dựng Quảng Ninh đăng Hướng dẫn chung 2021](https://www.quangninh.gov.vn/So/soxaydung/Trang/ChiTietTinTuc.aspx?nid=5361) — phần mở đầu PDF tr.7 là căn cứ trực tiếp về tài liệu được thay. Nội dung lịch sử 2017 ngoài đoạn này giữ mức bằng chứng của bản tóm tắt cũ.

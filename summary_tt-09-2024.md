@@ -3,17 +3,22 @@ title: "Thông tư 09/2024/TT-BXD — Chi phí áp dụng BIM"
 aliases: ["TT 09/2024", "TT 09 2024 BXD", "BIM cost TT 09"]
 tags: ["#bim", "#tt09", "#vietnam", "#standard", "#summary", "#cost"]
 type: summary
-source: "[[raw/national-standards/VN/TT_09_2024_BXD]]"
+source: "https://vanban.chinhphu.vn/?classid=1&docid=211221&orggroupid=4&pageid=27160"
 status: draft
 created: 2026-04-19
-updated: 2026-04-19
+updated: 2026-11-15
+superseded_by: summary_tt-38-2026
 ---
 
 # Thông tư 09/2024/TT-BXD — Chi phí áp dụng BIM
 
-> **TL;DR:** TT 09/2024/TT-BXD (Bộ XD, hiệu lực 15/10/2024) sửa đổi TT 12/2021, quy định giới hạn chi phí áp dụng BIM là % chi phí thiết kế (không phải % tổng mức đầu tư): trần 50% tổng chi phí thiết kế sau TKCS, 15-20% theo từng giai đoạn tư vấn.
+> **TL;DR:** TT 09/2024 là nguồn chi phí BIM lịch sử, được TT 38/2026 thay từ 01/07/2026. Tra mức trần mới ở Phụ lục VIII bản thay thế kèm Công văn 9947.
 
-## Nội dung tóm tắt
+## Tình trạng pháp lý
+
+`[VN-BXD:verified]` **TT 38/2026**, Điều 2 khoản 1–2 (PDF tr.1–2), có hiệu lực **01/07/2026**, thay TT 12/2021, TT 09/2024, TT 08/2025 và Điều 2 TT 60/2025. Nguồn tỷ lệ mới là [[summary_tt-38-2026]], đọc cùng [[summary_tt-36-2026]] về phương pháp chi phí. Không dùng trang lịch sử này để quyết định chuyển tiếp hợp đồng; NĐ 206 và hợp đồng cần được đối chiếu riêng. `status: draft` chỉ là trạng thái trang.
+
+## Nội dung tóm tắt (lịch sử)
 
 ### 1. Trần tổng (cap cao nhất)
 
@@ -32,14 +37,17 @@ updated: 2026-04-19
 
 ### 3. Cơ sở tính
 
-`[COMMENTARY]` Tất cả giới hạn đều dùng **% chi phí thiết kế**, **KHÔNG phải % tổng mức đầu tư**. Claim "BIM ≤ 1% tổng mức đầu tư" phổ biến trong báo chí/slide **không có cơ sở pháp lý** — đây là ước lượng số học thực tế (20% × ~5% chi phí thiết kế ≈ 1% tổng đầu tư ở case thiết kế 2 bước điển hình).
+`[COMMENTARY]` Mỗi giới hạn dùng **chi phí công việc tư vấn tương ứng trong bảng**, không dùng tổng mức đầu tư làm mẫu số. Không chuyển các tỷ lệ này thành một trần “BIM ≤ 1% tổng mức đầu tư”. Đối với hồ sơ theo khung mới, tra đúng mẫu số và bản phụ lục tại [[summary_tt-38-2026]].
 
 ## Quan hệ
 
 - **Modifies:** Thông tư 12/2021/TT-BXD (định mức QLDA và tư vấn ĐTXD).
 - **Successor of:** [[summary_qd-1057]] Phần III (phương pháp lập dự toán tư vấn BIM giai đoạn thí điểm).
-- **Cost for:** dự án áp dụng BIM theo [[summary_qd-258-ttg]] / [[summary_nd-175-2024]].
+- **Cost for (lịch sử):** dự án áp dụng BIM theo [[summary_qd-258-ttg]] / [[summary_nd-175-2024]].
+- **Replaced by:** [[summary_tt-38-2026]] từ 01/07/2026; phương pháp hiện hành xem [[summary_tt-36-2026]].
 
 ## Nguồn
 
-- [[raw/national-standards/VN/TT_09_2024_BXD]] — Mục 1 Phần I Thuyết minh chung (nguồn: thuvienphapluat.vn + bim.edu.vn).
+- [TT 09/2024 trên Cổng Chính phủ](https://vanban.chinhphu.vn/?classid=1&docid=211221&orggroupid=4&pageid=27160) — nguồn lịch sử.
+- [TT 38/2026 bản ký](https://cemia.gov.vn/UploadedFiles/Van-ban/38_2026_TT-BXD.pdf) — Điều 2, PDF tr.1–2, căn cứ thay thế.
+- [Phụ lục VIII thay thế](https://vpubnd.daklak.gov.vn/CMS/Content/VanBan/2026/7.2026/38.2026.TT-BXD-PL8.pdf) — Phần I mục 1, PDF tr.3, mức trần mới.
