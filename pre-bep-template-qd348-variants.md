@@ -14,7 +14,7 @@ superseded_by: template-pre-bep-qd1986-2026
 
 > **ĐÃ BỊ THAY THẾ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[template-pre-bep-qd1986-2026]] (tổng quan tại [[summary_qd-1986]]).
 
-> **TL;DR:** Bản có thể điền hiện tại là [[template-pre-bep-qd348-2021]]. Các mô tả cũ về “base” và “V1_StandardFit” không có tệp trong repo để đối chiếu, nên không còn được dùng làm kết luận đã kiểm chứng về hai biến thể.
+> **TL;DR:** Bản điền lịch sử theo QĐ 348/2021 trong repo là [[template-pre-bep-qd348-2021]] (đã bị thay thế bởi [[template-pre-bep-qd1986-2026]] từ 18/11/2026). Các mô tả cũ về “base” và “V1_StandardFit” không có tệp trong repo để đối chiếu, nên không còn được dùng làm kết luận đã kiểm chứng về hai biến thể.
 
 ## Tình trạng các bản
 
@@ -27,7 +27,7 @@ superseded_by: template-pre-bep-qd1986-2026
 
 ## Cách chọn bản dùng
 
-`[COMMENTARY]` Bắt đầu từ [[template-pre-bep-qd348-2021]], kiểm tra phiên bản nguồn, phạm vi dự án và các mục cần điền. Đối chiếu PDF để phân biệt nội dung nguồn với hướng dẫn/checklist bổ sung. Đây là đối chiếu nguồn với bản thực sự tồn tại, không phải chứng nhận một tệp ngoài repo hoặc bản Word/Excel.
+`[COMMENTARY]` Đối với dự án mới từ 18/11/2026, sử dụng [[template-pre-bep-qd1986-2026]]. Chỉ khi tra cứu hoặc đối chiếu hồ sơ lịch sử lập theo QĐ 348/2021 trước mốc 18/11/2026 mới bắt đầu từ [[template-pre-bep-qd348-2021]], kiểm tra phiên bản nguồn, phạm vi dự án và các mục cần điền. Đối chiếu PDF để phân biệt nội dung nguồn với hướng dẫn/checklist bổ sung. Đây là đối chiếu nguồn với bản thực sự tồn tại, không phải chứng nhận một tệp ngoài repo hoặc bản Word/Excel.
 
 ## Quan hệ
 

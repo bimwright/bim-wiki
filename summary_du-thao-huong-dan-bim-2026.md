@@ -69,7 +69,7 @@ superseded_by: summary_qd-1986
 
 `[COMMENTARY]` Ba trang mẫu riêng gắn với bản dự thảo 09/2026 (EIR dự thảo, Pre-BEP 7 mục dự thảo, BEP dự thảo) **đã được thu hồi/gỡ bỏ** sau khi bộ mẫu chính thức theo QĐ 1986/QĐ-BXD được ban hành. Đối với dự án mới, sử dụng trực tiếp bốn mẫu chính thức theo QĐ 1986/QĐ-BXD (tổng quan tại [[summary_qd-1986]]):
 
-- [[template-eir-qd1986-2026]] — Yêu cầu thông tin của Chủ đầu tư (EIR) và các biểu mẫu vận hành theo QĐ 1986/QĐ-BXD.
+- [[template-eir-qd1986-2026]] — Yêu cầu thông tin trao đổi (EIR) và các biểu mẫu vận hành theo QĐ 1986/QĐ-BXD.
 - [[template-pre-bep-qd1986-2026]] — Kế hoạch thực hiện BIM sơ bộ (Pre-BEP, mở rộng 10 mục) theo QĐ 1986/QĐ-BXD.
 - [[template-bep-qd1986-2026]] — Kế hoạch thực hiện BIM (BEP) và bộ biểu mẫu vận hành (bao gồm `BM05 TIDP`) theo QĐ 1986/QĐ-BXD.
 - [[template-vai-tro-trach-nhiem-qd1986-2026]] — Ma trận vai trò/trách nhiệm RACI tách hai bảng (Tích hợp 27 nhiệm vụ và DBB 24 nhiệm vụ) theo QĐ 1986/QĐ-BXD.

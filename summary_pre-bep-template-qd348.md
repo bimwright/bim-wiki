@@ -36,7 +36,7 @@ Căn cứ: Mẫu 6a, PDF tr.89–90. Không có “Căn cứ EIR” là trườn
 
 ## Triển khai
 
-`[COMMENTARY]` Điền phản hồi với đúng phiên bản EIR, giữ danh mục khác biệt cần thống nhất. Dùng [[template-nang-luc-bim-qd348-2021]] và [[template-vai-tro-trach-nhiem-qd348-2021]] làm minh chứng/bảng tham chiếu, rồi triển khai [[template-bep-qd348-2021]]. Nếu thêm thông tin kiểm soát hoặc xác nhận, ghi đó là bổ sung dự án, không gán cho nguồn.
+`[COMMENTARY]` Chỉ áp dụng khi đối chiếu hồ sơ lịch sử lập theo QĐ 348/2021 trước mốc 18/11/2026 (dự án mới dùng [[template-pre-bep-qd1986-2026]]; lưu ý `Mẫu 4a` đã bị bãi bỏ hoàn toàn trong [[summary_qd-1986]]). Điền phản hồi với đúng phiên bản EIR, giữ danh mục khác biệt cần thống nhất. Trong bộ QĐ 348 lịch sử, [[template-nang-luc-bim-qd348-2021]] và [[template-vai-tro-trach-nhiem-qd348-2021]] là minh chứng/bảng tham chiếu trước khi triển khai [[template-bep-qd348-2021]]. Nếu thêm thông tin kiểm soát hoặc xác nhận, ghi đó là bổ sung dự án, không gán cho nguồn.
 
 ## Quan hệ
 

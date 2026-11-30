@@ -109,5 +109,5 @@ RACI-type: Responsible · Accountable · Consulted · Informed.
 
 - [[summary_iso-19650-1]] — Clauses 10.2–10.4 `[ISO-CORE:structure]`
 - [[summary_iso-19650-2]] — Clauses 5.4.4 (TIDP), 5.4.5 (MIDP) `[ISO-CORE:verified]` — cụ thể hóa quy trình lập kế hoạch giao nộp
-- [[summary_qd-1986]] — Mục `2.4` & Phụ lục 04 (`5.4`, `BM 04 MIDP` bảng mã `16×10`, `BM 05 TIDP` 7 cột) `[VN-BXD:verified]` — Ban hành mẫu TIDP riêng và cập nhật MIDP dùng `LOD-G | LOD-I | DOC` (thay QĐ 348 từ 18/11/2026)
+- [[summary_qd-1986]] — Mục `2.4` & Phụ lục 04 (`5.4`, `BM 04 MIDP` 4 bảng mã `16 × 10 × 23 × 18`, `BM 05 TIDP` 7 cột) `[VN-BXD:verified]` — Ban hành mẫu TIDP riêng và cập nhật MIDP dùng `LOD-G | LOD-I | DOC` (thay QĐ 348 từ 18/11/2026)
 - [[summary_bep-template-qd348]] *(lịch sử QĐ 348, đã bị QĐ 1986 thay thế)* `[VN-BXD:verified]` — Mẫu BEP 2021 tham chiếu Biểu mẫu 04 (MIDP 18 cột) và nơi lưu MIDP trên CDE

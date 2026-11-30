@@ -38,9 +38,9 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 
 ## Comparisons
 <!-- pages where frontmatter.type == comparison, alphabetical -->
-- [[bep-template-qd348-variants]] — Đối chiếu BEP nguồn với bản thực có; các biến thể base/StandardFit cũ chưa có tệp để xác minh.
+- [[bep-template-qd348-variants]] — [Lịch sử — thay bởi QĐ 1986] Đối chiếu BEP QĐ 348 nguồn với bản thực có; các biến thể base/StandardFit cũ chưa có tệp để xác minh.
 - [[pas-1192-mapping]] — Bảng đối chiếu thuật ngữ và tiêu chuẩn giữa bộ PAS 1192 (ngôn ngữ cũ của UK) sang ISO 19650 (quốc tế).
-- [[pre-bep-template-qd348-variants]] — Đối chiếu Pre-BEP Mẫu 6a với bản điền thực có; không chứng nhận các biến thể ngoài repo.
+- [[pre-bep-template-qd348-variants]] — [Lịch sử — thay bởi QĐ 1986] Đối chiếu Pre-BEP Mẫu 6a QĐ 348 với bản điền thực có; không chứng nhận các biến thể ngoài repo.
 
 ## Meta
 <!-- pages where frontmatter.type == meta, alphabetical -->
@@ -49,7 +49,7 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 
 ## Summaries
 <!-- pages where frontmatter.type == summary, alphabetical -->
-- [[summary_bep-template-qd348]] — BEP nguồn có 7 mục và 8 biểu mẫu vận hành; bản điền giữ MIDP, RACI, CDE, đặt tên và kiểm tra.
+- [[summary_bep-template-qd348]] — [Lịch sử — thay bởi QĐ 1986] BEP QĐ 348 nguồn có 7 mục và 8 biểu mẫu vận hành; bản điền giữ MIDP, RACI, CDE, đặt tên và kiểm tra.
 - [[summary_bim-dak-lak-2026]] — Đắk Lắk: CV 10572 ngày 09/11/2026, áp dụng NĐ 217 và không thêm thủ tục BIM riêng.
 - [[summary_bim-quang-ngai-2026]] — Quảng Ngãi: Hướng dẫn 6256 ngày 12/08/2026, CDE địa phương, 500 MB/tệp và 4 mẫu tham khảo.
 - [[summary_bim-quang-ninh-2026]] — Quảng Ninh: CV 1945/4408 tháng 5/2026, trách nhiệm dữ liệu và bối cảnh NĐ 175 lịch sử.
@@ -70,7 +70,7 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 - [[summary_nd-217-2026]] — Điều 8 BIM/CDE/dữ liệu, chuyển tiếp và nguồn hợp nhất; không coi VBHN là nghĩa vụ BIM mới.
 - [[summary_nd-339-2026]] — Chế tài không áp dụng BIM và không cập nhật dữ liệu; giữ đúng chủ thể, thời điểm, điều kiện khắc phục.
 - [[summary_nd-352-2026]] — BIM trong cơ chế đặc thù đường sắt; quyết định áp dụng, dữ liệu khảo sát và chuyển tiếp đúng phạm vi.
-- [[summary_pre-bep-template-qd348]] — Pre-BEP Mẫu 6a, Phụ lục 02: 7 mục phản hồi EIR, không có control table hay khối ký riêng.
+- [[summary_pre-bep-template-qd348]] — [Lịch sử — thay bởi QĐ 1986] Pre-BEP Mẫu 6a QĐ 348, Phụ lục 02: 7 mục phản hồi EIR, không có control table hay khối ký riêng.
 - [[summary_qd-1004]] — QĐ 1004/QĐ-BXD (2020): kế hoạch chuyển đổi số ngành XD 2020-2025 với mục tiêu 10% dự án áp dụng BIM vào 2025.
 - [[summary_qd-1056]] — QĐ 1056/QĐ-BXD (2017): chương trình khung đào tạo BIM (28h QLDA/CĐT + 48h tư vấn/nhà thầu) giai đoạn thí điểm.
 - [[summary_qd-1057]] — Hướng dẫn tạm thời 2017 được hướng dẫn QĐ 348 kế nhiệm; giữ để tra lịch sử.
@@ -94,7 +94,7 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 
 ## Templates
 <!-- pages where frontmatter.type == template, alphabetical -->
-- [[template-bep-qd1986-2026]] — **QĐ 1986/2026 (hiện hành)** — BEP đủ 7 mục, 14 bảng và Biểu mẫu 02–09 (có BM05 TIDP, MIDP 16×10 mã, 8 họp, QA 7 kiểm tra).
+- [[template-bep-qd1986-2026]] — **QĐ 1986/2026 (hiện hành)** — BEP đủ 7 mục, 14 bảng và Biểu mẫu 02–09 (có BM05 TIDP, MIDP 4 bảng mã 16×10×23×18, 8 họp, QA 7 kiểm tra).
 - [[template-bep-qd348-2021]] — [Lịch sử — thay bởi QĐ 1986] QĐ 348/2021 — BEP đủ 7 mục và 8 biểu mẫu, gồm RACI 38 nhiệm vụ, MIDP, CDE và QA.
 - [[template-bep-quang-ngai-2026]] — Quảng Ngãi 6256/2026 — Mẫu 2, đề cương BEP đủ 12 mục, theo EIR của dự án.
 - [[template-dang-ky-cde-quang-ngai-2026]] — Quảng Ngãi 6256/2026 — Mẫu 4, đủ 6 mục đăng ký CDE của Sở; không dùng chung mọi tỉnh.

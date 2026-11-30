@@ -39,7 +39,7 @@ superseded_by: template-bep-qd1986-2026
 
 ## Triển khai
 
-`[COMMENTARY]` Dùng EIR làm đầu vào, trả lời bằng BEP và các bảng giao nộp. Mã trạng thái, phân quyền và trách nhiệm nguồn là minh họa để điều chỉnh theo dự án. Không coi bảng RACI hoặc câu ưu tiên mô hình trong mẫu là quy tắc tự động thay luật/hợp đồng. Chi tiết pháp lý ở [[summary_nd-217-2026]] và [[summary_tt-39-2026]].
+`[COMMENTARY]` Chỉ áp dụng khi đối chiếu hồ sơ lịch sử lập theo QĐ 348/2021 trước mốc 18/11/2026 (dự án mới dùng [[template-bep-qd1986-2026]]). Dùng EIR làm đầu vào, trả lời bằng BEP và các bảng giao nộp. Mã trạng thái, phân quyền và trách nhiệm nguồn là minh họa để điều chỉnh theo dự án. Không coi bảng RACI hoặc câu ưu tiên mô hình trong mẫu là quy tắc tự động thay luật/hợp đồng. Chi tiết pháp lý ở [[summary_nd-217-2026]] và [[summary_tt-39-2026]].
 
 ## Quan hệ
 
