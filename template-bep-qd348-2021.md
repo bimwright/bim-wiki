@@ -1,18 +1,21 @@
 ---
 title: "Mẫu BEP theo QĐ 348/2021"
 aliases: ["Mẫu BEP QĐ 348/2021"]
-tags: ["#bim", "#template", "#qd348", "#vietnam"]
+tags: ["#bim", "#template", "#qd348", "#vietnam", "#legacy"]
 type: template
 source: "https://www.quangninh.gov.vn/So/soxaydung/Lists/TinTuc/Attachments/5361/1.%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20chung.pdf"
 source_version: "QĐ 348/QĐ-BXD ngày 02/04/2021, Phụ lục 03"
-source_status: published_reference
+source_status: superseded
 scope: "Mẫu tham khảo theo hướng dẫn chung BIM 2021; điền và điều chỉnh theo dự án"
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
+superseded_by: template-bep-qd1986-2026
 ---
 
 # Mẫu BEP theo QĐ 348/2021
+
+> **ĐÃ BỊ THAY THẾ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[template-bep-qd1986-2026]] (tổng quan tại [[summary_qd-1986]]).
 
 > **Nguồn và phiên bản:** Hướng dẫn chung công bố kèm QĐ **348/QĐ-BXD ngày 02/04/2021**, Phụ lục 03, PDF **tr.95–116**. Mẫu này giữ các mục, bảng và chỉ dẫn cần thiết của nguồn, chuyển ô trống sang Markdown để điền.
 >
@@ -616,7 +619,8 @@ Các trường nối bằng dấu **-** như sơ đồ nguồn. Giá trị và q
 
 ## Quan hệ
 
-- **Nguồn hướng dẫn:** [[summary_qd-348]], [[summary_taileu-hdc-2021]].
+- **Mẫu thay thế (QĐ 1986/QĐ-BXD, hiệu lực 18/11/2026):** [[template-bep-qd1986-2026]], [[summary_qd-1986]].
+- **Nguồn hướng dẫn lịch sử:** [[summary_qd-348]], [[summary_taileu-hdc-2021]].
 - **Tóm tắt mẫu:** [[summary_bep-template-qd348]], [[summary_pre-bep-template-qd348]].
 - **Khái niệm:** [[eir]], [[bep]], [[cde]], [[lod-vn]], [[loin]], [[midp-tidp]], [[bim-delivery-roles]], [[pim]], [[aim]].
 - **Mẫu cùng phiên bản:** [[template-eir-qd348-2021]], [[template-pre-bep-qd348-2021]], [[template-bep-qd348-2021]], [[template-nang-luc-bim-qd348-2021]], [[template-vai-tro-trach-nhiem-qd348-2021]].

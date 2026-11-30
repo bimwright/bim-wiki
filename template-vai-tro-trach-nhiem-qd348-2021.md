@@ -1,19 +1,22 @@
 ---
 title: "Mẫu vai trò và trách nhiệm BIM — QĐ 348/2021"
 aliases: ["Mẫu 9a QĐ 348", "Ma trận RACI BIM QĐ 348"]
-tags: ["#bim", "#template", "#qd348", "#raci"]
+tags: ["#bim", "#template", "#qd348", "#raci", "#legacy"]
 type: template
 source: "https://www.quangninh.gov.vn/So/soxaydung/Trang/ChiTietTinTuc.aspx?nid=5361"
 source_version: "QĐ 348/QĐ-BXD ngày 02/04/2021 — Phụ lục 02, Mẫu số 9a"
-source_status: published_guidance
+source_status: superseded
 scope: "Mẫu tham khảo vai trò, trách nhiệm theo dự án/công trình; phiên bản hướng dẫn 2021"
 version: "2021.1"
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
+superseded_by: template-vai-tro-trach-nhiem-qd1986-2026
 ---
 
 # Mẫu vai trò và trách nhiệm BIM — QĐ 348/2021
+
+> **ĐÃ BỊ THAY THẾ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[template-vai-tro-trach-nhiem-qd1986-2026]] (tổng quan tại [[summary_qd-1986]]).
 
 > **Nguồn và phạm vi:** Phụ lục 02, **Mẫu số 9a**, Hướng dẫn chung công bố kèm QĐ 348/QĐ-BXD ngày 02/04/2021; **PDF tr.91–93 / trang in EIR-24–26**. Bản hướng dẫn đã công bố; bảng nguồn là **tham khảo**, chủ đầu tư điều chỉnh theo yêu cầu và giai đoạn dự án/công trình. `[VN-BXD:verified]` Phần đầu Mẫu 9a, PDF tr.91. `status: draft` là trạng thái biên tập trang, không phải nhãn văn bản nguồn đang dự thảo. Mẫu này không tự xác định nghĩa vụ BIM hay giao trách nhiệm pháp lý cho từng bên.
 
@@ -167,7 +170,8 @@ updated: 2026-11-15
 
 ## Liên quan
 
-- Nguồn và cách dùng: [[summary_qd-348]], [[summary_taileu-hdc-2021]].
+- **Mẫu thay thế (QĐ 1986/QĐ-BXD, hiệu lực 18/11/2026):** [[template-vai-tro-trach-nhiem-qd1986-2026]], [[summary_qd-1986]].
+- Nguồn và cách dùng lịch sử: [[summary_qd-348]], [[summary_taileu-hdc-2021]].
 - Yêu cầu và kế hoạch: [[eir]], [[bep]], [[midp-tidp]], [[cde]], [[bim-delivery-roles]].
 - Phạm vi pháp lý của dự án: [[summary_nd-217-2026]], [[bim-applicability-matrix-vn]].
 

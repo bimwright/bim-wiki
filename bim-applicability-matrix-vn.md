@@ -6,14 +6,14 @@ type: synthesis
 source: "multiple"
 status: draft
 created: 2026-04-19
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # Ma trận bắt buộc áp dụng BIM tại Việt Nam
 
 > **TL;DR:** Xét công trình xây mới và cấp công trình theo NĐ 217 Điều 8, kiểm tra ngoại lệ có quyết định và trạng thái hồ sơ chuyển tiếp. Sau đó tra riêng CDE, tệp nộp, dữ liệu nhà nước, chi phí và yêu cầu chuyên ngành. Không dùng một bảng lộ trình cũ làm kết luận cho mọi hồ sơ.
 
-> **Tình trạng tra cứu:** Cập nhật pháp lý theo phần nguồn đã đọc ngày **15/11/2026**; `status: draft` là trạng thái biên tập. Văn bản toàn quốc, chuyên ngành, địa phương và dự thảo phải được phân biệt; các câu trả lời dưới đây chỉ tóm tắt điều khoản trực tiếp đã dẫn. Xem [[vn-bim-legal-watch]] về phạm vi và nội dung còn mở.
+> **Tình trạng tra cứu:** Phần NĐ/TT/QĐ 258 theo bộ nguồn đọc ngày **15/11/2026**; cập nhật ngày **30/11/2026** đối chiếu bản ban hành **QĐ 1986/QĐ-BXD ngày 18/11/2026** (`status: draft` là trạng thái biên tập). Ngưỡng nghĩa vụ bắt buộc vẫn căn cứ trực tiếp NĐ 217 và TT 34 (Điều 3 QĐ 1986 quy định hướng dẫn chung mang tính tham khảo). Văn bản toàn quốc, chuyên ngành, địa phương và dự thảo phải được phân biệt; xem [[vn-bim-legal-watch]] về phạm vi và nội dung còn mở.
 
 ## Khái niệm cốt lõi
 
@@ -60,16 +60,18 @@ updated: 2026-11-15
 - **Chuyên ngành quốc phòng:** [[summary_tt-101-2026-bqp]] Điều 4, PDF tr.3, có yêu cầu BIM/LOD theo giai đoạn; đọc phạm vi và chuyển tiếp Điều 17–18, tr.12–13. `[VN-BQP:verified]`
 - **Cơ chế đặc thù đường sắt:** [[summary_nd-352-2026]] sửa các điều của NĐ 123/2025 và NĐ 67/2026; không suy ra mọi đường sắt đều được tự chọn BIM. Xem Điều 3,5,8,25,28 và 49–50, PDF tr.2–7,22–23,30–31. `[VN-CP:verified]`
 - **Địa phương:** [[summary_bim-quang-ninh-2026]], [[summary_bim-quang-ngai-2026]], [[summary_bim-dak-lak-2026]] có phạm vi riêng; kiểm tra địa bàn, cơ quan và loại dự án trước khi dùng mẫu. Không biến hướng dẫn tỉnh thành ngưỡng bắt buộc toàn quốc. `[COMMENTARY]`
-- **Dự thảo:** [[summary_du-thao-huong-dan-bim-2026]] và [[summary_du-thao-tcvn-loin-2026]] phải nhận diện riêng phiên bản, đợt lấy ý kiến. Hết hạn lấy ý kiến không chứng minh đã ban hành; nguồn theo dõi tại [[vn-bim-legal-watch]]. `[COMMENTARY]`
+- **Hướng dẫn chung toàn quốc (tham khảo):** [[summary_qd-1986]] ban hành ngày 18/11/2026 thay thế [[summary_qd-348]] (không có điều khoản thay thế [[summary_qd-347]]); Điều 3 quy định các cơ quan, tổ chức, cá nhân **tham khảo** trong quá trình thực hiện, không thay đổi ngưỡng bắt buộc tại NĐ 217 và TT 34. `[VN-BXD:verified]`
+- **Dự thảo:** [[summary_du-thao-huong-dan-bim-2026]] (bản dự thảo 2026-09) đã được hoàn thiện và ban hành chính thức thành [[summary_qd-1986]], chỉ giữ làm tài liệu đối chiếu lịch sử. Riêng [[summary_du-thao-tcvn-loin-2026]] vẫn theo dõi là **DỰ THẢO** theo quan sát ngày 15/11/2026 trên [trang Bộ Xây dựng](https://moc.gov.vn/vn/Pages/chitietduthao.aspx?iDuThao=1136); nguồn theo dõi tại [[vn-bim-legal-watch]]. `[COMMENTARY]`
 
-`[COMMENTARY]` Sau khi xác định đúng căn cứ, ghi quyết định/phạm vi vào [[eir]], cách đáp ứng trong [[bep]], mốc và sản phẩm trong [[midp-tidp]]. Mẫu thực hành không tự xác định nghĩa vụ pháp lý của dự án.
+`[COMMENTARY]` Sau khi xác định đúng căn cứ pháp lý (NĐ 217, TT 34), ghi quyết định/phạm vi vào [[eir]], cách đáp ứng trong [[bep]], mốc và sản phẩm trong [[midp-tidp]] theo khung thực hành [[summary_qd-1986]]. Mẫu thực hành không tự xác định nghĩa vụ pháp lý của dự án.
 
 ## Quan hệ
 
 - **Tổng quan và trạng thái:** [[vn-bim-landscape]], [[vn-bim-legal-watch]].
 - **Nguồn chính:** [[summary_luat-135-2025]], [[summary_nd-217-2026]], [[summary_tt-34-2026]], [[summary_qd-258-ttg]].
 - **Dữ liệu/chi phí:** [[summary_nd-212-2026]], [[summary_tt-39-2026]], [[summary_tt-36-2026]], [[summary_tt-38-2026]].
-- **Hướng dẫn thực hành:** [[summary_qd-347]], [[summary_qd-348]], [[summary_taileu-hdc-2021]].
+- **Hướng dẫn thực hành hiện hành:** [[summary_qd-1986]] (hướng dẫn chung 2026, tham khảo theo Điều 3), [[summary_qd-347]] (hướng dẫn chi tiết dân dụng/hạ tầng đô thị 2021).
+- **Hướng dẫn lịch sử & dự thảo trước ban hành:** [[summary_qd-348]], [[summary_taileu-hdc-2021]] (đã bị QĐ 1986 thay thế từ 18/11/2026); [[summary_du-thao-huong-dan-bim-2026]].
 
 ## Nguồn
 
@@ -79,3 +81,4 @@ Các điều và trang PDF được dẫn ngay trong bảng; chi tiết và URL 
 - [Luật 135](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat135-2025.pdf), Điều 95.
 - [TT 34](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/34-bxd.pdf), Điều 2–5.
 - [QĐ 258 bản ký](https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/3/258-ttg.signed.pdf), Điều 1 khoản 3.
+- [QĐ 1986/QĐ-BXD bản ký](https://moc.gov.vn/Images/FileVanBan/BXD_1986-QD-BXD_18112026.pdf), Điều 1–3.

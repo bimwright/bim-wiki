@@ -1,18 +1,21 @@
 ---
 title: "Mẫu Pre-BEP — QĐ 348/2021, Mẫu số 6a"
 aliases: ["Mẫu kế hoạch thực hiện BIM sơ bộ QĐ 348", "Pre-BEP Mẫu 6a"]
-tags: ["#bim", "#template", "#pre-bep", "#qd348", "#vietnam"]
+tags: ["#bim", "#template", "#pre-bep", "#qd348", "#vietnam", "#legacy"]
 type: template
 source: "https://www.quangninh.gov.vn/So/soxaydung/Lists/TinTuc/Attachments/5361/1.%20Hướng%20dẫn%20chung.pdf"
 version: "QD348-2021-M6a-v1"
-source_status: published_guidance
+source_status: superseded
 scope: "Mẫu số 6a, Phụ lục 02 Hướng dẫn chung QĐ 348/2021; Pre-BEP tham khảo theo EIR của dự án"
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
+superseded_by: template-pre-bep-qd1986-2026
 ---
 
 # Mẫu Pre-BEP — QĐ 348/2021, Mẫu số 6a
+
+> **ĐÃ BỊ THAY THẾ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[template-pre-bep-qd1986-2026]] (tổng quan tại [[summary_qd-1986]]).
 
 > **Nguồn, phiên bản và phạm vi:** Mẫu số 6a “Kế hoạch thực hiện BIM sơ bộ”, Phụ lục 02 Hướng dẫn chung kèm QĐ 348/QĐ-BXD ngày 02/04/2021; PDF tr.89–90, số in EIR-22–23. Đây là mẫu hướng dẫn đã công bố, dùng tham khảo để trả lời EIR của dự án. Việc sử dụng mẫu không tự xác lập nghĩa vụ BIM cho công trình; xem [[bim-applicability-matrix-vn]]. `[VN-BXD:verified]`
 
@@ -119,6 +122,7 @@ Thay các trường `{{TEN_TRUONG}}` bằng dữ liệu dự án. Với nội du
 
 ## Liên quan và nguồn
 
+- **Mẫu thay thế (QĐ 1986/QĐ-BXD, hiệu lực 18/11/2026):** [[template-pre-bep-qd1986-2026]], [[summary_qd-1986]].
 - [[summary_pre-bep-template-qd348]], [[summary_qd-348]], [[pre-bep-template-qd348-variants]].
 - [[eir]], [[bep]], [[cde]], [[midp-tidp]], [[bim-delivery-roles]].
 - Mẫu đi cùng: [[template-eir-qd348-2021]], [[template-nang-luc-bim-qd348-2021]], [[template-vai-tro-trach-nhiem-qd348-2021]], [[template-bep-qd348-2021]].

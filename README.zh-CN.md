@@ -1,6 +1,6 @@
 ---
 title: "bim-wiki"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 <p align="center">
@@ -21,22 +21,22 @@ updated: 2026-11-15
 
 这个 repo 就是把那个 mapping 写下来。
 
-**bim-wiki** 是以越南语为主的 BIM 知识库，汇总 ISO 19650 第 1–6 部分及越南 BIM 来源。法规导览涵盖 Luật 135/2025、NĐ 217/212、TT 34/36/38/39、处罚、专业领域指引和三个省的文件。历史页面保留并链接至后继文件；概念页连接来源与实践。
+**bim-wiki** 是以越南语为主的 BIM 知识库，汇总 ISO 19650 第 1–6 部分及越南 BIM 来源。法规导览涵盖 Luật 135/2025、NĐ 217/212、TT 34/36/38/39、QĐ 1986/QĐ-BXD（2026 年，替代 QĐ 348/2021）、处罚、专业领域指引和三个省的文件。历史页面保留并链接至后继文件；概念页连接来源与实践。
 
-**81 个 wiki 页面**，含索引和 **12 份可填写的 Markdown 模板**；不计四份 README 和 NOTICE。模板包括 QĐ 348/2021 的五份、Quảng Ngãi 的四份，以及明确标注 **草案 DỰ THẢO 2026-09** 的三份。摘要以转述为主；CC-BY-SA 4.0 适用于原创贡献。ISO 规范原文请从 iso.org 购买。
+**83 个 wiki 页面**，含索引和 **13 份可填写的 Markdown 模板**；不计四份 README 和 NOTICE。模板包括现行 QĐ 1986/2026 的四份（EIR、Pre-BEP、BEP、RACI）、Quảng Ngãi 的四份，以及保留并标注替代关系的历史 QĐ 348/2021 五份。摘要以转述为主；CC-BY-SA 4.0 适用于原创贡献。ISO 规范原文请从 iso.org 购买。
 
 ## 这个仓给谁看
 
 - 在越南做 BIM 的从业者，手里同时拿着 ISO 19650 和越南国内法规。
-- 按 QĐ 348 模板写 BEP / pre-BEP 的协调员。
+- 按 QĐ 1986/2026 模板（或维护历史 QĐ 348/2021 项目）写 EIR / Pre-BEP / BEP 的协调员。
 - 总记不住哪个术语对应哪个概念的学生和工程师（LOIN vs LOD、PIM vs AIM、federation vs aggregation、CDE states vs revision states）。
 - 需要 BIM 领域 grounding 的 AI agent — 所有页都写成"人和 LLM 都能读"的样子。
 
 ## 里面都有什么
 
 - **`summary_*.md`** — 每份源文档的章节级摘要（ISO 19650 的每一个 Part、越南的每一份 QĐ / Luật / NĐ / TT）。
-- **Templates** — [`index.md#templates`](index.md#templates)：保留完整源表结构，提供占位符、运行表和自检项。使用前核对地区、来源版本及草案状态。
-- **越南法规跟踪** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md)：来源依赖、替代关系与待验证事项，核对日期 2026-11-15；ISO 生命周期沿用其专用跟踪页的日期。
+- **Templates** — [`index.md#templates`](index.md#templates)：保留完整源表结构，提供占位符、运行表和自检项。使用前核对地区、来源版本及替代状态。
+- **越南法规跟踪** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md)：来源依赖、替代关系与待验证事项，核对日期 2026-11-30；ISO 生命周期沿用其专用跟踪页的日期。
 - **概念页** — `cde.md`、`eir.md`、`pim.md`、`loin.md`、`bep.md`、`lod-vn.md`，再加 ~13 个页。一页一个 topic，互相 cross-link。
 - **VN delta 页** — `lod-vn.md`、`bim-applicability-matrix-vn.md`、`bep-template-qd348-variants.md`：越南实践跟 ISO 不一样的地方，以及为什么不一样。
 - **`iso-19650.md`** — 系列的父页。

@@ -1,6 +1,6 @@
 ---
 title: "bim-wiki"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 <p align="center">
@@ -21,22 +21,22 @@ Mình bắt đầu viết mấy cái note này cho chính mình. Mỗi lần vi�
 
 Cái repo này là cái mapping đó, được viết ra.
 
-**bim-wiki** là kho tri thức BIM với summary tiếng Việt ISO 19650 Parts 1–6 và các nguồn BIM Việt Nam. Bản đồ pháp lý gồm Luật 135/2025, NĐ 217/212, TT 34/36/38/39, chế tài, hướng dẫn chuyên ngành và ba tỉnh. Trang lịch sử giữ liên kết sang văn bản kế nhiệm; các concept nối nguồn với thực hành.
+**bim-wiki** là kho tri thức BIM với summary tiếng Việt ISO 19650 Parts 1–6 và các nguồn BIM Việt Nam. Bản đồ pháp lý gồm Luật 135/2025, NĐ 217/212, TT 34/36/38/39, QĐ 1986/QĐ-BXD (2026, thay thế QĐ 348/2021), chế tài, hướng dẫn chuyên ngành và ba tỉnh. Trang lịch sử giữ liên kết sang văn bản kế nhiệm; các concept nối nguồn với thực hành.
 
-**81 trang wiki**, gồm index và **12 mẫu Markdown điền được**; không tính bốn README và NOTICE. Bộ mẫu: năm QĐ 348/2021, bốn Quảng Ngãi và ba ghi rõ **DỰ THẢO 2026-09**. Summary diễn đạt lại từ nguồn; CC-BY-SA 4.0 áp dụng cho đóng góp gốc. Cần nội dung ISO có tính quy phạm thì mua từ iso.org.
+**83 trang wiki**, gồm index và **13 mẫu Markdown điền được**; không tính bốn README và NOTICE. Bộ mẫu: bốn mẫu hiện hành QĐ 1986/2026 (EIR, Pre-BEP, BEP, RACI), bốn mẫu địa phương Quảng Ngãi và năm mẫu lịch sử QĐ 348/2021 (đã gắn nhãn bị thay thế). Summary diễn đạt lại từ nguồn; CC-BY-SA 4.0 áp dụng cho đóng góp gốc. Cần nội dung ISO có tính quy phạm thì mua từ iso.org.
 
 ## Dành cho ai
 
 - BIM practitioner ở VN đang phải juggle ISO 19650 với quy định trong nước trong cùng một tài liệu.
-- BIM Coordinator đang viết BEP / pre-BEP theo template QĐ 348.
+- BIM Coordinator đang viết EIR / Pre-BEP / BEP theo bộ mẫu QĐ 1986/2026 (hoặc đối chiếu hồ sơ cũ theo QĐ 348/2021).
 - Sinh viên + kỹ sư hay quên term nào nghĩa là gì (LOIN vs LOD, PIM vs AIM, federation vs aggregation, CDE states vs revision states).
 - AI agent cần domain grounding cho BIM — các trang viết sao cho cả người đọc lẫn LLM đều parse được.
 
 ## Có gì bên trong
 
 - **`summary_*.md`** — summary cấp chương của từng source document (mỗi ISO 19650 part, mỗi QĐ/Luật/NĐ/TT của VN).
-- **Templates** — [`index.md#templates`](index.md#templates): mẫu đầy đủ có placeholder, bảng vận hành và tự kiểm. Chọn đúng địa bàn, phiên bản nguồn và tình trạng dự thảo.
-- **Tracker pháp lý Việt Nam** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md): nguồn phụ thuộc, thay thế và việc còn phải xác minh, đối chiếu 15/11/2026. Ngày kiểm lifecycle ISO giữ riêng ở tracker ISO.
+- **Templates** — [`index.md#templates`](index.md#templates): mẫu đầy đủ có placeholder, bảng vận hành và tự kiểm. Chọn đúng địa bàn, phiên bản nguồn và tình trạng hiệu lực/thay thế.
+- **Tracker pháp lý Việt Nam** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md): nguồn phụ thuộc, thay thế và việc còn phải xác minh, đối chiếu 30/11/2026. Ngày kiểm lifecycle ISO giữ riêng ở tracker ISO.
 - **Trang khái niệm** — `cde.md`, `eir.md`, `pim.md`, `loin.md`, `bep.md`, `lod-vn.md`, và ~13 trang nữa. Mỗi trang 1 topic, cross-link lẫn nhau.
 - **Delta VN** — `lod-vn.md`, `bim-applicability-matrix-vn.md`, `bep-template-qd348-variants.md`: chỗ thực hành VN lệch với ISO, và lệch vì lý do gì.
 - **`iso-19650.md`** — trang cha của series.

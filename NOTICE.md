@@ -42,12 +42,12 @@ use, refer to the official ISO publication.
 
 ## Template versions and additions
 
-The [template catalog](index.md#templates) distinguishes the QĐ 348/2021,
-Quảng Ngãi and draft 2026 source families. Each template identifies its source,
-version and scope, and distinguishes source content from bimwright additions.
-An editorial `status: draft` is separate from the status of the source document;
-templates based on draft sources also carry prominent draft labels. Placeholder
-values and illustrative assignments still need to be completed for the project.
+The [template catalog](index.md#templates) distinguishes the current QĐ 1986/2026,
+local Quảng Ngãi, and legacy QĐ 348/2021 (superseded 2026-11-18) source families.
+Each template identifies its source, version, scope and supersession status, and
+distinguishes source content from bimwright additions. An editorial `status: draft`
+is separate from the status of the source document. Placeholder values and
+illustrative assignments still need to be completed for the project.
 
 ## If you contribute
 

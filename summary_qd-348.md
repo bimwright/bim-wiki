@@ -1,16 +1,19 @@
 ---
 title: "Quyết định 348/QĐ-BXD (Hướng dẫn chung BIM)"
 aliases: ["QD 348", "QĐ 348/QĐ-BXD", "Vietnam BIM Guide 348"]
-tags: ["#bim", "#qd348", "#vietnam", "#standard", "#summary"]
+tags: ["#bim", "#qd348", "#vietnam", "#standard", "#summary", "#legacy"]
 type: summary
 source: "https://www.quangninh.gov.vn/So/soxaydung/Lists/TinTuc/Attachments/5361/1.%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20chung.pdf"
 status: draft
 created: 2026-04-18
-updated: 2026-11-15
+updated: 2026-11-30
 supersedes: [summary_qd-1057]
+superseded_by: summary_qd-1986
 ---
 
 # Quyết định 348/QĐ-BXD — Hướng dẫn chung áp dụng BIM
+
+> **ĐÃ BỊ THAY THẾ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[summary_qd-1986]].
 
 > **TL;DR:** Hướng dẫn 2021 tổ chức việc chuẩn bị, thực hiện và kiểm tra BIM; Phụ lục 02 có EIR, năng lực, Pre-BEP, trách nhiệm, Phụ lục 03 có BEP và tám biểu mẫu vận hành. Bộ mẫu Markdown điền được được liên kết bên dưới.
 
@@ -18,7 +21,7 @@ supersedes: [summary_qd-1057]
 
 `[VN-BXD:verified]` Tài liệu Hướng dẫn chung kèm QĐ 348/QĐ-BXD ngày 02/04/2021; bản PDF tham chiếu đầy đủ **123 trang**, bìa tr.2, mở đầu tr.7. Mở đầu ghi thay **Hướng dẫn tạm thời** công bố theo QĐ 1057/2017; không dùng quan hệ này để suy ra bãi toàn bộ chương trình đào tạo hoặc đề án BIM khác.
 
-`[COMMENTARY]` Đây là hướng dẫn thực hành, không tự đặt ngưỡng BIM bắt buộc cho mọi công trình. Đối tượng, chuyển tiếp, dữ liệu và chi phí hiện nay tra [[summary_nd-217-2026]], [[summary_tt-34-2026]], [[summary_tt-39-2026]], [[summary_tt-36-2026]], [[summary_tt-38-2026]]. `status: draft` là trạng thái trang, không phải tình trạng pháp lý của tài liệu 2021. Dòng dự thảo hướng dẫn 2026 được theo dõi riêng tại [[vn-bim-legal-watch]]; chưa gán quan hệ thay thế từ một bản lấy ý kiến.
+`[COMMENTARY]` Đây là hướng dẫn thực hành lịch sử (2021), không tự đặt ngưỡng BIM bắt buộc cho mọi công trình. **Từ ngày 18/11/2026, QĐ 348/QĐ-BXD đã bị thay thế bởi [[summary_qd-1986]] (Điều 2 QĐ 1986/QĐ-BXD, hiệu lực từ ngày ký).** Đối tượng, chuyển tiếp, dữ liệu và chi phí hiện nay tra [[summary_nd-217-2026]], [[summary_tt-34-2026]], [[summary_tt-39-2026]], [[summary_tt-36-2026]], [[summary_tt-38-2026]]. `status: draft` là trạng thái trang, không phải tình trạng pháp lý của tài liệu 2021. Dòng dự thảo lấy ý kiến 09/2026 trước khi ban hành được lưu lịch sử tại [[summary_du-thao-huong-dan-bim-2026]] và theo dõi tại [[vn-bim-legal-watch]].
 
 ## Nội dung tóm tắt
 
@@ -50,7 +53,8 @@ supersedes: [summary_qd-1057]
 - **Thay hướng dẫn tạm thời:** [[summary_qd-1057]], theo mở đầu tài liệu, PDF tr.7.
 - **Khái niệm:** [[eir]], [[bep]], [[cde]], [[midp-tidp]], [[lod-vn]], [[bim-delivery-roles]].
 - **Mô tả mẫu:** [[summary_pre-bep-template-qd348]], [[summary_bep-template-qd348]].
-- **Đối chiếu đề xuất kế nhiệm:** [[summary_du-thao-huong-dan-bim-2026]] — **DỰ THẢO 2026-09**, không đặt quan hệ thay thế đã có hiệu lực.
+- **Văn bản thay thế (18/11/2026):** [[summary_qd-1986]] (Điều 2 QĐ 1986/QĐ-BXD ngày 18/11/2026, hiệu lực từ ngày ký); bộ mẫu mới gồm [[template-eir-qd1986-2026]], [[template-pre-bep-qd1986-2026]], [[template-bep-qd1986-2026]], [[template-vai-tro-trach-nhiem-qd1986-2026]] (Mẫu 4a năng lực BIM đã bị bãi bỏ, tiêu chí đánh giá xem `Bảng 9` mục `2.3.2` tại [[summary_qd-1986]]).
+- **Bản dự thảo lịch sử (09/2026, đã hoàn thiện thành QĐ 1986):** [[summary_du-thao-huong-dan-bim-2026]].
 
 ## Nguồn
 

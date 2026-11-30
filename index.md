@@ -1,14 +1,14 @@
 ---
 title: "BIM Wiki — Master Index"
 type: index
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # BIM Wiki — Index
 
-> 81 trang wiki gồm index này; 80 trang nội dung bên dưới. Không tính 4 README và NOTICE. Giữ slug phẳng và wikilink.
+> 83 trang wiki gồm index này; 82 trang nội dung bên dưới. Không tính 4 README và NOTICE. Giữ slug phẳng và wikilink.
 
-Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản tại [[vn-bim-legal-watch]]. Chọn mẫu theo phạm vi **QĐ 348/2021**, **Quảng Ngãi**, hoặc **DỰ THẢO 2026-09** trong mục Templates; bản dự thảo không phải mẫu đã ban hành.
+Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản tại [[vn-bim-legal-watch]]. Chọn mẫu theo phạm vi **QĐ 1986/2026 (hiện hành)**, **Quảng Ngãi (địa phương)**, hoặc **QĐ 348/2021 (lịch sử — đã bị QĐ 1986 thay thế)** trong mục Templates.
 
 ## Entities
 <!-- pages where frontmatter.type == entity, alphabetical -->
@@ -45,7 +45,7 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 ## Meta
 <!-- pages where frontmatter.type == meta, alphabetical -->
 - [[iso-19650-revision-watch]] — Tracker ISO 19650 (verify 2026-08-27): DIS 1/2 = 40.93, DIS 3 = 40.60; edition 2 chưa xuất bản.
-- [[vn-bim-legal-watch]] — Tracker pháp lý BIM VN: nguồn, phiên bản, hiệu lực, thay thế và điểm mở; đối chiếu 15/11/2026.
+- [[vn-bim-legal-watch]] — Tracker pháp lý BIM VN: nguồn, phiên bản, hiệu lực, thay thế (gồm QĐ 1986 thay QĐ 348) và điểm mở; đối chiếu 30/11/2026.
 
 ## Summaries
 <!-- pages where frontmatter.type == summary, alphabetical -->
@@ -53,7 +53,7 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 - [[summary_bim-dak-lak-2026]] — Đắk Lắk: CV 10572 ngày 09/11/2026, áp dụng NĐ 217 và không thêm thủ tục BIM riêng.
 - [[summary_bim-quang-ngai-2026]] — Quảng Ngãi: Hướng dẫn 6256 ngày 12/08/2026, CDE địa phương, 500 MB/tệp và 4 mẫu tham khảo.
 - [[summary_bim-quang-ninh-2026]] — Quảng Ninh: CV 1945/4408 tháng 5/2026, trách nhiệm dữ liệu và bối cảnh NĐ 175 lịch sử.
-- [[summary_du-thao-huong-dan-bim-2026]] — DỰ THẢO 2026-09: hướng dẫn BIM, vai trò, QA, LOD-G/LOD-I/DOC và 3 mẫu riêng; chưa là bản ban hành.
+- [[summary_du-thao-huong-dan-bim-2026]] — DỰ THẢO LỊCH SỬ 2026-09 (140 trang): đã hoàn thiện và ban hành thành [[summary_qd-1986]]; giữ để đối chiếu lịch sử.
 - [[summary_du-thao-tcvn-loin-2026]] — DỰ THẢO TCVN LOIN: bản trắng tháng 10, bản tháng 8 và giải trình; chưa có số TCVN chính thức.
 - [[summary_iso-19650-1]] — Tóm tắt ISO 19650-1 (13 clauses): information requirements hierarchy, delivery cycle, CDE workflow, federation…
 - [[summary_iso-19650-2]] — Tóm tắt ISO 19650-2: quy trình 8 bước delivery phase, CDE mapping, hai bước authorization, EIR cascade.
@@ -74,14 +74,15 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 - [[summary_qd-1004]] — QĐ 1004/QĐ-BXD (2020): kế hoạch chuyển đổi số ngành XD 2020-2025 với mục tiêu 10% dự án áp dụng BIM vào 2025.
 - [[summary_qd-1056]] — QĐ 1056/QĐ-BXD (2017): chương trình khung đào tạo BIM (28h QLDA/CĐT + 48h tư vấn/nhà thầu) giai đoạn thí điểm.
 - [[summary_qd-1057]] — Hướng dẫn tạm thời 2017 được hướng dẫn QĐ 348 kế nhiệm; giữ để tra lịch sử.
+- [[summary_qd-1986]] — QĐ 1986/QĐ-BXD (18/11/2026): Hướng dẫn chung BIM hiện hành (189 trang, thay thế QĐ 348), 4 phần, 4 phụ lục, 13 nội dung BIM và 4 mẫu điền chính thức.
 - [[summary_qd-2500-ttg]] — QĐ 2500/QĐ-TTg (2016): đề án áp dụng BIM giai đoạn thí điểm 2017-2021; lộ trình đã bị QĐ 258/2023 kế nhiệm.
 - [[summary_qd-258-ttg]] — Lộ trình phân biệt bắt buộc áp dụng và cung cấp tệp; tra cùng NĐ 217 và chuyển tiếp.
 - [[summary_qd-347]] — Hướng dẫn tham khảo dân dụng/hạ tầng đô thị: LOD, thuộc tính, phối hợp; không phải tiêu chuẩn cơ sở.
-- [[summary_qd-348]] — Hướng dẫn chung 2021 và 5 mẫu bám nguồn: EIR, Pre-BEP, BEP, năng lực, trách nhiệm.
+- [[summary_qd-348]] — [ĐÃ BỊ THAY THẾ 18/11/2026 bởi QĐ 1986] Hướng dẫn chung 2021 và 5 mẫu lịch sử; giữ để tra hồ sơ trước mốc thay thế.
 - [[summary_qd-66-bcdbim]] — QĐ 66/QĐ-BCĐBIM (2021): công bố 4 phần tài liệu đào tạo BIM tại bim.gxd.vn, hiện thực hoá QĐ 1056.
 - [[summary_revit-handover]] — Hướng dẫn xử lý nội file mô hình BIM (Revit) qua CDE Gate: Purge, Audit, Detach, Worksets và Design Options.
 - [[summary_status]] — Tracker ISO 19650 (2026-08-27): DIS 1/2 stage 40.93, DIS 3 stage 40.60; Part 5 confirmed 90.93; edition 2 chưa ra.
-- [[summary_taileu-hdc-2021]] — Nội dung hướng dẫn kèm QĐ 348: CDE, phối hợp, định dạng, LOD và bộ mẫu; PDF tham chiếu 123 trang.
+- [[summary_taileu-hdc-2021]] — [ĐÃ BỊ THAY THẾ 18/11/2026 bởi QĐ 1986] Nội dung hướng dẫn kèm QĐ 348/2021 (PDF 123 trang); giữ để tra lịch sử.
 - [[summary_tt-09-2024]] — Nguồn chi phí BIM lịch sử, được TT 38 thay từ 01/07/2026; giữ để tra hồ sơ cũ.
 - [[summary_tt-101-2026-bqp]] — BIM quốc phòng: LOD hình học theo giai đoạn, bảo mật và chuyển tiếp; không áp toàn quốc.
 - [[summary_tt-24-2025]] — Hướng dẫn CSDL lịch sử được TT 39 thay từ 01/07/2026; không dùng mẫu cũ làm kết luận chung.
@@ -93,18 +94,19 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 
 ## Templates
 <!-- pages where frontmatter.type == template, alphabetical -->
-- [[template-bep-du-thao-huong-dan-2026]] — DỰ THẢO 2026-09 — BEP, 8 biểu mẫu, RACI 21 nhiệm vụ, MIDP có DOC; chưa thay QĐ 348.
-- [[template-bep-qd348-2021]] — QĐ 348/2021 — BEP đủ 7 mục và 8 biểu mẫu, gồm RACI 38 nhiệm vụ, MIDP, CDE và QA.
+- [[template-bep-qd1986-2026]] — **QĐ 1986/2026 (hiện hành)** — BEP đủ 7 mục, 14 bảng và Biểu mẫu 02–09 (có BM05 TIDP, MIDP 16×10 mã, 8 họp, QA 7 kiểm tra).
+- [[template-bep-qd348-2021]] — [Lịch sử — thay bởi QĐ 1986] QĐ 348/2021 — BEP đủ 7 mục và 8 biểu mẫu, gồm RACI 38 nhiệm vụ, MIDP, CDE và QA.
 - [[template-bep-quang-ngai-2026]] — Quảng Ngãi 6256/2026 — Mẫu 2, đề cương BEP đủ 12 mục, theo EIR của dự án.
 - [[template-dang-ky-cde-quang-ngai-2026]] — Quảng Ngãi 6256/2026 — Mẫu 4, đủ 6 mục đăng ký CDE của Sở; không dùng chung mọi tỉnh.
-- [[template-eir-du-thao-huong-dan-2026]] — DỰ THẢO 2026-09 — EIR, 5 biểu mẫu, bảng LOD-G/LOD-I bốn giai đoạn; chưa phải mẫu đã ban hành.
-- [[template-eir-qd348-2021]] — QĐ 348/2021 — EIR đủ 9 mục, 5 biểu mẫu: trao đổi, LOD, CDE và quy ước đặt tên.
+- [[template-eir-qd1986-2026]] — **QĐ 1986/2026 (hiện hành)** — EIR đủ 9 mục, 17 bảng và Biểu mẫu 01–05 (LOIN 2 bảng/5 giai đoạn có DOC, CDE W*/T tách DBB & Tích hợp).
+- [[template-eir-qd348-2021]] — [Lịch sử — thay bởi QĐ 1986] QĐ 348/2021 — EIR đủ 9 mục, 5 biểu mẫu: trao đổi, LOD, CDE và quy ước đặt tên.
 - [[template-eir-quang-ngai-2026]] — Quảng Ngãi 6256/2026 — Mẫu 1, đề cương EIR đủ 8 mục, giới hạn theo địa bàn.
-- [[template-nang-luc-bim-qd348-2021]] — QĐ 348/2021 — Mẫu 4a, 27 câu hỏi, nhân sự/công cụ và minh chứng ít nhất 3 dự án.
+- [[template-nang-luc-bim-qd348-2021]] — [Lịch sử — bãi bỏ ở QĐ 1986] QĐ 348/2021 — Mẫu 4a, 27 câu hỏi, nhân sự/công cụ và minh chứng ít nhất 3 dự án.
 - [[template-nghiem-thu-bim-quang-ngai-2026]] — Quảng Ngãi 6256/2026 — Mẫu 3, đủ 6 điểm kiểm tra và chữ ký hai bên; kết quả/bằng chứng là bổ sung.
-- [[template-pre-bep-du-thao-huong-dan-2026]] — DỰ THẢO 2026-09 — Pre-BEP 7 mục, riêng phiên bản và ranh giới bổ sung.
-- [[template-pre-bep-qd348-2021]] — QĐ 348/2021 — Mẫu 6a, đủ 7 mục phản hồi EIR; phần nhận diện bổ sung được phân biệt.
-- [[template-vai-tro-trach-nhiem-qd348-2021]] — QĐ 348/2021 — Mẫu 9a: 38 nhiệm vụ, ô minh họa nguồn và ma trận điền riêng cho dự án.
+- [[template-pre-bep-qd1986-2026]] — **QĐ 1986/2026 (hiện hành)** — Biểu mẫu 06 Pre-BEP đủ 10 mục phản hồi EIR (gồm phạm vi giai đoạn/hình thức, NT phụ/NCC, an toàn thông tin).
+- [[template-pre-bep-qd348-2021]] — [Lịch sử — thay bởi QĐ 1986] QĐ 348/2021 — Mẫu 6a, đủ 7 mục phản hồi EIR; phần nhận diện bổ sung được phân biệt.
+- [[template-vai-tro-trach-nhiem-qd1986-2026]] — **QĐ 1986/2026 (hiện hành)** — BM07 EIR / BM01 BEP: 2 ma trận RACI độc lập (Tích hợp 27 nhiệm vụ/9 cột; DBB 24 nhiệm vụ/8 cột).
+- [[template-vai-tro-trach-nhiem-qd348-2021]] — [Lịch sử — thay bởi QĐ 1986] QĐ 348/2021 — Mẫu 9a: 38 nhiệm vụ, ô minh họa nguồn và ma trận điền riêng cho dự án.
 
 ## Overviews
 <!-- pages where frontmatter.type == overview, alphabetical -->
@@ -113,4 +115,4 @@ Tra nghĩa vụ tại [[bim-applicability-matrix-vn]], nguồn và phiên bản 
 ## Syntheses
 <!-- pages where frontmatter.type == synthesis, alphabetical -->
 - [[bim-applicability-matrix-vn]] — Tra nghĩa vụ, ngoại lệ, chuyển tiếp, CDE, dữ liệu, chi phí và phạm vi chuyên ngành/địa phương.
-- [[vn-bim-landscape]] — Bản đồ nguồn BIM VN đối chiếu 15/11/2026; phân biệt trung ương, chuyên ngành, địa phương và dự thảo.
+- [[vn-bim-landscape]] — Bản đồ nguồn BIM VN đối chiếu 30/11/2026; phân biệt trung ương (gồm QĐ 1986 thay QĐ 348), chuyên ngành, địa phương và dự thảo.

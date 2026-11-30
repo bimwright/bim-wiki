@@ -1,18 +1,21 @@
 ---
 title: "Mẫu năng lực BIM — QĐ 348/2021, Mẫu số 4a"
 aliases: ["Năng lực về BIM Mẫu 4a", "Bảng năng lực BIM QĐ 348"]
-tags: ["#bim", "#template", "#capacity", "#qd348", "#vietnam"]
+tags: ["#bim", "#template", "#capacity", "#qd348", "#vietnam", "#legacy"]
 type: template
 source: "https://www.quangninh.gov.vn/So/soxaydung/Lists/TinTuc/Attachments/5361/1.%20Hướng%20dẫn%20chung.pdf"
 version: "QD348-2021-M4a-v1"
-source_status: published_guidance
+source_status: superseded
 scope: "Mẫu số 4a, Phụ lục 02 Hướng dẫn chung QĐ 348/2021; thông tin và dẫn chứng năng lực BIM của doanh nghiệp tham gia dự án"
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
+superseded_by: summary_qd-1986
 ---
 
 # Mẫu năng lực BIM — QĐ 348/2021, Mẫu số 4a
+
+> **ĐÃ BỊ THAY THẾ & BÃI BỎ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). **Mẫu số 4a đã bị bãi bỏ hoàn toàn** trong QĐ 1986/QĐ-BXD (không có mẫu thay thế riêng; tiêu chí đánh giá năng lực xem `Bảng 9` mục `2.3.2` tại [[summary_qd-1986]]). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[summary_qd-1986]].
 
 > **Nguồn, phiên bản và phạm vi:** Mẫu số 4a “Năng lực về BIM”, Phụ lục 02 Hướng dẫn chung kèm QĐ 348/QĐ-BXD ngày 02/04/2021; PDF tr.83–88, số in EIR-16–21. Mẫu hướng dẫn đã công bố để thu thập thông tin năng lực doanh nghiệp; không phải chứng chỉ năng lực pháp định hoặc một kết quả đánh giá được cấp sẵn. `[VN-BXD:verified]` / `[COMMENTARY]`
 
@@ -191,6 +194,7 @@ Nguồn yêu cầu đối chiếu các phần mềm chủ đầu tư chỉ đị
 
 ## Liên quan và nguồn
 
+- **Tình trạng trong QĐ 1986/QĐ-BXD (18/11/2026):** **Mẫu số 4a đã bị bãi bỏ hoàn toàn**; tiêu chí đánh giá năng lực xem `Bảng 9` mục `2.3.2` tại [[summary_qd-1986]].
 - [[summary_qd-348]], [[summary_pre-bep-template-qd348]], [[eir]], [[bep]], [[bim-delivery-roles]], [[cde]].
 - Mẫu đi cùng: [[template-eir-qd348-2021]], [[template-pre-bep-qd348-2021]], [[template-vai-tro-trach-nhiem-qd348-2021]], [[template-bep-qd348-2021]].
 - [Trang chính thức Sở Xây dựng Quảng Ninh đăng bộ hướng dẫn](https://www.quangninh.gov.vn/So/soxaydung/Trang/ChiTietTinTuc.aspx?nid=5361).

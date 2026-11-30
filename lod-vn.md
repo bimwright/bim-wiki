@@ -6,7 +6,7 @@ type: concept
 source: "[[summary_qd-347]]"
 status: draft
 created: 2026-04-18
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # Mức độ phát triển thông tin LOD (Hướng dẫn Việt Nam)
@@ -36,32 +36,39 @@ Tại QĐ 347, thay vì định nghĩa chung chung, LOD được băm nhỏ thà
 
 ## Áp dụng trong hồ sơ Việt Nam
 
-`[COMMENTARY]` Chọn mức phát triển cho **từng cấu kiện, giai đoạn và mục đích** trong [[eir]]/[[bep]], đồng thời nêu thuộc tính và tài liệu cần giao. LOD trong hướng dẫn 2021 và [[loin]] là hai cách mô tả có liên hệ, không phải các thuật ngữ đồng nghĩa hoặc hai quy định tự động mâu thuẫn. Ngưỡng hình học của quốc phòng được tra riêng tại [[summary_tt-101-2026-bqp]]; không mở rộng sang mọi công trình.
+`[COMMENTARY]` Chọn mức phát triển cho **từng cấu kiện, giai đoạn và mục đích** trong [[eir]]/[[bep]], đồng thời nêu thuộc tính và tài liệu cần giao. Ngưỡng hình học của quốc phòng được tra riêng tại [[summary_tt-101-2026-bqp]]; không mở rộng sang mọi công trình.
+
+`[VN-BXD:verified]` **Bước chuyển tiếp của QĐ 1986/QĐ-BXD (18/11/2026):** [[summary_qd-1986]] thay thế [[summary_qd-348]] (hướng dẫn chung), nhưng **không có điều khoản thay thế [[summary_qd-347]]** (hướng dẫn chi tiết dân dụng và hạ tầng đô thị năm 2021). Trong hướng dẫn chung mới (Mục `3.3.7`, PDF tr. 56–64):
+- **LOIN là nguyên lý định hướng** (viện dẫn `ISO 7817-1:2024` & `BIMForum LOD 2025 Part I`), tách 3 thành phần `LOD-G`, `LOD-I`, `DOC`.
+- **Thang hình học `LOD-G`** (`Bảng 11`) giữ 5 mức **`100, 200, 300, 350, 400`** (**không dùng LOD 500** — lưu ý QĐ 348 trước đây cũng chỉ có 100–400, không có LOD 500); bổ sung hướng dẫn riêng về `LOD-G` hoàn công (point cloud, GNSS, toàn đạc, vệ tinh).
+- **Bãi bỏ Phụ lục LOD riêng:** QĐ 1986 bỏ hoàn toàn phụ lục LOD tách rời (PL 04 của QĐ 348), gộp diễn giải `LOD-G 100–400` trực tiếp vào thân Mục `3.3.7 b)`, còn `LOD-I` bỏ thang số 100–400 để xác định phi số học qua 4 câu hỏi (`Bảng 12`) cùng `DOC` (`Bảng 13`). Các phụ lục cấu kiện của QĐ 347 vẫn dùng tham khảo chi tiết cho dân dụng/hạ tầng đô thị khi ánh xạ vào bảng LOIN mới.
 
 ## Quan hệ
 
-- **Theo dõi đề xuất mới:** [[summary_du-thao-huong-dan-bim-2026]] và [[summary_du-thao-tcvn-loin-2026]] là hai dòng **DỰ THẢO** riêng; không dùng chúng để tuyên bố các bảng hướng dẫn 2021 đã bị thay thế.
+- **Hướng dẫn chung hiện hành (thay QĐ 348):** [[summary_qd-1986]] — đặt LOIN làm nguyên lý định hướng (`LOD-G 100–400`, `LOD-I` phi số học, `DOC`) và bỏ Phụ lục LOD riêng; bản dự thảo trước ban hành là [[summary_du-thao-huong-dan-bim-2026]].
+- **Dự thảo TCVN độc lập:** [[summary_du-thao-tcvn-loin-2026]] vẫn theo dõi riêng ở trạng thái dự thảo theo quan sát 15/11/2026.
 
 - **Đối chiếu:** [[loin]] — nhu cầu thông tin theo mục đích; không có phép đổi tự động từ LOD sang LOIN.
-- **Parent:** Hướng dẫn chính thức tại [[summary_qd-347]].
-- **Detail:** [[lod-levels-vn]] — Định nghĩa LOD 100-500 BIMForum, ánh xạ Phase 2-5 (QĐ 347 Phụ lục 02) ↔ LOD, Bảng tại mục 7.4 %MEP, pattern phụ kiện trễ 1 phase, worked example "MEP LOD 400".
+- **Parent:** Hướng dẫn chi tiết 2021 tại [[summary_qd-347]]; hướng dẫn chung hiện hành tại [[summary_qd-1986]].
+- **Detail:** [[lod-levels-vn]] — Định nghĩa LOD 100-500 BIMForum, ánh xạ Phase 2-5 (QĐ 347 Phụ lục 02) ↔ LOD, Bảng tại mục 7.4 %MEP, pattern phụ kiện trễ 1 phase, worked example "MEP LOD 400" và lưu ý chuyển tiếp QĐ 1986.
 
 ## Nguồn
 
-- [[summary_qd-347]] — Các phụ lục 01, 02, 03, 04 mô tả hệ quy chiếu chuẩn chỉnh cho Việt Nam.
-- [[summary_bep-template-qd348]] `[VN-BXD:verified]` — Mục 6 và Biểu mẫu 03 trong mẫu BEP thể hiện bảng LOD theo cấu kiện, bám theo khung chuẩn vận hành dự án
-- [[summary_pre-bep-template-qd348]] `[VN-BXD:verified]` — Mẫu Pre-BEP mục 4 yêu cầu chấp thuận hoặc đề xuất sửa mức độ chi tiết trong EIR (PDF tr.89); chi tiết theo từng cấu kiện/giai đoạn được lập trong EIR/BEP
-- [[summary_taileu-hdc-2021]] `[VN-BXD:verified]` (Section 3.4.7) — Thuật ngữ chính thức là **"Mức độ phát triển thông tin (LOD)"** (ánh xạ Level of Development, BIMForum); LOD áp dụng cho **từng thành phần mô hình cụ thể, không cho toàn bộ mô hình**; 4 mục đích: định nghĩa thông tin đầu vào, giải thích cho bên liên quan, xác định khả năng sử dụng, tham chiếu trong Hợp đồng và BEP. LOD **bổ sung** cho BEP, không thay thế
+- [[summary_qd-1986]] `[VN-BXD:verified]` — Mục `3.3.7` (`Bảng 11–14`) & `Biểu mẫu 03` EIR/BEP: đưa khung LOIN (`LOD-G 100–400`, `LOD-I` 4 câu hỏi, `DOC`), bãi bỏ Phụ lục LOD riêng.
+- [[summary_qd-347]] — Các phụ lục 01, 02, 03, 04 mô tả hệ quy chiếu chi tiết năm 2021 cho dân dụng và hạ tầng đô thị.
+- [[summary_bep-template-qd348]] *(lịch sử QĐ 348, đã bị QĐ 1986 thay thế)* `[VN-BXD:verified]` — Mục 6 và Biểu mẫu 03 trong mẫu BEP 2021 thể hiện bảng LOD theo cấu kiện
+- [[summary_pre-bep-template-qd348]] *(lịch sử QĐ 348, đã bị QĐ 1986 thay thế)* `[VN-BXD:verified]` — Mẫu Pre-BEP 2021 mục 4 về mức độ chi tiết (PDF tr.89)
+- [[summary_taileu-hdc-2021]] *(lịch sử QĐ 348, đã bị QĐ 1986 thay thế)* `[VN-BXD:verified]` (Section 3.4.7) — Thuật ngữ **"Mức độ phát triển thông tin (LOD)"** năm 2021 (thang 100–400, áp dụng theo thành phần mô hình)
 - [[summary_qd-1057]] `[VN-BXD:web-verified]` — QĐ 1057 Phần V (2017) dùng thuật ngữ cũ **"Mức độ phát triển (LOD) 100-400"** (không có "thông tin" trong tên); chính thức được đổi thành "Mức độ phát triển thông tin" khi công bố bộ hướng dẫn 2021
 
 ## LOID / biến thể thuật ngữ gần
 
-`[COMMENTARY]` Khảo sát toàn bộ 13 raw VN cấp quốc gia (2026-04): **KHÔNG có thuật ngữ "LOID"** trong bất kỳ văn bản nào. Các biến thể gần LOD có thể dễ nhầm:
+`[COMMENTARY]` Khảo sát toàn bộ 13 raw VN cấp quốc gia (2026-04) và đối chiếu QĐ 1986 (2026-11): **KHÔNG có thuật ngữ "LOID"** trong bất kỳ văn bản nào. Các biến thể gần LOD có thể dễ nhầm:
 
 | Thuật ngữ | Định nghĩa | Nguồn | Có trong repo? |
 |---|---|---|---|
-| **LOD** — Level of Development | Chất lượng + số lượng + mức chi tiết thông tin mô hình tại từng giai đoạn | BIMForum | ✅ QĐ 347, 348, 1057, TaiLieu_HDC |
-| **LOIN** — Level of Information Need | Mức thông tin cần cho mục đích cụ thể | ISO 19650-1 | ✅ Tại [[loin]] (ISO-core); TCVN 14177-1:2024 có thuật ngữ VN nhưng raw TCVN không trong repo |
+| **LOD** — Level of Development | Chất lượng + số lượng + mức chi tiết thông tin mô hình tại từng giai đoạn | BIMForum | ✅ QĐ 347, 1057 (và QĐ 348 lịch sử); QĐ 1986 chuyển sang `LOD-G 100–400` trong khung LOIN |
+| **LOIN** — Level of Information Need | Mức thông tin cần cho mục đích cụ thể | ISO 19650-1 / ISO 7817-1 | ✅ Tại [[loin]] và [[summary_qd-1986]] (`LOD-G`, `LOD-I`, `DOC`); TCVN 14177-1:2024 & ISO 7817-1:2024 được QĐ 1986 viện dẫn |
 | **LOI** — Level of Information | Phần phi hình học của LOD | BIMForum (tiền thân) | Gián tiếp trong QĐ 347 Phụ lục 02/04 (LOD phi hình học) |
 | **LoD** — Level of Definition | Biến thể UK (PAS 1192) | PAS 1192 | Gián tiếp trong [[pas-1192-mapping]] |
 | **LoMD** — Level of Model Detail | Biến thể (ít dùng) | — | ❌ |

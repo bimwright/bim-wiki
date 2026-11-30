@@ -1,15 +1,18 @@
 ---
 title: "Comparison — BEP Template QĐ 348 Variants"
 aliases: ["bep template qd348 variants comparison", "bep_template_qd348_variants"]
-tags: ["#bim", "#vietnam", "#qd348", "#comparison", "#bep-template"]
+tags: ["#bim", "#vietnam", "#qd348", "#comparison", "#bep-template", "#legacy"]
 type: comparison
 source: "https://www.quangninh.gov.vn/So/soxaydung/Lists/TinTuc/Attachments/5361/1.%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20chung.pdf"
 status: draft
 created: 2026-04-18
-updated: 2026-11-15
+updated: 2026-11-30
+superseded_by: template-bep-qd1986-2026
 ---
 
 # Đối chiếu nguồn và bản BEP QĐ 348 trong repo
+
+> **ĐÃ BỊ THAY THẾ (18/11/2026):** QĐ 348/QĐ-BXD (02/04/2021) đã bị thay thế bởi **QĐ 1986/QĐ-BXD ngày 18/11/2026** (Điều 2, hiệu lực từ ngày ký). Giữ trang này để tra cứu lịch sử và hồ sơ lập trước mốc 18/11/2026. Đối với dự án mới, sử dụng [[template-bep-qd1986-2026]] (tổng quan tại [[summary_qd-1986]]).
 
 > **TL;DR:** Bản có thể điền hiện tại là [[template-bep-qd348-2021]]. Các mô tả cũ về “base” và “V1_StandardFit” không có tệp trong repo để đối chiếu, nên không còn được dùng làm kết luận đã kiểm chứng về hai biến thể.
 
@@ -28,6 +31,7 @@ updated: 2026-11-15
 
 ## Quan hệ
 
+- **Thay thế (QĐ 1986/QĐ-BXD):** [[template-bep-qd1986-2026]], [[summary_qd-1986]].
 - [[summary_bep-template-qd348]], [[summary_qd-348]], [[bep]], [[eir]], [[midp-tidp]].
 
 ## Nguồn

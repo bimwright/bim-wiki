@@ -1,6 +1,6 @@
 ---
 title: "bim-wiki"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 <p align="center">
@@ -21,22 +21,22 @@ I started writing these notes for myself. Every BEP meant cross-referencing ISO 
 
 This is that mapping, written down.
 
-**bim-wiki** is a curated BIM knowledge base with Vietnamese-first summaries of ISO 19650 Parts 1–6 and Vietnamese BIM sources. The legal map covers Luật 135/2025, NĐ 217/212, TT 34/36/38/39, sanctions, sector guidance and three provinces. Historical pages remain linked to their successors; concept pages connect the sources to practice.
+**bim-wiki** is a curated BIM knowledge base with Vietnamese-first summaries of ISO 19650 Parts 1–6 and Vietnamese BIM sources. The legal map covers Luật 135/2025, NĐ 217/212, TT 34/36/38/39, QĐ 1986/QĐ-BXD (2026, replacing QĐ 348/2021), sanctions, sector guidance and three provinces. Historical pages remain linked to their successors; concept pages connect the sources to practice.
 
-**81 wiki pages**, including the index and **12 fillable Markdown templates**; excludes the four READMEs and NOTICE. Templates: five from QĐ 348/2021, four for Quảng Ngãi and three clearly marked **DRAFT 2026-09**. Source summaries are paraphrased; CC-BY-SA 4.0 covers original contributions. Buy normative ISO text from iso.org.
+**83 wiki pages**, including the index and **13 fillable Markdown templates**; excludes the four READMEs and NOTICE. Templates: four current QĐ 1986/2026 forms (EIR, Pre-BEP, BEP, RACI), four local Quảng Ngãi forms, and five legacy QĐ 348/2021 forms (kept marked superseded). Source summaries are paraphrased; CC-BY-SA 4.0 covers original contributions. Buy normative ISO text from iso.org.
 
 ## Who this is for
 
 - BIM practitioners in Vietnam juggling ISO 19650 and the domestic regulations in the same document.
-- Coordinators writing BEPs / pre-BEPs against QĐ 348 templates.
+- Coordinators writing EIRs / Pre-BEPs / BEPs against QĐ 1986/2026 (or maintaining legacy QĐ 348/2021 templates).
 - Students and engineers who keep losing track of what term means what (LOIN vs LOD, PIM vs AIM, federation vs aggregation, CDE states vs revision states).
 - AI agents that need BIM domain grounding — the pages are written so both humans and LLMs can read them.
 
 ## What's inside
 
 - **`summary_*.md`** — chapter-level summaries of source documents (each ISO 19650 part, each Vietnamese source document).
-- **Templates** — [`index.md#templates`](index.md#templates): complete source forms with placeholders, operational tables and self-checks. Check territory, source version and draft status before use.
-- **Vietnam legal tracker** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md): source dependencies, replacements and open verification items, reviewed 2026-11-15. ISO lifecycle dates remain those of their own tracker.
+- **Templates** — [`index.md#templates`](index.md#templates): complete source forms with placeholders, operational tables and self-checks. Check territory, source version and supersession status before use.
+- **Vietnam legal tracker** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md): source dependencies, replacements and open verification items, reviewed 2026-11-30. ISO lifecycle dates remain those of their own tracker.
 - **Concept pages** — `cde.md`, `eir.md`, `pim.md`, `loin.md`, `bep.md`, `lod-vn.md`, and ~13 more. One topic per page, cross-linked.
 - **VN-specific deltas** — `lod-vn.md`, `bim-applicability-matrix-vn.md`, `bep-template-qd348-variants.md`: where Vietnamese practice differs from ISO, and why.
 - **`iso-19650.md`** — parent page for the series.

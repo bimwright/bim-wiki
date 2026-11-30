@@ -6,7 +6,7 @@ type: concept
 source: "[[summary_iso-19650-overview]]"
 status: draft
 created: 2026-04-18
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # LOIN — Level of Information Need
@@ -32,19 +32,26 @@ updated: 2026-11-15
 
 ## Áp dụng trong hồ sơ Việt Nam
 
-`[COMMENTARY]` Khi quy định nhu cầu thông tin trong EIR, mô tả mục đích, mốc giao, người nhận, đối tượng và ba nhóm nội dung cần kiểm tra. Một nhãn LOD đơn lẻ không xác định đủ các yêu cầu này. Khung hướng dẫn Việt Nam 2021 vẫn dùng LOD; xem [[lod-vn]] và [[summary_qd-348]]. Các mức hình học chuyên ngành ở [[summary_tt-101-2026-bqp]] cần giữ đúng phạm vi; không áp chúng như thang LOIN chung.
+`[COMMENTARY]` Khi quy định nhu cầu thông tin trong EIR, mô tả mục đích, mốc giao, người nhận, đối tượng và ba nhóm nội dung cần kiểm tra. Một nhãn LOD đơn lẻ không xác định đủ các yêu cầu này. Các mức hình học chuyên ngành ở [[summary_tt-101-2026-bqp]] cần giữ đúng phạm vi; không áp chúng như thang LOIN chung.
+
+`[VN-BXD:verified]` Từ ngày **18/11/2026**, hướng dẫn chung **[[summary_qd-1986]]** (thay thế [[summary_qd-348]]) chính thức viện dẫn **`ISO 7817-1:2024`** cùng `BIMForum LOD 2025 Part I` và đưa **LOIN** vào thực hành Việt Nam tại **Mục `3.3.7`** (PDF tr. 56–64) và **`Biểu mẫu 03`** của cả EIR lẫn BEP:
+- **Ba thành phần LOIN:** **`LOD-G`** (mức độ chi tiết hình học — giữ 5 mức tham chiếu `100, 200, 300, 350, 400` tại `Bảng 11`, không có LOD 500), **`LOD-I`** (mức độ thông tin — **bỏ hoàn toàn thang số 100–400**, xác định phi số học qua **4 câu hỏi**: *Mục đích — Thời điểm — Chủ thể — Đối tượng* tại `Bảng 12` và gắn trực tiếp với `EIR, PIR, AIR`), và **`DOC`** (tài liệu đính kèm — 6 loại tại `Bảng 13`).
+- **`Biểu mẫu 03` (EIR & BEP):** tách thành **2 bảng nối tiếp phủ 5 giai đoạn** (*Thiết kế giai đoạn chuẩn bị đầu tư; Thiết kế xây dựng triển khai sau khi dự án được phê duyệt; Mua sắm; Thi công và lắp đặt; Chạy thử, hoàn công, bàn giao vận hành*), mỗi giai đoạn gồm đủ **3 cột `LOD-G | LOD-I | DOC`**. Chỉ `LOD-G` điền số `100–400`; `LOD-I` và `DOC` đặt dấu `*` để liệt kê cụ thể theo cấu kiện (gồm thông tin thiết bị nhà cung cấp ở giai đoạn Mua sắm và dữ liệu lập AIM ở giai đoạn Hoàn công).
+- Đối với phần chi tiết cấu kiện theo khung LOD năm 2021 (QĐ 347), xem [[lod-vn]].
 
 ## Quan hệ
 
-- **Dòng dự thảo Việt Nam:** [[summary_du-thao-tcvn-loin-2026]] phân biệt bản tháng 8, bản trắng tháng 10 và giải trình; [[summary_du-thao-huong-dan-bim-2026]] dùng LOD-G/LOD-I/DOC trong một bản hướng dẫn đề xuất khác. Cả hai giữ nhãn **DỰ THẢO**, không phải phép cộng số để tính LOIN.
+- **Hướng dẫn chung Việt Nam đã ban hành:** [[summary_qd-1986]] (Mục `3.3.7`, `Biểu mẫu 03` EIR/BEP) — chính thức áp dụng LOIN với 3 thành phần `LOD-G | LOD-I | DOC` trên 2 bảng × 5 giai đoạn, viện dẫn `ISO 7817-1:2024`; bản dự thảo tháng 09/2026 trước khi ký là [[summary_du-thao-huong-dan-bim-2026]] (đã hoàn tất thành QĐ 1986).
+- **Dòng dự thảo TCVN độc lập:** [[summary_du-thao-tcvn-loin-2026]] phân biệt bản tháng 8, bản trắng tháng 10 (tham khảo `ISO 7817-1:2024`) và giải trình — vẫn theo dõi riêng ở trạng thái **DỰ THẢO** theo quan sát 15/11/2026 (chưa tuyên bố là TCVN đã công bố). Không cộng các số `LOD-G` để tính LOIN.
 
 - **Parent:** [[bim]]
 - **Defined in:** [[eir]] — Exchange Information Requirements chứa LOIN cho từng exchange
 - **Related:** [[information-requirements-hierarchy]] — LOIN là output của EIR, được khai báo trong PIR/AIR
-- **Đối chiếu:** [[lod-vn]] — cách mô tả LOD trong hướng dẫn Việt Nam 2021; cần nối với yêu cầu thông tin cụ thể.
+- **Đối chiếu:** [[lod-vn]] — khung LOD 2021 (QĐ 347) và bước chuyển tiếp sang LOIN trong QĐ 1986 (2026).
 
 ## Nguồn
 
 - [[summary_iso-19650-overview]]
 - [[summary_iso-19650-1]] — Clause 11.2 `[ISO-CORE:verified/structure]` — xác nhận definition (3.3.16 verified); 4 components: Purpose (WHY) · Content (WHAT: geometrical + alphanumerical + documentation) · Form (HOW presented) · Format (technical format for exchange); LOIN identified per [[information-container]] và recorded trong TIDPs
-- [[summary_qd-347]] — `[VN-BXD:verified]` — Quyết định số 347/QĐ-BXD của Việt Nam chưa dùng chuẩn LOIN, vẫn giữ vững bảng mapping the LOD (Level of Development) 100-500 của BIMForum. — [[lod-vn]]
+- [[summary_qd-1986]] — Mục `3` (viện dẫn `ISO 7817-1:2024`), Mục `3.3.7` (`Bảng 11–14`) & `Biểu mẫu 03` EIR/BEP `[VN-BXD:verified]` — Đưa LOIN (`LOD-G 100–400`, `LOD-I` phi số học theo 4 câu hỏi, `DOC`) vào hướng dẫn chung Việt Nam từ 18/11/2026
+- [[summary_qd-347]] — `[VN-BXD:verified]` — Quyết định số 347/QĐ-BXD (2021) của Việt Nam dùng bảng mapping LOD (Level of Development) của BIMForum 2019 — [[lod-vn]]

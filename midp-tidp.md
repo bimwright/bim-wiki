@@ -6,7 +6,7 @@ type: concept
 source: "[[summary_iso-19650-1]]"
 status: draft
 created: 2026-04-18
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # MIDP & TIDP — Information Delivery Plans
@@ -86,10 +86,18 @@ RACI-type: Responsible · Accountable · Consulted · Informed.
 
 `[COMMENTARY]` Với hồ sơ Việt Nam, mỗi dòng giao nộp nên nối yêu cầu EIR → sản phẩm BEP → tệp/định dạng → người lập/kiểm/duyệt → mốc thủ tục → phiên bản/bằng chứng giao nhận. Tra các thời điểm riêng ở [[summary_tt-39-2026]], không áp một hạn chung cho mọi loại hồ sơ. Tách mốc phát hành qua [[cde]], cập nhật CSDL và bàn giao vận hành theo [[summary_nd-217-2026]].
 
+`[VN-BXD:verified]` Theo hướng dẫn chung hiện hành **[[summary_qd-1986]]** (Mục `2.4`, `5.4` và Phụ lục 04 — [[template-bep-qd1986-2026]], thay [[summary_qd-348]] từ 18/11/2026):
+- **Mẫu TIDP mới hoàn toàn (`Biểu mẫu 05` PL 04, 7 cột):** `STT | Tên/tiêu đề thông tin chuyển giao | LOIN | Nội dung công việc | Thời gian chuyển giao | Mốc | Bộ phận/đơn vị thực hiện` — mỗi nhà thầu thiết kế, nhà thầu phụ, nhà cung cấp lập TIDP cho phạm vi của mình rồi gửi tổng thầu/nhà thầu chính (hoặc tư vấn BIM ở DBB) tổng hợp vào MIDP với **5 mốc tối thiểu sau ký hợp đồng** (nhận đầu vào, kết thúc thiết kế, mua sắm, thi công/lắp đặt theo kỳ/hạng mục, chạy thử–nghiệm thu–bàn giao).
+- **Cập nhật `Biểu mẫu 04` MIDP (`22 cột`):** mỗi giai đoạn chuyển giao thông tin gồm 5 cột con (`Bên chủ trì | Ngày chuyển giao | LOD-G | LOD-I | DOC` — thay cho 3 cột dùng `LOD` của QĐ 348); cột đặt tên được mở rộng thành **`Cao trình/ Vị trí/ Lý trình`**, ngày mẫu đổi thành `dd/mm/yyyy`, và thống nhất quy tắc đặt tên tệp **7 trường + `…`** theo `TCVN 14177-2:2024` (EIR `Bảng 12` đã bỏ trường `Công trình` để khớp 100% với MIDP).
+- **Mở rộng Bảng tra mã MIDP (`tr. 181`):**
+  - **Khối tích / Hệ thống:** mở rộng từ 5 mã cũ (`ZZ, XX, AR, ST, BR`) — bỏ `AR`, `ST` — lên **16 mã theo loại công trình/hạng mục** (`ZZ, XX, SI, BD, HW, RL, BR, TN, AP, PT, WS, SD, UT, WR, PW, LS`).
+  - **Cao trình / Vị trí / Lý trình:** mở rộng từ 2 mã cũ (`ZZ, XX`) lên **10 mã** (`ZZ, XX, 00, 01–99, B1–B9, MZ, RF, Kxxx [Km], Dxx [đoạn tuyến], Pxx [trụ/mố/điểm]`).
+  - Giữ nguyên **23 mã Loại/Kiểu** (`AF..VS`) và **18 mã Vai trò đảm nhiệm** (`A..Z`).
+
 ## Quan hệ
 
-- **Bảng điền theo nguồn 2021:** Biểu mẫu 04 trong [[template-bep-qd348-2021]] giữ nhật ký phiên bản, danh mục tệp, từng mốc giao và bảng mã; dùng cùng [[template-eir-qd348-2021]].
-- **Đối chiếu DỰ THẢO 2026-09:** [[template-bep-du-thao-huong-dan-2026]] giữ LOD-G/LOD-I/DOC trong MIDP, khác bảng LOD năm 2021; xem [[summary_du-thao-huong-dan-bim-2026]] để giữ đúng nguồn và phiên bản.
+- **Bảng điền hiện hành (QĐ 1986/QĐ-BXD):** `Biểu mẫu 04 (MIDP)` và `Biểu mẫu 05 (TIDP)` trong [[template-bep-qd1986-2026]], đối chiếu cùng [[template-eir-qd1986-2026]] (`Bảng 11–12`, `BM 03`, `BM 05`).
+- **Bảng lịch sử & dự thảo trước ban hành:** `Biểu mẫu 04 (MIDP)` trong [[template-bep-qd348-2021]] và [[template-eir-qd348-2021]] thuộc QĐ 348/2021 (MIDP 18 cột dùng LOD, bảng mã 5×2, chưa có mẫu TIDP riêng; chỉ dùng tra hồ sơ trước 18/11/2026); [[summary_du-thao-huong-dan-bim-2026]] là bản dự thảo 2026-09 trước khi hoàn thiện thành [[summary_qd-1986]].
 
 - **Parent:** [[bim-delivery-roles]] — Lead Appointed Party lập MIDP; Appointed Party lập TIDP
 - **Contains:** [[information-container]] — TIDP list các containers cần produce
@@ -101,4 +109,5 @@ RACI-type: Responsible · Accountable · Consulted · Informed.
 
 - [[summary_iso-19650-1]] — Clauses 10.2–10.4 `[ISO-CORE:structure]`
 - [[summary_iso-19650-2]] — Clauses 5.4.4 (TIDP), 5.4.5 (MIDP) `[ISO-CORE:verified]` — cụ thể hóa quy trình lập kế hoạch giao nộp
-- [[summary_bep-template-qd348]] `[VN-BXD:verified]` — Mẫu BEP yêu cầu tham chiếu trực tiếp Biểu mẫu 04 (MIDP) và nơi lưu MIDP trên CDE
+- [[summary_qd-1986]] — Mục `2.4` & Phụ lục 04 (`5.4`, `BM 04 MIDP` bảng mã `16×10`, `BM 05 TIDP` 7 cột) `[VN-BXD:verified]` — Ban hành mẫu TIDP riêng và cập nhật MIDP dùng `LOD-G | LOD-I | DOC` (thay QĐ 348 từ 18/11/2026)
+- [[summary_bep-template-qd348]] *(lịch sử QĐ 348, đã bị QĐ 1986 thay thế)* `[VN-BXD:verified]` — Mẫu BEP 2021 tham chiếu Biểu mẫu 04 (MIDP 18 cột) và nơi lưu MIDP trên CDE

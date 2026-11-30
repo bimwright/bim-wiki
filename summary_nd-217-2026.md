@@ -6,7 +6,7 @@ type: summary
 source: "https://vanban.chinhphu.vn/?classid=1&docid=218509&pageid=27160"
 status: draft
 created: 2026-08-27
-updated: 2026-11-15
+updated: 2026-11-30
 supersedes: ["summary_nd-175-2024"]
 ---
 
@@ -14,7 +14,7 @@ supersedes: ["summary_nd-175-2024"]
 
 > **TL;DR:** Điều 8 NĐ 217 yêu cầu BIM cho công trình xây dựng mới từ cấp II trở lên từ giai đoạn lập báo cáo nghiên cứu khả thi hoặc kinh tế–kỹ thuật; người quyết định đầu tư quyết định việc không áp dụng trong các trường hợp được nêu. IFC/định dạng mở, CDE, dữ liệu hoàn công và hợp đồng được quy định riêng. `[VN-CP:verified]` Điều 8 khoản 1–7, bản ký PDF tr.7–9.
 
-> **Tình trạng văn bản:** Ban hành **19/06/2026**, hiệu lực **01/07/2026**, NĐ 175/2024 hết hiệu lực cùng ngày. NĐ 347/2026 bãi bỏ **Điều 74** từ 15/09/2026; VBHN 91 ngày 25/09/2026 hợp nhất thay đổi này, không tạo nghĩa vụ BIM mới. `[VN-CP:verified]` NĐ 217 Điều 75 khoản 1–2, PDF tr.76; NĐ 347 Điều 39 và 41 khoản 1, PDF tr.18–19; VBHN 91 tr.1, 77. `status: draft` là trạng thái biên tập trang. Phạm vi đối chiếu: bộ nguồn đọc ngày 15/11/2026.
+> **Tình trạng văn bản:** Ban hành **19/06/2026**, hiệu lực **01/07/2026**, NĐ 175/2024 hết hiệu lực cùng ngày. NĐ 347/2026 bãi bỏ **Điều 74** từ 15/09/2026; VBHN 91 ngày 25/09/2026 hợp nhất thay đổi này, không tạo nghĩa vụ BIM mới. `[VN-CP:verified]` NĐ 217 Điều 75 khoản 1–2, PDF tr.76; NĐ 347 Điều 39 và 41 khoản 1, PDF tr.18–19; VBHN 91 tr.1, 77. `status: draft` là trạng thái biên tập trang. Phạm vi đối chiếu: bộ nguồn đọc ngày 15/11/2026; bổ sung liên kết hướng dẫn chung QĐ 1986/QĐ-BXD ngày 18/11/2026 (cập nhật 30/11/2026).
 
 ## Nội dung tóm tắt
 
@@ -56,7 +56,7 @@ supersedes: ["summary_nd-175-2024"]
 
 ### 5. Hướng dẫn chung, chuyên ngành và bản hợp nhất
 
-`[VN-CP:verified]` Bộ Xây dựng hướng dẫn chung; khi cần, bộ quản lý công trình chuyên ngành ban hành hướng dẫn chi tiết phù hợp hướng dẫn chung. Căn cứ: Điều 8 khoản 7, bản ký PDF tr.9. Các hướng dẫn kỹ thuật đã có xem [[summary_qd-347]], [[summary_qd-348]]; không dùng chúng thay điều kiện áp dụng trong nghị định.
+`[VN-CP:verified]` Bộ Xây dựng hướng dẫn chung; khi cần, bộ quản lý công trình chuyên ngành ban hành hướng dẫn chi tiết phù hợp hướng dẫn chung. Căn cứ: Điều 8 khoản 7, bản ký PDF tr.9. Cụ thể hóa Điều 8, Bộ Xây dựng đã ban hành hướng dẫn chung mới tại [[summary_qd-1986]] (18/11/2026, căn cứ trực tiếp Luật 135/2025 và NĐ 217/2026; hướng dẫn tham khảo theo Điều 3 và thay thế [[summary_qd-348]]); hướng dẫn chi tiết 2021 xem [[summary_qd-347]]. Không dùng các hướng dẫn tham khảo này thay cho điều kiện áp dụng bắt buộc trong nghị định.
 
 `[VN-CP:verified]` NĐ 347 Điều 39, PDF tr.18, bãi Điều 74 NĐ 217 về sửa đổi quy định phòng cháy chữa cháy; Điều 41 khoản 1, tr.19, quy định hiệu lực 15/09/2026. VBHN 91 tr.77 đánh dấu việc bãi bỏ này; Điều 8 BIM trong VBHN tr.7–9 không có thay đổi tương ứng. **Ngày hợp nhất không phải một ngày bắt đầu nghĩa vụ BIM mới.**
 
@@ -87,7 +87,7 @@ supersedes: ["summary_nd-175-2024"]
 - **Thay thế:** [[summary_nd-175-2024]] theo Điều 75 khoản 2; chuyển tiếp theo Điều 76.
 - **Chi tiết luật:** [[summary_luat-135-2025]] Điều 7.
 - **Phân cấp và dữ liệu:** [[summary_tt-34-2026]], [[summary_nd-212-2026]], [[summary_tt-39-2026]].
-- **Lộ trình và kỹ thuật:** [[summary_qd-258-ttg]], [[summary_qd-347]], [[summary_qd-348]].
+- **Lộ trình và hướng dẫn kỹ thuật:** [[summary_qd-1986]] (hướng dẫn chung hiện hành, thay QĐ 348 từ 18/11/2026), [[summary_qd-347]] (hướng dẫn chi tiết dân dụng/hạ tầng 2021), [[summary_qd-258-ttg]]; [[summary_qd-348]] (lịch sử, đã bị thay thế).
 - **Tổng hợp:** [[vn-bim-landscape]], [[bim-applicability-matrix-vn]].
 
 ## Nguồn

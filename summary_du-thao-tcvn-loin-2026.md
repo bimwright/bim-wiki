@@ -9,14 +9,14 @@ source_status: draft
 scope: "Dự thảo khái niệm và nguyên tắc mức độ nhu cầu thông tin; phân biệt bản trắng tháng 10, bản tháng 8 và giải trình tháng 10/2026"
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # DỰ THẢO TCVN mức độ nhu cầu thông tin — phiên bản tháng 10/2026
 
 > **TL;DR — DỰ THẢO:** Bản tháng 10 mô tả cách xác định thông tin cần giao theo mục đích, mốc, bên tham gia và đối tượng. Trang này giới thiệu khái niệm, không trình bày bản thảo như TCVN đã công bố.
 
-> **Tình trạng nguồn:** Bản trắng 29 trang còn số hiệu **TCVN XXXXX-1:202x**, tham khảo ISO 7817-1:2024 (PDF tr.1, 4). Trang lấy ý kiến 1136 ghi **29/10–29/11/2026**; kỳ lấy ý kiến còn mở tại ngày kiểm 15/11/2026. Dòng theo mẫu “Bộ ... công bố” trong lời nói đầu không phải quyết định công bố. `[VN-BXD:verified]` / `[VN-BXD:web-verified]` Trạng thái biên tập `status: draft` được ghi riêng trong metadata.
+> **Tình trạng nguồn:** Bản trắng 29 trang còn số hiệu **TCVN XXXXX-1:202x**, tham khảo ISO 7817-1:2024 (PDF tr.1, 4). Trang lấy ý kiến 1136 ghi **29/10–29/11/2026**; kỳ lấy ý kiến còn mở tại ngày kiểm 15/11/2026. Dòng theo mẫu “Bộ ... công bố” trong lời nói đầu không phải quyết định công bố. `[VN-BXD:verified]` / `[VN-BXD:web-verified]` Lần cập nhật ngày **30/11/2026** chỉ đồng bộ liên kết đối chiếu sang [[summary_qd-1986]] (đã ban hành 18/11/2026), chưa kiểm tra lại trạng thái công bố của riêng TCVN này nên trang vẫn giữ nguyên trạng thái **DỰ THẢO** (`source_status: draft`, `status: draft`).
 
 ## Nội dung tóm tắt
 
@@ -36,15 +36,16 @@ updated: 2026-11-15
 
 ## Triển khai
 
-`[COMMENTARY]` Khi thử áp dụng vào [[eir]], ghi mục đích và mốc trước, rồi xác định dữ liệu cần giao và cách kiểm tra trong [[midp-tidp]]. [[bep]] phải chỉ rõ phiên bản tham khảo và phạm vi thỏa thuận. Không coi bản thảo là văn bản thay [[summary_qd-348]].
+`[COMMENTARY]` Khi thử áp dụng vào [[eir]], ghi mục đích và mốc trước, rồi xác định dữ liệu cần giao và cách kiểm tra trong [[midp-tidp]]. [[bep]] phải chỉ rõ phiên bản tham khảo và phạm vi thỏa thuận. Hướng dẫn chung hiện hành [[summary_qd-1986]] (thay [[summary_qd-348]] từ 18/11/2026) đã viện dẫn trực tiếp `ISO 7817-1:2024` tại Mục 3 và áp dụng LOIN theo `LOD-G | LOD-I | DOC` (`Mục 3.3.7` & `Biểu mẫu 03`); tuy nhiên, không coi bản dự thảo TCVN LOIN này là tiêu chuẩn quốc gia đã được công bố chính thức hoặc là văn bản thay thế [[summary_qd-1986]].
 
-`[COMMENTARY]` Trang lấy ý kiến trước đó, mã 1045, có thời hạn ở metadata và nội dung không thống nhất; không biến ngày lấy ý kiến thành ngày hiệu lực. Tìm kiếm nguồn chính thức có giới hạn chưa cung cấp quyết định công bố trong các kết quả đã xét; điều đó không chứng minh chắc chắn rằng không có quyết định ở nơi khác.
+`[COMMENTARY]` Trang lấy ý kiến trước đó, mã 1045, có thời hạn ở metadata và nội dung không thống nhất; không biến ngày lấy ý kiến thành ngày hiệu lực. Tìm kiếm nguồn chính thức có giới hạn ngày 15/11/2026 chưa cung cấp quyết định công bố trong các kết quả đã xét (và đợt rà soát 30/11/2026 không kiểm tra lại mã 1136); điều đó không chứng minh chắc chắn rằng không có quyết định ở nơi khác.
 
 ## Quan hệ
 
 - [[loin]], [[lod-vn]]: phân biệt khung nhu cầu và mức phát triển thông tin.
 - [[exchange-criteria]], [[eir]], [[midp-tidp]]: yêu cầu và tiêu chí giao nộp.
-- [[summary_du-thao-huong-dan-bim-2026]]: dòng dự thảo hướng dẫn khác, không đồng nhất với dự thảo TCVN này.
+- [[summary_qd-1986]]: hướng dẫn chung BIM đã ban hành ngày 18/11/2026 (thay [[summary_qd-348]]), đã viện dẫn `ISO 7817-1:2024` và sử dụng khung LOIN (`LOD-G`, `LOD-I`, `DOC`); còn dự thảo TCVN LOIN này vẫn được theo dõi độc lập như một dòng tiêu chuẩn quốc gia riêng.
+- [[summary_du-thao-huong-dan-bim-2026]]: bản dự thảo tháng 09/2026 của hướng dẫn chung trước khi hoàn thiện thành [[summary_qd-1986]], không đồng nhất với dự thảo TCVN này.
 
 ## Nguồn
 

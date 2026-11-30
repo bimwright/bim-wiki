@@ -6,12 +6,12 @@ type: concept
 source: "[[summary_qd-347]]"
 status: draft
 created: 2026-04-19
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # Các mức LOD — Định nghĩa và Ánh xạ Việt Nam
 
-> **TL;DR:** QĐ 347 tham khảo BIMForum 2019 và trình bày yêu cầu theo cấu kiện, thuộc tính và giai đoạn. Bảng MEP 7.4 dùng % mức mô hình hóa; Phase ở Phụ lục 02 và mức LOD cần được đối chiếu riêng, không quy đổi tự động.
+> **TL;DR:** QĐ 347 (hướng dẫn chi tiết dân dụng/hạ tầng 2021, chưa bị QĐ 1986 thay thế) tham khảo BIMForum 2019 và trình bày yêu cầu theo cấu kiện, thuộc tính và giai đoạn; Bảng MEP 7.4 dùng % mức mô hình hóa. Từ 18/11/2026, hướng dẫn chung **[[summary_qd-1986]]** (thay QĐ 348) chuyển sang **LOIN**, dùng thang hình học **`LOD-G 100–400`** (không dùng LOD 500) cùng `LOD-I` phi số học và `DOC`.
 
 ## Khái niệm cốt lõi
 
@@ -124,22 +124,28 @@ QĐ 347 có **2 thang đo song song** cho MEP (% Bảng tại mục 7.4 vs Phase
 
 ## Áp dụng trong hồ sơ Việt Nam
 
-`[COMMENTARY]` Bảng Phase và LOD ở trang này dùng để giải thích mối liên hệ trong hướng dẫn 2021, không là phép đổi tự động. Khi chốt EIR/BEP phải tra đúng bảng cấu kiện/thuộc tính, giai đoạn và phạm vi nguồn; không suy Phase 5 đồng nghĩa mọi cấu kiện phải LOD 500. Yêu cầu thông tin cần thiết xem [[loin]]; ngưỡng hình học chuyên ngành quốc phòng xem [[summary_tt-101-2026-bqp]].
+`[COMMENTARY]` Bảng Phase và LOD ở trang này dùng để giải thích mối liên hệ trong hướng dẫn chi tiết **QĐ 347 (2021)**, không là phép đổi tự động. Khi chốt EIR/BEP phải tra đúng bảng cấu kiện/thuộc tính, giai đoạn và phạm vi nguồn; không suy Phase 5 đồng nghĩa mọi cấu kiện phải LOD 500. Yêu cầu thông tin cần thiết xem [[loin]]; ngưỡng hình học chuyên ngành quốc phòng xem [[summary_tt-101-2026-bqp]].
+
+`[VN-BXD:verified]` **Chuyển tiếp sang QĐ 1986/QĐ-BXD (18/11/2026):** [[summary_qd-1986]] thay thế [[summary_qd-348]] nhưng không thay thế [[summary_qd-347]]. Trong hướng dẫn chung mới (Mục `3.3.7`, PDF tr. 56–64):
+- **LOIN** là nguyên lý định hướng (viện dẫn `ISO 7817-1:2024` & `BIMForum LOD 2025 Part I`), bỏ hoàn toàn Phụ lục LOD riêng và bỏ thang số 100–400 cho thông tin phi hình học (`LOD-I`).
+- **`LOD-G`** (`Bảng 11`) chỉ dùng 5 mức **`100, 200, 300, 350, 400`** (**không dùng LOD 500** — lưu ý toàn văn QĐ 348 trước đây cũng không có LOD 500); giai đoạn hoàn công được bổ sung hướng dẫn `LOD-G` dựa trên quét laser/point cloud, GNSS, toàn đạc, vệ tinh kết hợp `LOD-I` (`Bảng 12`, 4 câu hỏi gắn `EIR/PIR/AIR`) và `DOC` (`Bảng 13`).
+- Khi lập hồ sơ theo mẫu QĐ 1986 (`Biểu mẫu 03` EIR/BEP), các bảng Phase/cấu kiện của QĐ 347 chỉ đóng vai trò tham khảo chi tiết kỹ thuật cho công trình dân dụng và hạ tầng đô thị, cần tách rõ vào 3 cột `LOD-G | LOD-I | DOC` (chỉ điền `100–400` ở `LOD-G`).
 
 ## Quan hệ
 
-- **Parent:** [[lod-vn]] (triết lý tách hình học/phi hình học; trang này cung cấp chi tiết levels).
-- **Defined in:** [[summary_qd-347]] Phụ lục 01-04 + Section 7.4.
+- **Parent:** [[lod-vn]] (triết lý tách hình học/phi hình học và chuyển tiếp LOIN; trang này cung cấp chi tiết levels).
+- **Defined in:** [[summary_qd-347]] Phụ lục 01-04 + Section 7.4 (tham khảo chi tiết 2021); [[summary_qd-1986]] Mục `3.3.7` & `Bảng 11–14` (hướng dẫn chung hiện hành dùng `LOD-G 100–400` trong LOIN).
 - **Đối chiếu:** [[loin]] — nhu cầu thông tin theo mục đích và mốc giao; không quy đổi tự động từ LOD BIMForum.
-- **Applied in:** [[summary_bep-template-qd348]], [[summary_pre-bep-template-qd348]] (template có mục LOD theo cấu kiện/giai đoạn).
-- **Context:** [[summary_taileu-hdc-2021]] Section 3.4.7 (LOD là khung chung; per-component; 4 mục đích).
+- **Applied in:** [[template-eir-qd1986-2026]] & [[template-bep-qd1986-2026]] (`Biểu mẫu 03` LOIN 3 cột `LOD-G | LOD-I | DOC`); lịch sử 2021 tại [[summary_bep-template-qd348]], [[summary_pre-bep-template-qd348]] (đã bị QĐ 1986 thay thế).
+- **Context:** [[summary_taileu-hdc-2021]] Section 3.4.7 *(lịch sử QĐ 348, đã bị QĐ 1986 thay thế)*.
 
 ## Nguồn
 
+- [[summary_qd-1986]] `[VN-BXD:verified]` — Mục `3.3.7` (`Bảng 11–14`) & `Biểu mẫu 03` EIR/BEP: quy định LOIN, `LOD-G 100–400` (không có LOD 500), `LOD-I` 4 câu hỏi và `DOC`, thay QĐ 348 từ 18/11/2026.
 - [[summary_qd-347]] `[VN-BXD:verified]`:
   - Phần 1 mục 2 "Mức độ phát triển thông tin (LOD)" (PDF tr.10) — tham khảo BIMForum 2019
   - Phần 1 mục 7 "Yêu cầu thông tin Bộ môn Cơ điện (MEP)" (PDF tr.32–40) — Bảng tại mục 7.4 tại tr.40
   - Phụ lục 02 Master Attribute Palette (chú giải tại PDF tr.57) — yêu cầu thuộc tính theo Phase; bảng LOD xấp xỉ ở trên là diễn giải của wiki
   - Phụ lục 03 LOD hạ tầng — per-discipline LOD ceilings
-- BIMForum 2019 LOD Specification — ngoài phạm vi repo, chỉ được QĐ 347 viện dẫn. Không có raw file.
-- [[summary_taileu-hdc-2021]] `[VN-BXD:verified]` Section 3.4.7 — confirm "LOD áp dụng cho từng thành phần mô hình cụ thể, không cho toàn mô hình".
+- BIMForum 2019 / 2025 Part I LOD Specification — ngoài phạm vi repo, được QĐ 347 (2019) và QĐ 1986 (2025 Part I) viện dẫn. Không có raw file.
+- [[summary_taileu-hdc-2021]] *(lịch sử QĐ 348, đã bị QĐ 1986 thay thế)* `[VN-BXD:verified]` Section 3.4.7 — confirm "LOD áp dụng cho từng thành phần mô hình cụ thể, không cho toàn mô hình".
