@@ -8,7 +8,7 @@ source_status: published_local
 scope: "Địa bàn tỉnh Quảng Ngãi"
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
 supersedes: ["Hướng dẫn 1984/HD-SXD ngày 18/06/2025 của Sở Xây dựng Quảng Ngãi"]
 ---
 
@@ -75,7 +75,7 @@ supersedes: ["Hướng dẫn 1984/HD-SXD ngày 18/06/2025 của Sở Xây dựng
 ## Quan hệ
 
 - **Khung quốc gia:** [[summary_nd-217-2026]], [[summary_nd-212-2026]], [[summary_tt-34-2026]], [[summary_tt-38-2026]], [[summary_tt-39-2026]].
-- **Hướng dẫn được viện dẫn:** [[summary_qd-347]], [[summary_qd-348]], [[summary_qd-258-ttg]].
+- **Hướng dẫn được viện dẫn trong văn bản (12/08/2026):** [[summary_qd-347]], [[summary_qd-348]] *(đã bị [[summary_qd-1986]] thay thế từ 18/11/2026 — áp dụng quy tắc cập nhật mục 1.3)*, [[summary_qd-258-ttg]].
 - **Khái niệm:** [[eir]], [[bep]], [[cde]], [[midp-tidp]], [[lod-vn]], [[pim]], [[aim]].
 - **Theo dõi:** [[vn-bim-legal-watch]], [[bim-applicability-matrix-vn]], [[vn-bim-landscape]].
 

@@ -8,7 +8,7 @@ source_status: published_local
 scope: "Quảng Ninh; chỉ đạo tháng 5/2026 trong bối cảnh NĐ 175/2024"
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # BIM Quảng Ninh — Công văn 1945 và 4408 tháng 5/2026
@@ -53,7 +53,7 @@ updated: 2026-11-15
 - **Căn cứ lịch sử được dẫn:** [[summary_nd-175-2024]], [[summary_qd-347]].
 - **Nguồn kế nhiệm và dữ liệu cần đối chiếu:** [[summary_nd-217-2026]], [[summary_nd-212-2026]], [[summary_tt-39-2026]].
 - **Tra cứu phạm vi:** [[vn-bim-landscape]], [[bim-applicability-matrix-vn]], [[vn-bim-legal-watch]].
-- **Mẫu hướng dẫn chung để điều chỉnh theo dự án:** [[template-eir-qd348-2021]], [[template-bep-qd348-2021]].
+- **Mẫu hướng dẫn chung hiện hành để điều chỉnh theo dự án:** [[template-eir-qd1986-2026]], [[template-bep-qd1986-2026]] (tổng quan tại [[summary_qd-1986]]; bộ mẫu lịch sử trước 18/11/2026 tại [[template-eir-qd348-2021]], [[template-bep-qd348-2021]]).
 
 ## Nguồn
 

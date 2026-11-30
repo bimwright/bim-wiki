@@ -6,7 +6,7 @@ type: summary
 source: "https://www.quangninh.gov.vn/So/soxaydung/Trang/ChiTietTinTuc.aspx?nid=5361"
 status: draft
 created: 2026-04-18
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 
 # Quyết định 347/QĐ-BXD — Hướng dẫn chi tiết áp dụng BIM
@@ -35,7 +35,7 @@ Quy định cực kỳ tỉ mỉ về mô hình bề mặt (Surface topology):
 
 ## Quan hệ
 
-- **Companion:** [[summary_qd-348]] và bộ mẫu [[template-eir-qd348-2021]], [[template-bep-qd348-2021]].
+- **Companion (hướng dẫn chung hiện hành):** [[summary_qd-1986]] *(thay thế [[summary_qd-348]] từ 18/11/2026; không tuyên bố thay thế QĐ 347)* và bộ mẫu [[template-eir-qd1986-2026]], [[template-bep-qd1986-2026]]; hướng dẫn chung cùng thời kỳ 2021 đã bị thay thế: [[summary_qd-348]].
 - **Relates to:** [[bim-delivery-roles]] (Vai trò thành viên), [[loin]].
 - **New concepts:** [[lod-vn]]
 
