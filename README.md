@@ -1,90 +1,108 @@
 ---
 title: "bim-wiki"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="360" />
+  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="320" />
+</p>
+
+<h1 align="center">bim-wiki</h1>
+
+<p align="center">
+  Curated bilingual BIM knowledge base covering ISO 19650 Parts 1-6 and Vietnam BIM regulations (CC-BY-SA 4.0).
 </p>
 
 <p align="center">
-  English · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC--BY--SA%204.0-blue.svg" alt="license" /></a>
+  <a href="index.md"><img src="https://img.shields.io/badge/wiki-83%20pages-186BFF" alt="83 wiki pages" /></a>
+  <a href="index.md#templates"><img src="https://img.shields.io/badge/templates-13%20fillable-6C47FF" alt="13 fillable templates" /></a>
 </p>
 
----
+<p align="center">
+  English | <a href="README.vi.md">Tiếng Việt</a> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.ja.md">日本語</a>
+</p>
 
-# bim-wiki
+## Overview
 
-> **bim-wiki** is a public BIM knowledge base (CC-BY-SA 4.0). Start with the [index](index.md) for source summaries and fillable templates. Each template identifies its source version, scope and draft status.
+`bim-wiki` is a public, Vietnamese-first BIM knowledge base that maps ISO 19650 Parts 1-6 onto Vietnam construction and BIM regulations so engineers, coordinators, and AI agents can cross-reference BEP, EIR, CDE, LOIN, and LOD requirements without losing source provenance.
 
-I started writing these notes for myself. Every BEP meant cross-referencing ISO 19650 against four Vietnamese decisions (QĐ 347, QĐ 348, QĐ 1057, QĐ 2500) to figure out which term actually applied to the project in front of me — and every time I closed the laptop, I forgot the mapping.
+The legal map tracks Luat 135/2025 (Luật 135/2025), ND 217/2026, ND 212/2026, TT 34/36/38/39 (2026), and QD 1986/QD-BXD (QĐ 1986/2026, replacing legacy QD 348/2021), along with sanctions, sector rules, and provincial guidance. Historical pages stay linked to their successors.
 
-This is that mapping, written down.
+| Aspect | Details |
+|---|---|
+| Scope | ISO 19650 Parts 1-6 and Vietnam BIM regulatory landscape |
+| Scale | 83 wiki pages (including `index.md` and 13 fillable Markdown templates) |
+| Active templates | 4 current QĐ 1986/2026 forms (EIR, Pre-BEP, BEP, RACI) and 4 Quảng Ngãi local forms |
+| Legacy templates | 5 superseded QĐ 348/2021 forms retained for pre-2026-11-18 project records |
+| Legal tracker | [vn-bim-legal-watch.md](vn-bim-legal-watch.md), reviewed 2026-11-30 |
+| Audience | BIM practitioners, BIM coordinators, students, and LLM/AI agents |
+| License | CC-BY-SA 4.0 for original summaries, templates, and commentary ([NOTICE.md](NOTICE.md)) |
 
-**bim-wiki** is a curated BIM knowledge base with Vietnamese-first summaries of ISO 19650 Parts 1–6 and Vietnamese BIM sources. The legal map covers Luật 135/2025, NĐ 217/212, TT 34/36/38/39, QĐ 1986/QĐ-BXD (2026, replacing QĐ 348/2021), sanctions, sector guidance and three provinces. Historical pages remain linked to their successors; concept pages connect the sources to practice.
+## What Is Inside
 
-**83 wiki pages**, including the index and **13 fillable Markdown templates**; excludes the four READMEs and NOTICE. Templates: four current QĐ 1986/2026 forms (EIR, Pre-BEP, BEP, RACI), four local Quảng Ngãi forms, and five legacy QĐ 348/2021 forms (kept marked superseded). Source summaries are paraphrased; CC-BY-SA 4.0 covers original contributions. Buy normative ISO text from iso.org.
+All 83 wiki pages live as flat Markdown files at the repository root (excluding the four `README*.md` files and `NOTICE.md`):
 
-## Who this is for
+| Category | Count | Examples and scope |
+|---|---:|---|
+| Source summaries (`summary_*.md`) | 42 | Chapter-level summaries of ISO 19650 Parts 1-6, Vietnam laws, decrees, circulars, decisions, sector rules, and 3 provinces |
+| Fillable templates (`template-*.md`) | 13 | Source-backed EIR, Pre-BEP, BEP, RACI, CDE registration, and acceptance forms with placeholders and self-checks |
+| Concept pages | 19 | One topic per page (`cde.md`, `eir.md`, `bep.md`, `pim.md`, `aim.md`, `loin.md`, `lod-vn.md`, `midp-tidp.md`, `federation.md`) |
+| Comparisons and VN deltas | 3 | `pas-1192-mapping.md`, `bep-template-qd348-variants.md`, `pre-bep-template-qd348-variants.md` |
+| Trackers and syntheses | 4 | `vn-bim-legal-watch.md`, `iso-19650-revision-watch.md`, `vn-bim-landscape.md`, `bim-applicability-matrix-vn.md` |
+| Index and series entity | 2 | `index.md` (master catalog) and `iso-19650.md` (parent page for the ISO 19650 series) |
 
-- BIM practitioners in Vietnam juggling ISO 19650 and the domestic regulations in the same document.
-- Coordinators writing EIRs / Pre-BEPs / BEPs against QĐ 1986/2026 (or maintaining legacy QĐ 348/2021 templates).
-- Students and engineers who keep losing track of what term means what (LOIN vs LOD, PIM vs AIM, federation vs aggregation, CDE states vs revision states).
-- AI agents that need BIM domain grounding — the pages are written so both humans and LLMs can read them.
+## Quick Start
 
-## What's inside
+- **Browse the catalog:** open [index.md](index.md) for all 83 pages grouped by entities, concepts, comparisons, trackers, summaries, templates, and syntheses.
+- **Check project BIM applicability in Vietnam:** start at [bim-applicability-matrix-vn.md](bim-applicability-matrix-vn.md), then verify source versions and replacement chains in [vn-bim-legal-watch.md](vn-bim-legal-watch.md).
+- **Draft EIR, Pre-BEP, BEP, or RACI documents:** pick a form from [index.md#templates](index.md#templates). Use the QĐ 1986/2026 set for current projects, Quảng Ngãi forms only for local scope, and QĐ 348/2021 forms only when auditing legacy records before 2026-11-18.
+- **Ground an AI agent:** load [index.md](index.md) first, then follow flat `[[slug]]` links to specific summaries or concept pages.
 
-- **`summary_*.md`** — chapter-level summaries of source documents (each ISO 19650 part, each Vietnamese source document).
-- **Templates** — [`index.md#templates`](index.md#templates): complete source forms with placeholders, operational tables and self-checks. Check territory, source version and supersession status before use.
-- **Vietnam legal tracker** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md): source dependencies, replacements and open verification items, reviewed 2026-11-30. ISO lifecycle dates remain those of their own tracker.
-- **Concept pages** — `cde.md`, `eir.md`, `pim.md`, `loin.md`, `bep.md`, `lod-vn.md`, and ~13 more. One topic per page, cross-linked.
-- **VN-specific deltas** — `lod-vn.md`, `bim-applicability-matrix-vn.md`, `bep-template-qd348-variants.md`: where Vietnamese practice differs from ISO, and why.
-- **`iso-19650.md`** — parent page for the series.
-- **`index.md`** — master catalog.
+## Source Attribution
 
-## How to read
+Every wiki page carries provenance tags so readers can verify the evidence behind each statement before relying on it in a contract or delivery plan:
 
-Start with [`index.md`](index.md) for the full catalog, or jump straight to a concept page if you already know what you're looking for.
+- `[ISO-CORE:verified]` - cross-checked against the ISO text (only facts are paraphrased, never verbatim wording).
+- `[ISO-CORE:structure]` - follows ISO clause structure without verbatim verification.
+- `[VN-BXD:verified]` - cross-checked against the Vietnamese Ministry of Construction PDF source.
+- `[VN-CP:verified]`, `[VN-QH:verified]`, `[VN-BQP:verified]`, `[VN-LOCAL:verified]` - identifies the verified issuing authority (Government, National Assembly, Ministry of Defense, or provincial authority).
+- `[VN-DRAFT:verified]` - confirms a draft consultation document was read, not enacted law.
+- `[COMMENTARY]` - bimwright synthesis, comparison, or operational notes.
+- `[INFERRED]` - logical deduction not directly stated in a single source.
 
-### Source-attribution tags
+## Key Entry Points
 
-Every page carries tags so you know what evidence each statement has behind it:
-
-- `[ISO-CORE:verified]` — cross-checked against the raw ISO text (we hold a local reference copy; only the *fact* is re-expressed here, not the wording).
-- `[ISO-CORE:structure]` — follows ISO clause structure but not verbatim-verified.
-- `[VN-BXD:verified]` — cross-checked against the Vietnamese source PDF.
-- `[VN-CP:verified]`, `[VN-QH:verified]`, `[VN-BQP:verified]`, `[VN-LOCAL:verified]` identify the checked source authority. `[VN-DRAFT:verified]` means a draft was read, not adopted.
-- `[COMMENTARY]` — bimwright's synthesis or comparison.
-- `[INFERRED]` — logical deduction not directly stated in any source.
-
-If a claim matters for your project, trace it to the tagged source before you rely on it.
-
-## License & attribution
-
-Licensed **CC-BY-SA 4.0** — see [`LICENSE`](LICENSE).
-
-The license covers bimwright's **original contributions**: summaries, paraphrases, selection, arrangement, commentary. It does **not** grant rights over the underlying source standards. See [`NOTICE.md`](NOTICE.md) for the per-source policy — which sources are paraphrased under fair-use / fair-dealing, which are Vietnamese government works (public), and which still belong to the original rights-holder.
-
-If you need normative ISO text, buy it from iso.org. This wiki is not a substitute.
+| Entry point | Purpose |
+|---|---|
+| [index.md](index.md) | Master catalog of all 83 wiki pages |
+| [vn-bim-legal-watch.md](vn-bim-legal-watch.md) | Vietnam BIM legal tracker, replacement chains, and open verification items (reviewed 2026-11-30) |
+| [vn-bim-landscape.md](vn-bim-landscape.md) | Map of central, sectoral, provincial, and draft Vietnam BIM documents |
+| [bim-applicability-matrix-vn.md](bim-applicability-matrix-vn.md) | Obligations, exemptions, transitions, CDE, cost, and data rules for Vietnam projects |
+| [summary_qd-1986.md](summary_qd-1986.md) | Summary of QĐ 1986/QĐ-BXD (2026-11-18), the current general BIM guidance replacing QĐ 348/2021 |
+| [iso-19650.md](iso-19650.md) | Parent page for ISO 19650 Parts 1-6 and lifecycle trackers |
+| [index.md#templates](index.md#templates) | All 13 fillable Markdown templates (QĐ 1986/2026, Quảng Ngãi 2026, legacy QĐ 348/2021) |
+| [cde.md](cde.md), [eir.md](eir.md), [bep.md](bep.md), [loin.md](loin.md) | Core ISO 19650 concept pages mapped to Vietnam practice |
+| [NOTICE.md](NOTICE.md) | Per-source copyright, paraphrase policy, and license boundaries |
 
 ## Contributing
 
-Open an issue for a new page or a correction. For pull requests — see [`NOTICE.md`](NOTICE.md). Key rule: **paraphrase, don't paste.** Verbatim extracts from licensed standards get rejected, even if the edit is well-intended and the content is correct. The dual-tier model only works if the public tier stays clean.
+Open an issue to propose a new page, report a regulatory update, or flag an error. Before opening a pull request, read [NOTICE.md](NOTICE.md).
 
----
+Core rule: **paraphrase, do not paste.** Verbatim extracts from copyrighted standards (such as ISO 19650) are rejected even when well-intended and technically accurate. Cite the clause and write the explanation in your own words.
 
-## bimwright
+## The bimwright Family
 
-Open-source tools connecting AI assistants to BIM and CAD applications.
+| Repository | Scope | License |
+|---|---|---|
+| [rvt-mcp](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 MCP gateway | Apache-2.0 |
+| [dwg-mcp](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 MCP gateway | Apache-2.0 |
+| [nwd-mcp](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 MCP gateway | Apache-2.0 |
+| [ipt-mcp](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 MCP gateway | Apache-2.0 |
+| [bim-wiki](https://github.com/bimwright/bim-wiki) | Bilingual BIM knowledge base (ISO 19650 and Vietnam BIM regulations) | CC-BY-SA 4.0 |
 
-The name **bimwright** combines **BIM** with **wright**, an old word for a maker or builder—as in *shipwright*.
+## License
 
-Part of the [bimwright](https://github.com/bimwright) family —
-[rvt-mcp](https://github.com/bimwright/rvt-mcp) · [dwg-mcp](https://github.com/bimwright/dwg-mcp) · [nwd-mcp](https://github.com/bimwright/nwd-mcp) · [ipt-mcp](https://github.com/bimwright/ipt-mcp) · bim-wiki (this repo).
+Original contributions by bimwright (summaries, paraphrases, selection, arrangement, templates, and commentary) are licensed under **CC-BY-SA 4.0**. See [LICENSE](LICENSE).
 
----
-
-<p align="center">
-  A <a href="https://github.com/bimwright">bimwright</a> project —
-  <a href="https://github.com/bimwright"><img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" height="24" align="middle" /></a>
-</p>
+This license does not grant rights over underlying copyrighted standards. See [NOTICE.md](NOTICE.md) for per-source attribution and fair-dealing policy. For normative ISO text, purchase official publications from [iso.org](https://www.iso.org/).
