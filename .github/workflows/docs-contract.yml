@@ -1,0 +1,19 @@
+name: Docs Contract
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+jobs:
+  readme-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check README contract
+        shell: pwsh
+        run: pwsh -NoProfile -File scripts/check-readme-contract.ps1
+      - name: Run README contract tests
+        shell: pwsh
+        run: pwsh -NoProfile -File tests/ci/readme-contract.Tests.ps1

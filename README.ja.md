@@ -1,90 +1,108 @@
 ---
 title: "bim-wiki"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="360" />
+  <img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" width="320" />
+</p>
+
+<h1 align="center">bim-wiki</h1>
+
+<p align="center">
+  ISO 19650 パート 1-6 とベトナムの BIM 規制を体系化した公開ナレッジベース（CC-BY-SA 4.0）。
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · 日本語
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC--BY--SA%204.0-blue.svg" alt="license" /></a>
+  <a href="index.md"><img src="https://img.shields.io/badge/wiki-83%20pages-186BFF" alt="83 ページ" /></a>
+  <a href="index.md#templates"><img src="https://img.shields.io/badge/templates-13%20fillable-6C47FF" alt="13 テンプレート" /></a>
 </p>
 
----
+<p align="center">
+  <a href="README.md">English</a> | <a href="README.vi.md">Tiếng Việt</a> | <a href="README.zh-CN.md">简体中文</a> | 日本語
+</p>
 
-# bim-wiki
+## 概要
 
-> **bim-wiki** は公開のBIMナレッジベース（CC-BY-SA 4.0）です。[索引](index.md)から資料の要約と記入用テンプレートを探せます。各テンプレートには資料の版、適用範囲、草案の状態を明記しています。
+`bim-wiki` は、ISO 19650 パート 1-6 とベトナムの建設および BIM 規制を対応付けたベトナム語中心の公開 BIM ナレッジベースです。実務者、BIM コーディネーター、AI エージェントが根拠を失わずに BEP、EIR、CDE、LOIN、LOD の要件を相互参照できます。
 
-これらのノートは自分のために書き始めました。BEP（BIM実行計画）を作成するたびに、ISO 19650と4つのベトナム決定（QĐ 347、QĐ 348、QĐ 1057、QĐ 2500）を相互参照して、今直面しているプロジェクトに実際に適用される用語を特定する必要がありました。そしてラップトップを閉じるたびに、そのマッピングを忘れてしまいました。
+法令マップは Luật 135/2025、NĐ 217/2026、NĐ 212/2026、TT 34/36/38/39（2026 年）、および QĐ 1986/QĐ-BXD（2026 年、旧 QĐ 348/2021 を置換）に加え、罰則、専門分野の指針、3 省の文書を網羅します。過去のページも後継文書へリンクしたまま保持しています。
 
-これが、書き留めたそのマッピングです。
+| 項目 | 内容 |
+|---|---|
+| 対象範囲 | ISO 19650 パート 1-6 およびベトナム BIM 規制体系 |
+| 規模 | 83 の wiki ページ（`index.md` と記入可能な Markdown テンプレート 13 件を含む） |
+| 現行テンプレート | QĐ 1986/2026 の 4 件（EIR、Pre-BEP、BEP、RACI）と Quảng Ngãi 地方の 4 件 |
+| 履歴テンプレート | 2026-11-18 以前の案件確認向けに置換済み注記付きで保持する QĐ 348/2021 の 5 件 |
+| 法令トラッカー | [vn-bim-legal-watch.md](vn-bim-legal-watch.md)（確認日 2026-11-30） |
+| 想定読者 | ベトナムの BIM 実務者、コーディネーター、学生、LLM / AI エージェント |
+| ライセンス | 独自要約、テンプレート、解説は CC-BY-SA 4.0（詳細は [NOTICE.md](NOTICE.md)） |
 
-**bim-wiki** は、ISO 19650 パート1〜6とベトナムの BIM 資料をベトナム語中心でまとめたナレッジベースです。法令案内は Luật 135/2025、NĐ 217/212、TT 34/36/38/39、QĐ 1986/QĐ-BXD（2026年、QĐ 348/2021 を置換）、罰則、専門分野の指針、3省の文書を扱います。過去のページを保持し後継文書へリンクするとともに、概念ページから実務につなぎます。
+## 収録内容
 
-**83のwikiページ**に、索引と**記入可能なMarkdownテンプレート13件**を含みます。4言語のREADMEとNOTICEは数に含めません。内訳は現行のQĐ 1986/2026の4件（EIR・Pre-BEP・BEP・RACI）、Quảng Ngãiの4件、および置換済み履歴として保持するQĐ 348/2021の5件です。要約は原文を言い換えたもので、CC-BY-SA 4.0は独自の貢献に適用されます。ISOの規範的原文はiso.orgで購入してください。
+全 83 の wiki ページはリポジトリ直下にフラットな Markdown ファイルとして配置しています（4 言語の `README*.md` と `NOTICE.md` は除外）：
 
-## 対象読者
+| 種別 | 件数 | 主な内容 |
+|---|---:|---|
+| 資料要約（`summary_*.md`） | 42 | ISO 19650 パート 1-6、ベトナムの法律、政令、通達、決定、分野別指針、3 省文書の章単位要約 |
+| 記入用テンプレート（`template-*.md`） | 13 | プレースホルダーと自己点検項目を備えた EIR、Pre-BEP、BEP、RACI、CDE 登録、検収様式 |
+| 概念ページ | 19 | 1 ページ 1 トピック（`cde.md`、`eir.md`、`bep.md`、`pim.md`、`aim.md`、`loin.md`、`lod-vn.md`、`midp-tidp.md`、`federation.md`） |
+| 比較とベトナム差異 | 3 | `pas-1192-mapping.md`、`bep-template-qd348-variants.md`、`pre-bep-template-qd348-variants.md` |
+| トラッカーと統合マップ | 4 | `vn-bim-legal-watch.md`、`iso-19650-revision-watch.md`、`vn-bim-landscape.md`、`bim-applicability-matrix-vn.md` |
+| 索引とシリーズ親ページ | 2 | `index.md`（マスターカタログ）と `iso-19650.md`（ISO 19650 シリーズ親ページ） |
 
-- 同じ文書内でISO 19650と国内規制の両方を扱っているベトナムのBIM実務者
-- QĐ 1986/2026テンプレート（または旧QĐ 348/2021履歴案件）に基づいてEIR / Pre-BEP / BEPを作成しているコーディネーター
-- どの用語が何を意味するのか（LOIN vs LOD、PIM vs AIM、フェデレーション vs アグリゲーション、CDE状態 vs 改訂状態）を見失いがちな学生やエンジニア
-- BIMドメインの知識基盤を必要とするAIエージェント — 各ページは人間とLLMの両方が読めるように書かれています
+## クイックスタート
 
-## 内容
+- **全体カタログを見る：** [index.md](index.md) からエンティティ、概念、比較、トラッカー、要約、テンプレート、統合ページ別の全 83 ページを探せます。
+- **ベトナム案件の BIM 適用義務を確認する：** [bim-applicability-matrix-vn.md](bim-applicability-matrix-vn.md) を起点に、[vn-bim-legal-watch.md](vn-bim-legal-watch.md) で版と置換関係を確認してください。
+- **EIR、Pre-BEP、BEP、RACI を作成する：** [index.md#templates](index.md#templates) から様式を選びます。現行案件は QĐ 1986/2026、地方要件は Quảng Ngãi、2026-11-18 以前の履歴案件のみ QĐ 348/2021 を参照してください。
+- **AI エージェントの知識基盤に使う：** まず [index.md](index.md) を読み込み、フラットな `[[slug]]` リンクで該当の要約や概念ページへ辿ります。
 
-- **`summary_*.md`** — ソース文書（各ISO 19650パート、各ベトナム資料）の章レベルの要約
-- **Templates** — [`index.md#templates`](index.md#templates)：元資料の項目・運用表を保持し、プレースホルダーと自己点検項目を備えています。地域、資料の版、置換状態を確認して選びます。
-- **ベトナム法令トラッカー** — [`vn-bim-legal-watch.md`](vn-bim-legal-watch.md)：資料の依存関係、後継関係、未確認事項を記録。確認日2026-11-30。ISOのライフサイクルは専用トラッカーの確認日を保持します。
-- **概念ページ** — `cde.md`、`eir.md`、`pim.md`、`loin.md`、`bep.md`、`lod-vn.md`、および他約13ページ。各ページ1トピック、相互リンク
-- **ベトナム固有の差異** — `lod-vn.md`、`bim-applicability-matrix-vn.md`、`bep-template-qd348-variants.md`：ベトナムの実務がISOと異なる点とその理由
-- **`iso-19650.md`** — シリーズの親ページ
-- **`index.md`** — マスターカタログ
+## 出典帰属タグ
 
-## 読み方
+すべてのページに根拠タグを付与し、契約や納品計画で採用する前に出典を検証できるようにしています：
 
-完全なカタログは[`index.md`](index.md)から始めるか、探しているものがすでにわかっている場合は概念ページに直接ジャンプしてください。
+- `[ISO-CORE:verified]` - ISO 原文と照合済み（事実のみを独自の表現で言い換え、逐語転載は行いません）。
+- `[ISO-CORE:structure]` - ISO の節構成に準拠していますが、逐語照合は未実施です。
+- `[VN-BXD:verified]` - ベトナム建設省の公式 PDF 資料と照合済みです。
+- `[VN-CP:verified]`、`[VN-QH:verified]`、`[VN-BQP:verified]`、`[VN-LOCAL:verified]` - 確認済みの発出機関（政府、国会、国防省、地方自治体）を示します。
+- `[VN-DRAFT:verified]` - 意見募集用の草案を確認したことを示し、公布済み法令ではありません。
+- `[COMMENTARY]` - bimwright による比較分析または実務上の解説です。
+- `[INFERRED]` - 単一の一次資料に直接記載されていない論理的推論です。
 
-### ソース帰属タグ
+## 主な入口ページ
 
-各ページにはタグが付いており、各記述の背後にある根拠がわかります：
-
-- `[ISO-CORE:verified]` — 生のISOテキストと照合済み（ローカルにリファレンスコピーを保持しています。ここで表現されているのは事実のみであり、文言ではありません）
-- `[ISO-CORE:structure]` — ISOの節構造に従っていますが、逐語的には検証されていません
-- `[VN-BXD:verified]` — ベトナム語のソースPDFと照合済み
-- `[VN-CP:verified]`、`[VN-QH:verified]`、`[VN-BQP:verified]`、`[VN-LOCAL:verified]`は確認した資料の機関を示します。`[VN-DRAFT:verified]`は草案を読んだことを示し、公布済みという意味ではありません。
-- `[COMMENTARY]` — bimwrightの総合または比較
-- `[INFERRED]` — どのソースにも直接記載されていない論理的推論
-
-ある主張がプロジェクトにとって重要な場合は、それを信頼する前にタグ付けされたソースまでトレースしてください。
-
-## ライセンスと帰属
-
-ライセンスは**CC-BY-SA 4.0**です — [`LICENSE`](LICENSE)を参照してください。
-
-このライセンスはbimwrightの**独自の貢献**（要約、パラフレーズ、選択、構成、解説）を対象としています。基礎となるソース標準に対する権利を付与するものでは**ありません**。ソースごとのポリシーについては[`NOTICE.md`](NOTICE.md)を参照してください。どのソースがフェアユース/フェアディーリングに基づいてパラフレーズされているか、どれがベトナム政府の著作物（パブリックドメイン）か、どれが元の権利者に帰属するかが記載されています。
-
-規範的なISOテキストが必要な場合は、iso.orgから購入してください。このWikiはその代替品ではありません。
+| 入口ページ | 役割 |
+|---|---|
+| [index.md](index.md) | 全 83 の wiki ページのマスターカタログ |
+| [vn-bim-legal-watch.md](vn-bim-legal-watch.md) | ベトナム BIM 法令トラッカー、後継関係、未確認事項（確認日 2026-11-30） |
+| [vn-bim-landscape.md](vn-bim-landscape.md) | ベトナムの中央、専門分野、地方、草案文書の全体マップ |
+| [bim-applicability-matrix-vn.md](bim-applicability-matrix-vn.md) | 適用義務、例外、移行措置、CDE、費用、データ要件のマトリクス |
+| [summary_qd-1986.md](summary_qd-1986.md) | QĐ 348/2021 を置換した現行一般指針 QĐ 1986/QĐ-BXD（2026-11-18）の要約 |
+| [iso-19650.md](iso-19650.md) | ISO 19650 パート 1-6 の親ページおよび改訂トラッカー入口 |
+| [index.md#templates](index.md#templates) | 全 13 件の記入可能な Markdown テンプレート（QĐ 1986/2026、Quảng Ngãi 2026、旧 QĐ 348/2021） |
+| [cde.md](cde.md)、[eir.md](eir.md)、[bep.md](bep.md)、[loin.md](loin.md) | ベトナム実務と結び付けた ISO 19650 の主要概念ページ |
+| [NOTICE.md](NOTICE.md) | 資料別の著作権方針、言い換え規約、ライセンス境界 |
 
 ## コントリビューション
 
-新しいページや修正についてはIssueを開いてください。プルリクエストについては[`NOTICE.md`](NOTICE.md)を参照してください。重要なルール：**パラフレーズし、貼り付けないでください。** ライセンスされた標準からの逐語的な引用は、たとえ編集が善意に基づき内容が正しくても、却下されます。二層モデルは、公開層がクリーンな状態を保つ場合にのみ機能します。
+新規ページの提案、法令改定の共有、誤記修正は Issue を作成してください。Pull Request を送る前に [NOTICE.md](NOTICE.md) を確認してください。
 
----
+基本ルール：**言い換えのみ、貼り付け禁止。** 著作権保護下の規格（ISO 19650 など）からの逐語的な引用は、内容が正確であっても受け入れられません。条項番号を示し、自分の言葉で記述してください。
 
-## bimwright
+## bimwright ファミリー
 
-AI アシスタントと BIM・CAD アプリケーションをつなぐオープンソースのツール。
+| リポジトリ | 対象範囲 | ライセンス |
+|---|---|---|
+| [rvt-mcp](https://github.com/bimwright/rvt-mcp) | Autodesk Revit 2022-2027 MCP ゲートウェイ | Apache-2.0 |
+| [dwg-mcp](https://github.com/bimwright/dwg-mcp) | Autodesk AutoCAD 2022-2027 MCP ゲートウェイ | Apache-2.0 |
+| [nwd-mcp](https://github.com/bimwright/nwd-mcp) | Autodesk Navisworks Manage 2022-2027 MCP ゲートウェイ | Apache-2.0 |
+| [ipt-mcp](https://github.com/bimwright/ipt-mcp) | Autodesk Inventor 2022-2027 MCP ゲートウェイ | Apache-2.0 |
+| [bim-wiki](https://github.com/bimwright/bim-wiki) | バイリンガル BIM ナレッジベース（ISO 19650 およびベトナム BIM 規制） | CC-BY-SA 4.0 |
 
-**bimwright** は **BIM** と **wright** を組み合わせた名前です。wright は、ものを作る人や建てる人を表す古い英語で、*shipwright*（船大工）などに使われます。
+## ライセンス
 
-[bimwright](https://github.com/bimwright) ファミリーのプロジェクトです。
-[rvt-mcp](https://github.com/bimwright/rvt-mcp) · [dwg-mcp](https://github.com/bimwright/dwg-mcp) · [nwd-mcp](https://github.com/bimwright/nwd-mcp) · [ipt-mcp](https://github.com/bimwright/ipt-mcp) · bim-wiki（このリポジトリ）。
+bimwright による独自の貢献（要約、言い換え、選定、構成、テンプレート、解説）は **CC-BY-SA 4.0** の下で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
 
----
-
-<p align="center">
-  <a href="https://github.com/bimwright">bimwright</a> のプロジェクト —
-  <a href="https://github.com/bimwright"><img src="https://raw.githubusercontent.com/bimwright/.github/master/assets/logos/bimwright-logo.png" alt="bimwright" height="24" align="middle" /></a>
-</p>
+このライセンスは、元となる著作権保護下の規格に対する権利を付与しません。資料別の扱いは [NOTICE.md](NOTICE.md) を参照してください。規範的な ISO 原文が必要な場合は [iso.org](https://www.iso.org/) から公式版を購入してください。

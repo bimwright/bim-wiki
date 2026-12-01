@@ -1,0 +1,61 @@
+{
+  "spec": "BW-DOC-001",
+  "specRevision": "1.0",
+  "repo": "bim-wiki",
+  "profile": "knowledge-base",
+  "limits": {
+    "maxLines": 180,
+    "maxBytes": 15360,
+    "maxParagraphChars": 600,
+    "maxHeaderEndLine": 25,
+    "maxOverviewStartLine": 35,
+    "maxTaglineChars": 160,
+    "maxBadges": 5,
+    "keywordWindowChars": 1500
+  },
+  "requiredKeywords": [
+    "BIM",
+    "ISO 19650",
+    "Vietnam",
+    "BEP",
+    "EIR",
+    "CDE",
+    "templates",
+    "CC-BY-SA"
+  ],
+  "requiredHeadings": [
+    "Overview",
+    "What Is Inside",
+    "Quick Start",
+    "Source Attribution",
+    "Key Entry Points",
+    "Contributing",
+    "The bimwright Family",
+    "License"
+  ],
+  "languages": [
+    "README.md",
+    "README.vi.md",
+    "README.zh-CN.md",
+    "README.ja.md"
+  ],
+  "familyRepos": [
+    "rvt-mcp",
+    "dwg-mcp",
+    "nwd-mcp",
+    "ipt-mcp",
+    "bim-wiki"
+  ],
+  "verifyEntry": "index.md",
+  "wikiCounts": {
+    "enabled": true,
+    "excludedRootMarkdown": [
+      "README.md",
+      "README.vi.md",
+      "README.zh-CN.md",
+      "README.ja.md",
+      "NOTICE.md"
+    ],
+    "templateGlob": "template-*.md"
+  }
+}
